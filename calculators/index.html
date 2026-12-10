@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EHS calculators: incident rates, noise dose, TWA, carbon | The EHS community</title>
+<meta name="description" content="Free calculators for TRIR, LTIFR, noise dose, 8-hour TWA exposure, Scope 1 and 2 emissions and ladder setup.">
+<link rel="canonical" href="https://theehs.com/calculators/">
+<meta property="og:title" content="EHS calculators: incident rates, noise dose, TWA, carbon | The EHS community"><meta property="og:description" content="Free calculators for TRIR, LTIFR, noise dose, 8-hour TWA exposure, Scope 1 and 2 emissions and ladder setup."><meta property="og:url" content="https://theehs.com/calculators/"><meta property="og:type" content="website"><meta property="og:site_name" content="The EHS community">
+<meta name="theme-color" content="#0f3d2e">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0f3d2e"/><path d="M8 27c0-8 5-13 12-13s12 5 12 13z" fill="#f5b700"/><rect x="18" y="13" width="4" height="14" rx="1.5" fill="#d99a00"/><rect x="6" y="26" width="28" height="4" rx="2" fill="#c98f00"/><path d="M24 30c0-9 5-15 13-16 0 9-5 15-13 16z" fill="#2fa36e"/></svg><span>The <b>EHS</b> community</span></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Main"><a href="/">Home</a><a href="/community/">Community Q&A</a><a href="/articles/">Articles</a><a href="/resources/">Resources</a><a href="/calculators/" aria-current=page>Calculators</a><a href="/exams/">Exams</a><a href="/about/">About</a><a class="btn p sm" href="https://github.com/jeromejaradan-gif/theehs-website/discussions/new?category=q-a">Ask a question</a></nav>
+</div></header>
+<main>
+
+<section class="phead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Calculators</div><h1>EHS &amp; sustainability calculators</h1><p class="lead">Quick, free checks for everyday work. Results are estimates: confirm the method your regulator, client or reporting framework requires.</p></div></section>
+<section class="band soft"><div class="wrap" id="calcs">
+<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));align-items:start">
+<div class="card calc" id="rates"><h3>Incident rates</h3><p>TRIR, LTIFR, DART and severity rate.</p>
+<div class="f2"><div><label for="h">Hours worked</label><input id="h" type="number" min="0" value="500000"></div><div><label for="base">Rate base</label><select id="base"><option value="200000">200,000 h (OSHA)</option><option value="1000000">1,000,000 h</option></select></div>
+<div><label for="rec">Recordable cases</label><input id="rec" type="number" min="0" value="3"></div><div><label for="lti">Lost-time injuries</label><input id="lti" type="number" min="0" value="1"></div>
+<div><label for="dart">DART cases</label><input id="dart" type="number" min="0" value="2"></div><div><label for="days">Days lost</label><input id="days" type="number" min="0" value="12"></div></div>
+<div class="res" id="o1"></div></div>
+<div class="card calc" id="noise"><h3>Noise dose &amp; 8-hour TWA</h3><p>Enter each sound level and the hours spent at it.</p>
+<label for="crit">Criteria</label><select id="crit"><option value="osha">OSHA PEL: 90 dBA, 5 dB exchange rate</option><option value="niosh">NIOSH REL: 85 dBA, 3 dB exchange rate</option></select>
+<div class="f2" style="margin-top:10px"><span class="mut">Level (dBA)</span><span class="mut">Hours</span></div><div id="nrows"></div>
+<button class="btn sm add" type="button" data-add="n">Add a row</button><div class="res" id="o2"></div></div>
+<div class="card calc" id="twa"><h3>8-hour TWA exposure</h3><p>Concentration and minutes for each sample.</p>
+<div class="f2"><span class="mut">Concentration</span><span class="mut">Minutes</span></div><div id="crows"></div>
+<button class="btn sm add" type="button" data-add="c">Add a row</button>
+<label for="oel">Exposure limit (same units)</label><input id="oel" type="number" min="0" value="50"><div class="res" id="o3"></div></div>
+<div class="card calc" id="carbon"><h3>Carbon footprint: Scope 1 &amp; 2</h3><p>Estimate emissions from fuel and electricity.</p>
+<div class="f2"><div><label for="kwh">Electricity (kWh)</label><input id="kwh" type="number" min="0" value="120000"></div><div><label for="gef">Grid factor (kg CO₂/kWh)</label><input id="gef" type="number" min="0" step="0.001" value="0.71"></div>
+<div><label for="dsl">Diesel (litres)</label><input id="dsl" type="number" min="0" value="8000"></div><div><label for="def">Diesel (kg CO₂e/L)</label><input id="def" type="number" min="0" step="0.01" value="2.68"></div>
+<div><label for="lpg">LPG (kg)</label><input id="lpg" type="number" min="0" value="0"></div><div><label for="lef">LPG (kg CO₂e/kg)</label><input id="lef" type="number" min="0" step="0.01" value="2.94"></div></div>
+<div class="res" id="o4"></div></div>
+<div class="card calc" id="ladder"><h3>Ladder setup: 1-in-4 rule</h3><p>Where to place the foot of a leaning ladder.</p>
+<label for="lh">Height to the top support point (m)</label><input id="lh" type="number" min="0" step="0.1" value="4"><div class="res" id="o5"></div></div>
+</div>
+<p class="mut" style="margin-top:24px">Calculators run in your browser. Nothing you enter is sent or stored.</p>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="cols">
+<div><a class="logo" href="/" style="color:#fff"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0f3d2e"/><path d="M8 27c0-8 5-13 12-13s12 5 12 13z" fill="#f5b700"/><rect x="18" y="13" width="4" height="14" rx="1.5" fill="#d99a00"/><rect x="6" y="26" width="28" height="4" rx="2" fill="#c98f00"/><path d="M24 30c0-9 5-15 13-16 0 9-5 15-13 16z" fill="#2fa36e"/></svg><span>The EHS community</span></a><p style="margin-top:14px;max-width:34ch">A peer community for health, safety, environment and sustainability professionals.</p><p><a href="mailto:jerome@theehs.com">jerome@theehs.com</a></p></div>
+<div><h4>Community</h4><ul><li><a href="https://github.com/jeromejaradan-gif/theehs-website/discussions/categories/q-a">Questions &amp; answers</a></li><li><a href="https://github.com/jeromejaradan-gif/theehs-website/discussions/new?category=q-a">Ask a question</a></li><li><a href="https://github.com/jeromejaradan-gif/theehs-website/discussions">All discussions</a></li></ul></div>
+<div><h4>Learn</h4><ul><li><a href="/articles/">Articles</a></li><li><a href="/resources/">Resources</a></li><li><a href="/calculators/">Calculators</a></li><li><a href="/exams/">Exams &amp; qualifications</a></li></ul></div>
+<div><h4>About</h4><ul><li><a href="/about/">About us</a></li><li><a href="/about/#guidelines">Community guidelines</a></li><li><a href="/about/#contact">Contact</a></li></ul></div>
+</div>
+<div class="legal"><span>© <span data-year></span> The EHS community · theehs.com</span><span>Information on this site is general guidance. Always check the law and standards that apply where you work.</span></div>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
