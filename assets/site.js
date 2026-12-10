@@ -32,7 +32,11 @@ if($('#calcs')){
   const c4=()=>{const s2=num('#kwh')*num('#gef')/1000,s1=num('#dsl')*num('#def')/1000+num('#lpg')*num('#lef')/1000;
     $('#o4').innerHTML=`<div><span>Scope 1 (fuels)</span><b>${fmt(s1,1)} t</b></div><div><span>Scope 2 (electricity)</span><b>${fmt(s2,1)} t</b></div><div><span>Total</span><b>${fmt(s1+s2,1)} t CO₂e</b></div><p>Factors are editable examples. Use your country's published grid factor and the factor set your report follows.</p>`};
   const c5=()=>{const h=num('#lh');$('#o5').innerHTML=`<div><span>Base distance from wall</span><b>${fmt(h/4,2)} m</b></div><div><span>Ladder angle</span><b>75.5°</b></div><p>The 1-in-4 rule: one unit out for every four units up to the support point. Extend at least 1 m above the landing when used for access.</p>`};
-  const all=()=>{c1();c2();c3();c4();c5()};
+  const c6=()=>{const l=+$('#lk').value,v=+$('#sv').value,r=l*v,lv=r<=4?['Low','Acceptable with existing controls; monitor.']:r<=9?['Medium','Reduce the risk; add controls where reasonably practicable.']:r<=16?['High','Do not start until the risk is reduced; senior approval needed.']:['Very high','Stop. Work must not proceed until the risk is substantially reduced.'];
+    $('#o6').innerHTML=`<div><span>Risk score</span><b class="${r>9?'warn':''}">${r} / 25</b></div><div><span>Risk level</span><b class="${r>9?'warn':''}">${lv[0]}</b></div><p>${lv[1]} Bands are typical; use your organisation's own matrix if it has one.</p>`};
+  const c7=()=>{const need=num('#fl')+num('#fd')+num('#fh')+num('#fs'),below=need-num('#fa'),av=num('#fc'),ok=av>=below;
+    $('#o7').innerHTML=`<div><span>Needed below anchor</span><b>${fmt(need,2)} m</b></div><div><span>Needed below platform</span><b class="${ok?'':'warn'}">${fmt(Math.max(below,0),2)} m</b></div><p>${ok?'Available clearance is enough.':'Not enough clearance: use a shorter lanyard, a higher anchor or a self-retracting lifeline, and check the manufacturer\'s data.'} Typical method; always use the equipment manufacturer's figures.</p>`};
+  const all=()=>{c1();c2();c3();c4();c5();c6();c7()};
   addRow('#nrows',92,4,'Level dBA','Hours');addRow('#nrows',85,4,'Level dBA','Hours');
   addRow('#crows',60,240,'Concentration','Minutes');addRow('#crows',30,180,'Concentration','Minutes');
   $('#calcs').addEventListener('input',all);
@@ -40,6 +44,9 @@ if($('#calcs')){
     if(b.dataset.add==='n')addRow('#nrows',88,1,'Level dBA','Hours');else if(b.dataset.add==='c')addRow('#crows',0,60,'Concentration','Minutes');else if(b.closest('.nr'))b.closest('.nr').remove();all()});
   all();
 }
+
+/* print */
+$$('[data-print]').forEach(b=>b.addEventListener('click',()=>window.print()));
 
 /* year */
 $$('[data-year]').forEach(e=>e.textContent=new Date().getFullYear());

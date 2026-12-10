@@ -1,5 +1,7 @@
 """Builds theehs.com static pages into the repo folder given as argv[1]."""
-import sys, os, html, datetime
+import sys, os, html, datetime, json
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from extra import TALKS, GLOSSARY, MORE_ARTICLES
 OUT = sys.argv[1]
 SITE = "https://theehs.com"
 DISC = "https://github.com/jeromejaradan-gif/theehs-website/discussions"
@@ -10,8 +12,8 @@ TODAY = datetime.date.today().isoformat()
 
 LOGO = '''<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0f3d2e"/><path d="M8 27c0-8 5-13 12-13s12 5 12 13z" fill="#f5b700"/><rect x="18" y="13" width="4" height="14" rx="1.5" fill="#d99a00"/><rect x="6" y="26" width="28" height="4" rx="2" fill="#c98f00"/><path d="M24 30c0-9 5-15 13-16 0 9-5 15-13 16z" fill="#2fa36e"/></svg>'''
 
-NAV = [("Home", "/"), ("Community Q&A", "/community/"), ("Articles", "/articles/"), ("Resources", "/resources/"),
-       ("Calculators", "/calculators/"), ("Exams", "/exams/"), ("About", "/about/")]
+NAV = [("Community", "/community/"), ("Articles", "/articles/"), ("Toolbox talks", "/toolbox-talks/"), ("Resources", "/resources/"),
+       ("Calculators", "/calculators/"), ("Exams", "/exams/"), ("Glossary", "/glossary/"), ("About", "/about/")]
 
 ICONS = {
  "qa": '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M9 9h6M9 13h4"/>',
@@ -26,9 +28,10 @@ ICONS = {
 def ico(k): return f'<div class="ico"><svg viewBox="0 0 24 24">{ICONS[k]}</svg></div>'
 e = html.escape
 
-def page(path, title, desc, body, active=None):
+def page(path, title, desc, body, active=None, ld=None):
     nav = "".join(f'<a href="{u}"{" aria-current=page" if u == active else ""}>{n}</a>' for n, u in NAV)
     url = SITE + path
+    ldtag = f'\n<script type="application/ld+json">{json.dumps(ld)}</script>' if ld else ""
     doc = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -38,7 +41,9 @@ def page(path, title, desc, body, active=None):
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:type" content="website"><meta property="og:site_name" content="The EHS community">
+<meta property="og:image" content="{SITE}/assets/og.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0f3d2e">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">{ldtag}
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -57,7 +62,7 @@ def page(path, title, desc, body, active=None):
 <div class="cols">
 <div><a class="logo" href="/" style="color:#fff">{LOGO}<span>The EHS community</span></a><p style="margin-top:14px;max-width:34ch">A peer community for health, safety, environment and sustainability professionals.</p><p><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h4>Community</h4><ul><li><a href="{QA}">Questions &amp; answers</a></li><li><a href="{NEWQ}">Ask a question</a></li><li><a href="{DISC}">All discussions</a></li></ul></div>
-<div><h4>Learn</h4><ul><li><a href="/articles/">Articles</a></li><li><a href="/resources/">Resources</a></li><li><a href="/calculators/">Calculators</a></li><li><a href="/exams/">Exams &amp; qualifications</a></li></ul></div>
+<div><h4>Learn</h4><ul><li><a href="/articles/">Articles</a></li><li><a href="/resources/">Resources</a></li><li><a href="/toolbox-talks/">Toolbox talks</a></li><li><a href="/calculators/">Calculators</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="/exams/">Exams &amp; qualifications</a></li></ul></div>
 <div><h4>About</h4><ul><li><a href="/about/">About us</a></li><li><a href="/about/#guidelines">Community guidelines</a></li><li><a href="/about/#contact">Contact</a></li></ul></div>
 </div>
 <div class="legal"><span>© <span data-year></span> The EHS community · theehs.com</span><span>Information on this site is general guidance. Always check the law and standards that apply where you work.</span></div>
@@ -162,6 +167,7 @@ ARTICLES = [
 <p>ESG reporting brings EHS data in front of boards and investors. Professionals who understand both worlds can show that safety and environmental performance are business issues, not just compliance costs. Try the <a href="/calculators/#carbon">carbon footprint calculator</a> for a first estimate of Scope 1 and 2 emissions.</p>
 <p>Working on BRSR, GRI or CSRD reporting? <a href="{DISC}">Ask the community how others handle it.</a></p>'''),
 ]
+ARTICLES += MORE_ARTICLES
 
 RESOURCES = [
  ("Standards & law","ILO: Occupational safety and health","International Labour Organization","Conventions, codes of practice and global statistics.","https://www.ilo.org/topics-and-sectors/safety-and-health-work"),
@@ -225,7 +231,7 @@ def home():
 <h1>The professional community for EHS and sustainability practitioners</h1>
 <p class="lead">Ask questions and get answers from people who have done the work. Read practical articles, download trusted resources, run quick calculations and plan your next qualification.</p>
 <div class="row"><a class="btn p" href="{NEWQ}">Ask a question</a><a class="btn ghost" href="/community/">Explore the community</a></div>
-<div class="trust"><div><b>Q&amp;A</b><span>upvoted answers</span></div><div><b>{len(RESOURCES)}+</b><span>trusted resources</span></div><div><b>5</b><span>free calculators</span></div><div><b>{len(EXAMS)}</b><span>credentials mapped</span></div></div>
+<div class="trust"><div><b>{len(RESOURCES)}+</b><span>trusted resources</span></div><div><b>{len(TALKS)}</b><span>toolbox talks</span></div><div><b>7</b><span>free calculators</span></div><div><b>{len(GLOSSARY)}</b><span>terms explained</span></div></div>
 </div>
 {HERO_SVG}
 </div></section>
@@ -238,7 +244,7 @@ def home():
 <a class="card" href="/resources/">{ico("doc")}<h3>Resources</h3><p>Standards, guidance, templates and reporting frameworks from trusted sources.</p><span class="more">Browse resources →</span></a>
 <a class="card" href="/calculators/">{ico("calc")}<h3>Calculators</h3><p>Incident rates, noise dose, exposure TWA, carbon footprint and ladder setup.</p><span class="more">Open calculators →</span></a>
 <a class="card" href="/exams/">{ico("cap")}<h3>Exams &amp; qualifications</h3><p>BCSP, NEBOSH, IOSH, industrial hygiene, auditing and ESG credentials explained.</p><span class="more">Plan your path →</span></a>
-<a class="card" href="/about/">{ico("users")}<h3>About the community</h3><p>Who we are, our guidelines and how to contribute.</p><span class="more">Learn more →</span></a>
+<a class="card" href="/toolbox-talks/">{ico("shield")}<h3>Toolbox talks</h3><p>{len(TALKS)} ready-to-deliver briefings with key points and crew questions. Print and use today.</p><span class="more">Open the library →</span></a>
 </div></div></section>
 
 <section class="band soft"><div class="wrap feature">
@@ -262,7 +268,7 @@ def home():
 <div><h2 style="color:#fff">Share what you know. Learn what others have learned.</h2><p class="lead">Every safe site has lessons worth passing on. Ask your first question or write an article for the community.</p></div>
 <div class="row"><a class="btn p" href="{NEWQ}">Ask a question</a><a class="btn ghost" href="/about/#contribute">Write for us</a></div>
 </div></section>'''
-    page("/", "The EHS community: health, safety, environment and sustainability professionals", "A professional community for EHS and sustainability practitioners: Q&A, articles, free resources, calculators and a guide to safety qualifications.", body, "/")
+    page("/", "The EHS community: health, safety, environment and sustainability professionals", "A professional community for EHS and sustainability practitioners: Q&A, articles, free resources, calculators and a guide to safety qualifications.", body, "/", ld={"@context":"https://schema.org","@type":"Organization","name":"The EHS community","url":SITE,"logo":SITE+"/assets/apple-touch-icon.png","email":EMAIL,"founder":{"@type":"Person","name":"Jerome Jacob Aradan"}})
 
 def community():
     cats = [("q-a","Questions &amp; answers","Ask a specific question and mark the answer that solves it. Upvotes rank the answers.","qa"),
@@ -306,7 +312,7 @@ def articles():
 <aside class="aside"><div class="card"><h3>Discuss this article</h3><p>Questions or a different view? Start a thread in the community.</p><a class="btn p sm" style="margin-top:14px" href="{NEWQ}">Ask a question</a></div>
 <div class="card" style="margin-top:18px"><h3>More articles</h3><ul style="padding-left:1.1em;margin:0">{others}</ul></div></aside>
 </div></section>'''
-        page(f'/articles/{a["slug"]}/', f'{a["title"]} | The EHS community', a["desc"], body, "/articles/")
+        page(f'/articles/{a["slug"]}/', f'{a["title"]} | The EHS community', a["desc"], body, "/articles/", ld={"@context":"https://schema.org","@type":"Article","headline":a["title"],"description":a["desc"],"author":{"@type":"Organization","name":"The EHS community"},"publisher":{"@type":"Organization","name":"The EHS community"},"mainEntityOfPage":SITE+f'/articles/{a["slug"]}/'})
 
 def resources():
     cats = []
@@ -347,6 +353,15 @@ def calculators():
 <div><label for="dsl">Diesel (litres)</label><input id="dsl" type="number" min="0" value="8000"></div><div><label for="def">Diesel (kg CO₂e/L)</label><input id="def" type="number" min="0" step="0.01" value="2.68"></div>
 <div><label for="lpg">LPG (kg)</label><input id="lpg" type="number" min="0" value="0"></div><div><label for="lef">LPG (kg CO₂e/kg)</label><input id="lef" type="number" min="0" step="0.01" value="2.94"></div></div>
 <div class="res" id="o4"></div></div>
+<div class="card calc" id="risk"><h3>Risk matrix (5 × 5)</h3><p>Rate likelihood and severity to get a risk level.</p>
+<div class="f2"><div><label for="lk">Likelihood</label><select id="lk"><option value="1">1 · Rare</option><option value="2">2 · Unlikely</option><option value="3" selected>3 · Possible</option><option value="4">4 · Likely</option><option value="5">5 · Almost certain</option></select></div>
+<div><label for="sv">Severity</label><select id="sv"><option value="1">1 · Negligible</option><option value="2">2 · Minor</option><option value="3">3 · Moderate</option><option value="4" selected>4 · Major</option><option value="5">5 · Catastrophic</option></select></div></div>
+<div class="res" id="o6"></div></div>
+<div class="card calc" id="fall"><h3>Fall clearance</h3><p>Minimum clearance needed below the anchor for a shock-absorbing lanyard.</p>
+<div class="f2"><div><label for="fl">Lanyard length (m)</label><input id="fl" type="number" min="0" step="0.1" value="1.8"></div><div><label for="fd">Deceleration distance (m)</label><input id="fd" type="number" min="0" step="0.05" value="1.75"></div>
+<div><label for="fh">D-ring to feet (m)</label><input id="fh" type="number" min="0" step="0.05" value="1.5"></div><div><label for="fs">Safety margin (m)</label><input id="fs" type="number" min="0" step="0.1" value="1"></div>
+<div><label for="fa">Anchor height above feet (m)</label><input id="fa" type="number" step="0.1" value="1.5"></div><div><label for="fc">Clearance available below platform (m)</label><input id="fc" type="number" min="0" step="0.1" value="5"></div></div>
+<div class="res" id="o7"></div></div>
 <div class="card calc" id="ladder"><h3>Ladder setup: 1-in-4 rule</h3><p>Where to place the foot of a leaning ladder.</p>
 <label for="lh">Height to the top support point (m)</label><input id="lh" type="number" min="0" step="0.1" value="4"><div class="res" id="o5"></div></div>
 </div>
@@ -387,8 +402,48 @@ def notfound():
     body = f'''<section class="phead"><div class="wrap"><h1>Page not found</h1><p class="lead">The page you were looking for has moved or doesn't exist.</p><div class="row" style="margin-top:20px"><a class="btn p" href="/">Go to the home page</a><a class="btn ghost" href="{QA}">Ask the community</a></div></div></section>'''
     page("/404.html", "Page not found | The EHS community", "Page not found.", body)
 
-home(); community(); articles(); resources(); calculators(); exams(); about(); notfound()
-urls = ["/", "/community/", "/articles/", "/resources/", "/calculators/", "/exams/", "/about/"] + [f'/articles/{a["slug"]}/' for a in ARTICLES]
+def toolbox():
+    cats = []
+    for t in TALKS:
+        if t[2] not in cats: cats.append(t[2])
+    chips = '<button class="chip" type="button" data-f="All" aria-pressed="true">All</button>' + "".join(f'<button class="chip" type="button" data-f="{e(c)}" aria-pressed="false">{e(c)}</button>' for c in cats)
+    cards = "".join(f'<a class="card tb-item" data-cat="{e(c)}" href="/toolbox-talks/{sl}/"><span class="tag">{e(c)}</span><h3>{e(t)}</h3><p>{e(w)}</p><span class="more">Open talk →</span></a>' for sl,t,c,w,k,q in TALKS)
+    body = f'''
+<section class="phead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Toolbox talks</div><h1>Toolbox talk library</h1><p class="lead">Ready-to-deliver five-minute briefings for site teams. Each talk has the key points and questions to get your crew talking. Print or present from your phone.</p></div></section>
+<section class="band"><div class="wrap" data-filter=".tb-item">
+<div class="row" style="margin-bottom:16px"><input class="search" type="search" placeholder="Search talks" aria-label="Search toolbox talks"></div>
+<div class="chips">{chips}</div><div class="grid">{cards}</div><p class="none card" hidden>No talks match your search.</p>
+<div class="card" style="margin-top:28px;border-left:5px solid var(--acc)"><h3>Request a talk</h3><p>Need a topic we don't have yet? <a href="{DISC}/categories/ideas">Suggest it in the community</a>.</p></div></div></section>'''
+    page("/toolbox-talks/", "Free toolbox talks for site safety briefings | The EHS community", "Free toolbox talks on work at height, hot work, confined spaces, heat stress, electrical safety, excavation, lifting and more.", body, "/toolbox-talks/")
+    for sl,t,c,w,k,q in TALKS:
+        pts = "".join(f"<li>{e(x)}</li>" for x in k)
+        qs = "".join(f"<li>{e(x)}</li>" for x in q)
+        body = f'''
+<section class="phead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / <a href="/toolbox-talks/">Toolbox talks</a></div><span class="tag o">{e(c)}</span><h1>Toolbox talk: {e(t)}</h1><p class="lead">A five-minute briefing for site teams.</p></div></section>
+<section class="band"><div class="wrap artgrid"><article class="prose">
+<h2 style="margin-top:0">Why it matters</h2><p>{e(w)}</p>
+<h2>Key points</h2><ol>{pts}</ol>
+<h2>Ask the crew</h2><ul>{qs}</ul>
+<h2>Close the talk</h2><p>Summarise the two or three points that matter most for today's work, answer questions, and record attendance on your site's toolbox talk register.</p>
+<p class="mut">Adapt this talk to your site, your procedures and the law where you work.</p></article>
+<aside class="aside"><div class="card"><h3>Use this talk</h3><p>Print it or present it from your phone.</p><button class="btn p sm" style="margin-top:14px" type="button" data-print>Print this talk</button></div>
+<div class="card" style="margin-top:18px"><h3>More talks</h3><ul style="padding-left:1.1em;margin:0">{"".join(f'<li><a href="/toolbox-talks/{o[0]}/">{e(o[1])}</a></li>' for o in TALKS if o[0]!=sl)}</ul></div></aside></div></section>'''
+        page(f"/toolbox-talks/{sl}/", f"Toolbox talk: {t} | The EHS community", f"Free five-minute toolbox talk on {t.lower()}: key points and questions for your crew.", body, "/toolbox-talks/")
+
+def glossary():
+    items = sorted(GLOSSARY, key=lambda x: x[0].lower())
+    rows = "".join(f'<div class="card gl-item" data-cat="{e(t[0].upper())}" id="{e(t.lower().replace(" ","-").replace("/","").replace(",",""))}"><h3>{e(t)}</h3><p>{e(d)}</p></div>' for t,d in items)
+    letters = sorted(set(t[0].upper() for t,_ in items))
+    chips = '<button class="chip" type="button" data-f="All" aria-pressed="true">All</button>' + "".join(f'<button class="chip" type="button" data-f="{l}" aria-pressed="false">{l}</button>' for l in letters)
+    body = f'''
+<section class="phead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Glossary</div><h1>EHS &amp; ESG glossary</h1><p class="lead">{len(items)} key terms in health, safety, environment and sustainability, explained in plain language.</p></div></section>
+<section class="band"><div class="wrap" data-filter=".gl-item">
+<div class="row" style="margin-bottom:16px"><input class="search" type="search" placeholder="Search terms, e.g. LOTO" aria-label="Search glossary"></div>
+<div class="chips">{chips}</div><div class="grid">{rows}</div><p class="none card" hidden>No terms match your search. <a href="{NEWQ}">Ask the community</a>.</p></div></section>'''
+    page("/glossary/", "EHS and ESG glossary: safety and sustainability terms explained | The EHS community", "Plain-language definitions of key health, safety, environment and ESG terms, from ALARP to WBGT.", body, "/glossary/")
+
+home(); community(); articles(); resources(); calculators(); exams(); about(); notfound(); toolbox(); glossary()
+urls = ["/", "/community/", "/articles/", "/toolbox-talks/", "/resources/", "/calculators/", "/exams/", "/glossary/", "/about/"] + [f"/toolbox-talks/{t[0]}/" for t in TALKS] + [f'/articles/{a["slug"]}/' for a in ARTICLES]
 with open(os.path.join(OUT, "sitemap.xml"), "w") as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 with open(os.path.join(OUT, "robots.txt"), "w") as f: f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
