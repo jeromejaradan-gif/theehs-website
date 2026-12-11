@@ -2,6 +2,7 @@
 import sys, os, html, datetime, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extra import TALKS, GLOSSARY, MORE_ARTICLES
+from extra3 import ARTICLES3
 from extra2 import HUBS, REGULATORS, TEMPLATES, INSPECTION, INCIDENT, HOTWORK, CALENDAR
 OUT = sys.argv[1]
 SITE = "https://theehs.com"
@@ -168,7 +169,7 @@ ARTICLES = [
 <p>ESG reporting brings EHS data in front of boards and investors. Professionals who understand both worlds can show that safety and environmental performance are business issues, not just compliance costs. Try the <a href="/calculators/#carbon">carbon footprint calculator</a> for a first estimate of Scope 1 and 2 emissions.</p>
 <p>Working on BRSR, GRI or CSRD reporting? <a href="{DISC}">Ask the community how others handle it.</a></p>'''),
 ]
-ARTICLES += MORE_ARTICLES
+ARTICLES += MORE_ARTICLES + ARTICLES3
 
 RESOURCES = [
  ("Standards & law","ILO: Occupational safety and health","International Labour Organization","Conventions, codes of practice and global statistics.","https://www.ilo.org/topics-and-sectors/safety-and-health-work"),
@@ -224,7 +225,7 @@ def disc(s): return s.replace("{DISC}", DISC)
 
 # ---------------- pages ----------------
 def home():
-    arts = "".join(f'''<a class="card" href="/articles/{a["slug"]}/"><span class="tag">{e(a["topic"])}</span><h3>{e(a["title"])}</h3><p>{e(a["desc"])}</p><span class="more">Read · {a["mins"]} min</span></a>''' for a in ARTICLES)
+    arts = "".join(f'''<a class="card" href="/articles/{a["slug"]}/"><span class="tag">{e(a["topic"])}</span><h3>{e(a["title"])}</h3><p>{e(a["desc"])}</p><span class="more">Read · {a["mins"]} min</span></a>''' for a in ARTICLES[-3:][::-1])
     body = f'''
 <section class="hero"><div class="wrap">
 <div>

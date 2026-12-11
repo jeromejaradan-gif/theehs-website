@@ -3,7 +3,7 @@
 # Topic hubs: slug, title, intro, talk slugs, article slugs, glossary terms, calculator anchors
 HUBS = [
  ("work-at-height","Work at height","Falls from height remain one of the biggest causes of workplace deaths. Plan to avoid height work, protect edges collectively, and make sure fall arrest and rescue really work.",
-  ["work-at-height","ladder"],["hierarchy-of-controls-in-practice"],["Hierarchy of controls","PTW"],[("fall","Fall clearance"),("ladder","Ladder 1-in-4 rule"),("risk","Risk matrix")]),
+  ["work-at-height"],["hierarchy-of-controls-in-practice","monsoon-hazards-construction-sites"],["Hierarchy of controls","PTW"],[("fall","Fall clearance"),("ladder","Ladder 1-in-4 rule"),("risk","Risk matrix")]),
  ("fire-and-hot-work","Fire and hot work","Hot work, poor housekeeping and electrical faults start most workplace fires. Control ignition sources, fuel and the response.",
   ["hot-work","housekeeping","electrical-safety"],["permit-to-work-that-works"],["PTW","LEL"],[("risk","Risk matrix")]),
  ("confined-spaces","Confined spaces","Oxygen deficiency, toxic gases and engulfment kill entrants and would-be rescuers. Avoid entry, isolate, test, ventilate and plan the rescue.",
@@ -17,11 +17,11 @@ HUBS = [
  ("electrical-safety","Electrical safety","Electric shock, arc flash and fire. Isolate, prove dead and keep equipment maintained.",
   ["electrical-safety"],["permit-to-work-that-works"],["LOTO","PTW"],[]),
  ("construction","Construction safety","Construction carries some of the highest injury rates worldwide: falls, struck-by, excavations, lifting and electrical work.",
-  ["work-at-height","excavation","lifting-operations","electrical-safety","housekeeping"],["hierarchy-of-controls-in-practice","permit-to-work-that-works"],["JSA / JHA","PTW","SIF"],[("risk","Risk matrix"),("fall","Fall clearance")]),
+  ["work-at-height","excavation","lifting-operations","electrical-safety","housekeeping"],["hierarchy-of-controls-in-practice","permit-to-work-that-works","monsoon-hazards-construction-sites","contractor-safety-management"],["JSA / JHA","PTW","SIF"],[("risk","Risk matrix"),("fall","Fall clearance")]),
  ("ergonomics","Ergonomics and manual handling","Musculoskeletal disorders are among the most common work-related illnesses. Design the task to fit the person.",
-  ["manual-handling"],[],["Hierarchy of controls"],[("niosh","NIOSH lifting equation")]),
+  ["manual-handling"],["psychosocial-risk-iso-45003"],["Hierarchy of controls","ISO 45003"],[("niosh","NIOSH lifting equation")]),
  ("management-systems","Management systems and leadership","ISO 45001, risk assessment, incident investigation, indicators and culture: the systems that make safety reliable.",
-  [],["leading-and-lagging-indicators","permit-to-work-that-works"],["ISO 45001","ISO 45003","HIRA","Root cause","CAPA","MOC","Just culture","HOP","Safety culture","Leading indicator","Lagging indicator"],[("rates","Incident rates"),("risk","Risk matrix")]),
+  [],["leading-and-lagging-indicators","incident-investigation-root-causes","iso-45001-internal-audit-tips","contractor-safety-management"],["ISO 45001","ISO 45003","HIRA","Root cause","CAPA","MOC","Just culture","HOP","Safety culture","Leading indicator","Lagging indicator"],[("rates","Incident rates"),("risk","Risk matrix")]),
  ("sustainability-esg","Sustainability and ESG","Environmental performance, emissions and ESG reporting, where EHS data meets the boardroom.",
   [],["ehs-data-in-esg-reporting"],["ESG","BRSR","CSRD","GHG Protocol","GRI 403","Scope 1, 2, 3","Carbon footprint","ISO 14001"],[("carbon","Carbon footprint")]),
  ("careers","Careers and qualifications","Plan your next credential, prepare for exams and grow as an EHS professional.",
