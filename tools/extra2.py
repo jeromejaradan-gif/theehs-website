@@ -17,7 +17,7 @@ HUBS = [
  ("electrical-safety","Electrical safety","Electric shock, arc flash and fire. Isolate, prove dead and keep equipment maintained.",
   ["electrical-safety"],["permit-to-work-that-works"],["LOTO","PTW"],[]),
  ("construction","Construction safety","Construction carries some of the highest injury rates worldwide: falls, struck-by, excavations, lifting and electrical work.",
-  ["work-at-height","excavation","lifting-operations","electrical-safety","housekeeping"],["hierarchy-of-controls-in-practice","permit-to-work-that-works","monsoon-hazards-construction-sites","contractor-safety-management"],["JSA / JHA","PTW","SIF"],[("risk","Risk matrix"),("fall","Fall clearance")]),
+  ["work-at-height","excavation","lifting-operations","electrical-safety","housekeeping"],["hierarchy-of-controls-in-practice","permit-to-work-that-works","monsoon-hazards-construction-sites","contractor-safety-management","year-end-rush-fitout-sites"],["JSA / JHA","PTW","SIF"],[("risk","Risk matrix"),("fall","Fall clearance")]),
  ("ergonomics","Ergonomics and manual handling","Musculoskeletal disorders are among the most common work-related illnesses. Design the task to fit the person.",
   ["manual-handling"],["psychosocial-risk-iso-45003"],["Hierarchy of controls","ISO 45003"],[("niosh","NIOSH lifting equation")]),
  ("management-systems","Management systems and leadership","ISO 45001, risk assessment, incident investigation, indicators and culture: the systems that make safety reliable.",
