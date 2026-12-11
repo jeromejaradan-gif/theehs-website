@@ -36,7 +36,15 @@ if($('#calcs')){
     $('#o6').innerHTML=`<div><span>Risk score</span><b class="${r>9?'warn':''}">${r} / 25</b></div><div><span>Risk level</span><b class="${r>9?'warn':''}">${lv[0]}</b></div><p>${lv[1]} Bands are typical; use your organisation's own matrix if it has one.</p>`};
   const c7=()=>{const need=num('#fl')+num('#fd')+num('#fh')+num('#fs'),below=need-num('#fa'),av=num('#fc'),ok=av>=below;
     $('#o7').innerHTML=`<div><span>Needed below anchor</span><b>${fmt(need,2)} m</b></div><div><span>Needed below platform</span><b class="${ok?'':'warn'}">${fmt(Math.max(below,0),2)} m</b></div><p>${ok?'Available clearance is enough.':'Not enough clearance: use a shorter lanyard, a higher anchor or a self-retracting lifeline, and check the manufacturer\'s data.'} Typical method; always use the equipment manufacturer's figures.</p>`};
-  const all=()=>{c1();c2();c3();c4();c5();c6();c7()};
+  const c8=()=>{const H=Math.max(num('#nh'),25),V=num('#nv'),D=Math.max(num('#nd'),25),A=num('#na');
+    const rwl=23*(25/H)*Math.max(0,1-0.003*Math.abs(V-75))*(0.82+4.5/D)*Math.max(0,1-0.0032*A)*num('#nf')*(+$('#nc').value),li=rwl>0?num('#nl')/rwl:NaN;
+    $('#o8').innerHTML=`<div><span>Recommended weight limit</span><b>${fmt(rwl,1)} kg</b></div><div><span>Lifting index</span><b class="${li>1?'warn':''}">${fmt(li,2)}</b></div><p>${li>3?'Very high risk for most workers: redesign the lift.':li>1?'Increased risk for some workers: reduce the load or improve the task.':'Acceptable for most healthy workers.'} Revised NIOSH equation (metric). Use the NIOSH frequency table for FM; enter 1.0 for occasional lifts.</p>`};
+  const c9=()=>{const C=num('#ht'),R=num('#hr'),F=C*9/5+32;let HI=0.5*(F+61+(F-68)*1.2+R*0.094);
+    if((HI+F)/2>=80){HI=-42.379+2.04901523*F+10.14333127*R-.22475541*F*R-.00683783*F*F-.05481717*R*R+.00122874*F*F*R+.00085282*F*R*R-.00000199*F*F*R*R;
+      if(R<13&&F>=80&&F<=112)HI-=((13-R)/4)*Math.sqrt((17-Math.abs(F-95))/17);else if(R>85&&F>=80&&F<=87)HI+=((R-85)/10)*((87-F)/5)}
+    const c=(HI-32)*5/9,b=c>=54?['Extreme danger','Heatstroke highly likely.']:c>=41?['Danger','Heat cramps and exhaustion likely; heatstroke probable with prolonged exposure.']:c>=32?['Extreme caution','Heat cramps and exhaustion possible.']:c>=27?['Caution','Fatigue possible with prolonged exposure and activity.']:['Lower risk','Still follow your heat plan.'];
+    $('#o9').innerHTML=`<div><span>Heat index</span><b class="${c>=32?'warn':''}">${fmt(c,1)} °C</b></div><div><span>Category</span><b class="${c>=32?'warn':''}" style="font-size:20px;white-space:normal">${b[0]}</b></div><p>${b[1]} Heat index is measured in shade; direct sun can add several degrees. WBGT is the better measure for work-rest planning.</p>`};
+  const all=()=>{c1();c2();c3();c4();c5();c6();c7();c8();c9()};
   addRow('#nrows',92,4,'Level dBA','Hours');addRow('#nrows',85,4,'Level dBA','Hours');
   addRow('#crows',60,240,'Concentration','Minutes');addRow('#crows',30,180,'Concentration','Minutes');
   $('#calcs').addEventListener('input',all);
@@ -44,6 +52,16 @@ if($('#calcs')){
     if(b.dataset.add==='n')addRow('#nrows',88,1,'Level dBA','Hours');else if(b.dataset.add==='c')addRow('#crows',0,60,'Concentration','Minutes');else if(b.closest('.nr'))b.closest('.nr').remove();all()});
   all();
 }
+
+/* site search */
+const sres=$('#sres');
+if(sres){const q=new URLSearchParams(location.search).get('q')||'';$('#sq').value=q;
+  const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  fetch('/assets/search.json').then(r=>r.json()).then(idx=>{const w=q.toLowerCase().split(/\s+/).filter(Boolean);
+    if(!w.length){$('#scount').textContent='Type a word or phrase to search.';return}
+    const hits=idx.map(x=>{const t=x.t.toLowerCase(),d=(x.d||'').toLowerCase();let s=0;for(const k of w){if(t.includes(k))s+=3;else if(d.includes(k))s+=1;else return null}return[s,x]}).filter(Boolean).sort((a,b)=>b[0]-a[0]).slice(0,40);
+    $('#scount').textContent=`${hits.length} result${hits.length===1?'':'s'} for “${q}”`;$('#sask').hidden=false;
+    sres.innerHTML=hits.map(([,x])=>{const ext=/^https?:/.test(x.u);return`<a class="card" href="${esc(x.u)}"${ext?' target="_blank" rel="noopener"':''}>${x.k?`<span class="tag">${esc(x.k)}</span>`:''}<h3>${esc(x.t)}</h3><p>${esc((x.d||'').slice(0,180))}</p></a>`}).join('')})}
 
 /* print */
 $$('[data-print]').forEach(b=>b.addEventListener('click',()=>window.print()));
