@@ -1,0 +1,59 @@
+"""Answered questions shown in the Community Q&A section (static, indexable)."""
+FINDER = "https://ezdaninstituteoftechnology.blogspot.com/2026/12/find-my-course-free-1-minute-career.html"
+LADDER = "https://ezdaninstituteoftechnology.blogspot.com/p/safety-career-ladder.html"
+GUIDE = "https://ezdaninstituteoftechnology.blogspot.com/2026/12/course-ready-reckoner-which-ezdan.html"
+AUTHOR = "Jerome Jacob Aradan"
+CREDS = "CSP · CMIOSH · NEBOSH IDip · 15+ years in HSE across India and the Gulf"
+DISCLOSE = '<p class="note" style="font-size:.92em;opacity:.8"><em>Disclosure: I work with Ezdan Institute of Technology, Kollam, on course guidance.</em></p>'
+
+QUESTIONS = [
+ dict(slug="best-fire-and-safety-course-kerala", topic="Careers & certifications", date="2026-12-11",
+  q="Which is the best fire and safety course in Kollam or Kerala?",
+  detail="I'm from Kollam and want to start a career in safety. There are many institutes. How do I choose the right fire and safety course?",
+  a=f'''
+<p>The "best" course depends on where you're starting from:</p>
+<ul>
+<li><strong>After SSLC or Plus Two:</strong> a practical Fire &amp; Safety or HSE diploma gets you onto a site as a safety steward or fire watch. That first job is where your experience starts.</li>
+<li><strong>After a degree or engineering:</strong> an HSE diploma, followed by NEBOSH IGC, is the usual route to a safety officer job in the Gulf.</li>
+<li><strong>Already working on site:</strong> go straight to an international certificate such as NEBOSH IGC or an IOSH course.</li>
+</ul>
+<p>Before you pay anywhere, check four things:</p>
+<ol>
+<li>Does the training cover real site work (permits, working at height, lifting, fire drills) or just theory?</li>
+<li>Who are the trainers, and have they actually worked on sites?</li>
+<li>What placement help is offered? Be wary of anyone who <em>promises</em> a job, salary or visa.</li>
+<li>Is it the institute's own diploma or an international body's certificate? Both are useful, but they are not the same thing.</li>
+</ol>
+<p>Ezdan offers both a Fire &amp; Safety diploma and an HSE diploma. If you're unsure which suits you, there's a free <a href="{FINDER}">1-minute course finder</a>. For more detail, read <a href="/articles/choosing-a-fire-and-safety-course-kerala/">Choosing a fire and safety course in Kerala</a>.</p>
+{DISCLOSE}'''),
+
+ dict(slug="safety-officer-after-plus-two-kerala", topic="Careers & certifications", date="2026-12-11",
+  q="How can I become a safety officer after Plus Two in Kerala?",
+  detail="I finished Plus Two this year. Is it possible to become a safety officer, and what are the steps?",
+  a=f'''
+<p>Yes, but plan it in steps. Nobody becomes a safety officer straight out of school:</p>
+<ol>
+<li><strong>Diploma (a few months):</strong> an HSE or Fire &amp; Safety diploma teaches hazards, permits, PPE, fire and emergency response.</li>
+<li><strong>First job:</strong> safety steward or safety assistant on a construction or industrial site. Site experience is what employers want.</li>
+<li><strong>International certificate:</strong> NEBOSH IGC is often listed in Gulf job adverts.</li>
+<li><strong>Level 6 diploma plus a few years' experience:</strong> opens safety officer and safety engineer roles.</li>
+<li><strong>Later:</strong> chartered or certified status, such as CMIOSH or CSP, for manager roles.</li>
+</ol>
+<p>Skip any course that promises a job, a salary or a visa. Ask instead what placement help is given and what you'll practise hands-on.</p>
+<p>This <a href="{LADDER}">safety qualification ladder</a> shows every level from short courses to chartered status. The full route is in our article <a href="/articles/become-a-safety-officer-in-kerala/">How to become a safety officer in Kerala</a>.</p>
+{DISCLOSE}'''),
+
+ dict(slug="mep-or-qa-qc-mechanical-engineer-gulf", topic="Careers & certifications", date="2026-12-11",
+  q="Mechanical engineer: should I do MEP or QA/QC for a Gulf job?",
+  detail="I have a B.Tech in Mechanical and want to work in the Gulf. Which specialisation gives better chances, MEP or QA/QC?",
+  a=f'''
+<p>Both are in demand in the Gulf. The question is which kind of work suits you:</p>
+<ul>
+<li><strong>MEP</strong> suits you if you enjoy design and installation: HVAC, piping, fire-fighting systems and drawings. Typical roles: MEP site engineer, HVAC engineer, MEP coordinator.</li>
+<li><strong>QA/QC with NDT</strong> suits you if you enjoy inspection, testing and documents: welding and piping inspection, NDT and test reports. Typical roles: QC inspector and, with experience, welding or piping inspector.</li>
+</ul>
+<p>A simple test: picture yourself installing a chiller plant, then picture yourself checking a weld against a code. Whichever sounds better is probably the right choice.</p>
+<p>Civil engineers have a third option, quantity surveying, if they like costing and contracts. And any engineer can move into HSE later.</p>
+<p>Ezdan's <a href="{GUIDE}">course guide</a> compares all 12 of its programmes side by side. See also <a href="/articles/mep-or-qa-qc-for-gulf-jobs/">MEP or QA/QC: which suits an engineer heading for Gulf projects?</a></p>
+{DISCLOSE}'''),
+]

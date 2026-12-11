@@ -1,9 +1,10 @@
 """Builds theehs.com static pages into the repo folder given as argv[1]."""
-import sys, os, html, datetime, json
+import sys, os, html, datetime, json, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extra import TALKS, GLOSSARY, MORE_ARTICLES
 from extra3 import ARTICLES3
 from extra4 import ARTICLES4
+from extra5 import QUESTIONS, AUTHOR, CREDS
 from extra2 import HUBS, REGULATORS, TEMPLATES, INSPECTION, INCIDENT, HOTWORK, CALENDAR
 OUT = sys.argv[1]
 SITE = "https://theehs.com"
@@ -281,6 +282,7 @@ def community():
             ("ideas","Ideas","Suggest topics, resources or features for the community.","leaf"),
             ("show-and-tell","Share your work","Show a toolkit, campaign, dashboard or improvement you're proud of.","shield")]
     cards = "".join(f'<a class="card" href="{DISC}/categories/{s}">{ico(i)}<h3>{t}</h3><p>{d}</p><span class="more">Open →</span></a>' for s,t,d,i in cats)
+    qcards = "".join(f'<a class="card" href="/community/q/{q["slug"]}/"><span class="tag">{e(q["topic"])}</span><h3>{e(q["q"])}</h3><p>{e(q["detail"])}</p><span class="more">Read answer →</span></a>' for q in QUESTIONS)
     body = f'''
 <section class="phead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Community</div>
 <h1>Community Q&amp;A</h1><p class="lead">Ask, answer and upvote. Our forum runs on GitHub Discussions, which gives you threaded answers, upvotes and accepted answers, and keeps every conversation searchable.</p>
@@ -288,11 +290,27 @@ def community():
 <section class="band"><div class="wrap">
 <div class="sechead"><h2>Discussion spaces</h2></div>
 <div class="grid">{cards}</div></div></section>
+<section class="band"><div class="wrap">
+<div class="sechead"><h2>Answered questions</h2></div>
+<div class="grid">{qcards}</div></div></section>
 <section class="band soft"><div class="wrap g2">
 <div><h2>How to join in three steps</h2><ol class="prose" style="font-size:17px"><li><strong>Create a free GitHub account</strong> with your email at <a href="https://github.com/signup">github.com/signup</a>. It takes about a minute.</li><li><strong>Open a discussion space</strong> above, or click <em>Ask a question</em>.</li><li><strong>Write a clear title,</strong> add your country, industry and what you've tried, and post.</li></ol></div>
 <div class="card"><h3>Tips for questions that get great answers</h3><ul class="ticks" style="margin:12px 0 0"><li>Name the country or regulator: rules differ</li><li>Describe the task, site and people involved</li><li>Say what you've already checked</li><li>Remove company names and personal data</li><li>Mark the answer that helped, and say thanks</li></ul></div>
 </div></section>'''
     page("/community/", "Community Q&A | The EHS community", "Ask and answer health, safety, environment and sustainability questions with upvotes and accepted answers.", body, "/community/")
+    for q in QUESTIONS:
+        others = "".join(f'<li><a href="/community/q/{o["slug"]}/">{e(o["q"])}</a></li>' for o in QUESTIONS if o is not q)
+        body = f'''
+<section class="phead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / <a href="/community/">Community</a> / Question</div>
+<span class="tag o">{e(q["topic"])}</span><h1>{e(q["q"])}</h1><p class="lead">{e(q["detail"])}</p></div></section>
+<section class="band"><div class="wrap artgrid">
+<article class="prose"><h2>Answer</h2>
+<div class="byline"><div class="av">JA</div><div><strong>{e(AUTHOR)}</strong><br><span style="font-size:.9em">{e(CREDS)}</span></div></div>
+{q["a"]}</article>
+<aside class="aside"><div class="card"><h3>Have a different view?</h3><p>Add your answer or ask a follow-up in the community forum.</p><a class="btn p sm" style="margin-top:14px" href="{NEWQ}">Ask a question</a></div>
+<div class="card" style="margin-top:18px"><h3>More questions</h3><ul style="padding-left:1.1em;margin:0">{others}</ul></div></aside>
+</div></section>'''
+        page(f'/community/q/{q["slug"]}/', f'{q["q"]} | The EHS community', q["detail"], body, "/community/", ld={"@context":"https://schema.org","@type":"QAPage","mainEntity":{"@type":"Question","name":q["q"],"text":q["detail"],"answerCount":1,"datePublished":q["date"],"acceptedAnswer":{"@type":"Answer","text":re.sub("<[^>]+>"," ",q["a"]).strip()[:1500],"datePublished":q["date"],"author":{"@type":"Person","name":AUTHOR},"url":SITE+f'/community/q/{q["slug"]}/'}}})
 
 def articles():
     topics = sorted(set(a["topic"] for a in ARTICLES))
@@ -525,6 +543,7 @@ def search_page():
     idx=[{"t":"Community Q&A","u":"/community/","d":"Ask and answer questions"},{"t":"Calculators","u":"/calculators/","d":"Incident rates, noise, TWA, carbon, risk matrix, NIOSH lifting, heat index, fall clearance, ladder"},
          {"t":"Regulators worldwide","u":"/regulators/","d":"Official regulators by country"},{"t":"Safety calendar","u":"/calendar/","d":"Key awareness days"},{"t":"Exams and qualifications","u":"/exams/","d":"BCSP NEBOSH IOSH CIH ISO GRI IEMA"}]
     idx+=[{"t":a["title"],"u":f'/articles/{a["slug"]}/',"d":a["desc"],"k":"Article"} for a in ARTICLES]
+    idx+=[{"t":q["q"],"u":f'/community/q/{q["slug"]}/',"d":q["detail"],"k":"Q&A"} for q in QUESTIONS]
     idx+=[{"t":"Toolbox talk: "+t[1],"u":f"/toolbox-talks/{t[0]}/","d":t[3]+" "+" ".join(t[4]),"k":"Toolbox talk"} for t in TALKS]
     idx+=[{"t":h[1],"u":f"/topics/{h[0]}/","d":h[2],"k":"Topic"} for h in HUBS]
     idx+=[{"t":t[1],"u":f"/templates/{t[0]}/","d":t[2],"k":"Template"} for t in TEMPLATES]
@@ -539,7 +558,7 @@ def search_page():
     page("/search/","Search | The EHS community","Search articles, toolbox talks, templates, calculators, glossary and resources.",body)
 
 home(); community(); articles(); resources(); calculators(); exams(); about(); notfound(); toolbox(); glossary(); hubs(); regulators(); templates(); calendar(); search_page()
-urls = ["/topics/", "/templates/", "/regulators/", "/calendar/"] + [f"/topics/{h[0]}/" for h in HUBS] + [f"/templates/{t[0]}/" for t in TEMPLATES] + ["/", "/community/", "/articles/", "/toolbox-talks/", "/resources/", "/calculators/", "/exams/", "/glossary/", "/about/"] + [f"/toolbox-talks/{t[0]}/" for t in TALKS] + [f'/articles/{a["slug"]}/' for a in ARTICLES]
+urls = ["/topics/", "/templates/", "/regulators/", "/calendar/"] + [f"/topics/{h[0]}/" for h in HUBS] + [f"/templates/{t[0]}/" for t in TEMPLATES] + ["/", "/community/", "/articles/", "/toolbox-talks/", "/resources/", "/calculators/", "/exams/", "/glossary/", "/about/"] + [f"/toolbox-talks/{t[0]}/" for t in TALKS] + [f'/articles/{a["slug"]}/' for a in ARTICLES] + [f'/community/q/{q["slug"]}/' for q in QUESTIONS]
 with open(os.path.join(OUT, "sitemap.xml"), "w") as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 with open(os.path.join(OUT, "robots.txt"), "w") as f: f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
