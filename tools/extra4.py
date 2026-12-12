@@ -87,4 +87,32 @@ ARTICLES4 = [
 <h2>Whichever you choose</h2>
 <p>Learn the relevant codes, keep a record of real projects you have worked on, and add recognised certifications as your experience grows. Be wary of any course that promises a Gulf job or salary.</p>
 ''' + _partner(f'Ezdan Institute of Technology in Kollam teaches MEP, Electrical System Designing, Mechanical, Civil and Electrical QA/QC, and Oil &amp; Gas courses. Their <a href="{GUIDE}">course guide</a> compares all 12 programmes side by side.')),
+ dict(slug="hospital-administration-and-safety", title="Hospital administration and safety: what non-clinical hospital staff need to know",
+  topic="Careers & certifications", mins=6,
+  desc="Front office, operations and quality staff carry a big share of hospital safety: fire readiness, infection control, patient identification, violence prevention and incident reporting. A practical guide for hospital administration students in Kerala.",
+  body=f'''
+<p>When people think of hospital safety they picture doctors, nurses and the infection control team. In practice, a large part of safety in a hospital is organised by non-clinical staff: the front office, operations, facilities, HR and quality departments. If you are studying hospital administration, safety is part of your job from day one.</p>
+<h2>Why safety matters so much in hospitals</h2>
+<p>A hospital is a workplace with unusual risks. Patients may not be able to walk or understand instructions, the building runs 24 hours a day, oxygen and flammable materials are everywhere, and staff deal with distressed visitors. A small administrative slip, such as a wrong patient label or a blocked fire exit, can have serious consequences.</p>
+<h2>Five safety areas every hospital administrator should understand</h2>
+<h3>1. Fire safety and evacuation</h3>
+<p>Know the fire plan for your department: alarm points, extinguishers, evacuation routes and the method for moving patients who can't walk (horizontal evacuation to the next fire compartment is usually the first step). Keep corridors and exits clear, take part in drills and keep the drill records that accreditation assessors ask for.</p>
+<h3>2. Infection prevention support</h3>
+<p>Administrative staff set up the systems that make infection control work: waiting-area layout, hand-hygiene supplies at the front desk, segregation of biomedical waste in non-clinical areas, and quick routing of patients with infectious symptoms.</p>
+<h3>3. Patient identification and records</h3>
+<p>Correct registration, wristbands and medical records prevent wrong-patient errors. Use at least two identifiers (for example name and date of birth or hospital number), never just the bed number.</p>
+<h3>4. Workplace violence and staff safety</h3>
+<p>Front office and emergency coordinators meet angry or frightened relatives first. De-escalation training, clear visitor rules, alarm buttons and a reporting process protect both staff and patients.</p>
+<h3>5. Incident reporting and quality</h3>
+<p>Near misses, falls, equipment failures and complaints should be reported, investigated and fixed, without blame. Quality and accreditation programmes such as NABH in India expect documented incident reporting, audits and corrective actions.</p>
+<h2>Skills that help</h2>
+<ul>
+<li>Basic risk assessment: spot the hazard, judge the risk, choose a control</li>
+<li>Clear communication in Malayalam and English, especially in emergencies</li>
+<li>Record keeping: drills, training attendance, incident logs</li>
+<li>First aid and basic life support awareness</li>
+</ul>
+<h2>Growing further</h2>
+<p>Administrators who enjoy this side of the job often move into quality, facility or safety roles. Short courses such as IOSH Managing Safely, and later a Level 3 or Level 6 health and safety qualification, can support that move.</p>
+''' + _partner(f'Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, runs a Diploma in Hospital Administration with modules on hospital functions, management and quality, hospital and law. Read the <a href="https://ezdaninstituteoftechnology.blogspot.com/2026/12/hospital-administration-course-in.html">hospital administration course guide</a>.')),
 ]

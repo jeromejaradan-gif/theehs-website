@@ -56,4 +56,27 @@ QUESTIONS = [
 <p>Civil engineers have a third option, quantity surveying, if they like costing and contracts. And any engineer can move into HSE later.</p>
 <p>Ezdan's <a href="{GUIDE}">course guide</a> compares all 12 of its programmes side by side. See also <a href="/articles/mep-or-qa-qc-for-gulf-jobs/">MEP or QA/QC: which suits an engineer heading for Gulf projects?</a></p>
 {DISCLOSE}'''),
+ dict(slug="hospital-administration-career-kerala", topic="Careers & certifications", date="2026-12-12",
+  q="Is a hospital administration course a good career option after a degree in Kerala?",
+  detail="I have a B.Com degree and I'm interested in working in a hospital but not as a doctor or nurse. Is hospital administration a good choice, and what jobs can I get?",
+  a=f'''
+<p>Yes, for the right person. Every hospital, clinic and diagnostic centre needs administrative staff, and Kerala has a large private healthcare sector, so it is a steady field. It suits you if you like organising, solving problems and dealing with people calmly.</p>
+<p><strong>Typical entry roles:</strong></p>
+<ul>
+<li>Front office, OP or IP coordinator</li>
+<li>Patient relations or guest relations executive</li>
+<li>Billing and insurance (TPA) executive</li>
+<li>Medical records assistant</li>
+<li>Operations, HR, materials or marketing department staff</li>
+</ul>
+<p><strong>Before you choose a course, check:</strong></p>
+<ol>
+<li>The syllabus covers patient flow, billing and insurance, medical records, quality and hospital law.</li>
+<li>There is practical exposure: hospital visits, case studies, hospital software.</li>
+<li>What placement assistance includes. Be careful with anyone who promises a job or salary.</li>
+<li>Who awards the certificate.</li>
+</ol>
+<p>A B.Com background is useful for billing, insurance and finance roles. Start in a good hospital in Kerala; that experience matters a lot if you later apply to Gulf hospitals.</p>
+<p>Safety is part of the job too. See <a href="/articles/hospital-administration-and-safety/">Hospital administration and safety</a>. For one Kollam option, here's a guide to the <a href="https://ezdaninstituteoftechnology.blogspot.com/2026/12/hospital-administration-course-in.html">Diploma in Hospital Administration at Ezdan</a>.</p>
+{DISCLOSE}'''),
 ]
