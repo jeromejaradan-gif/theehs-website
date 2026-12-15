@@ -79,4 +79,20 @@ QUESTIONS = [
 <p>A B.Com background is useful for billing, insurance and finance roles. Start in a good hospital in Kerala; that experience matters a lot if you later apply to Gulf hospitals.</p>
 <p>Safety is part of the job too. See <a href="/articles/hospital-administration-and-safety/">Hospital administration and safety</a>. For one Kollam option, here's a guide to the <a href="https://ezdaninstituteoftechnology.blogspot.com/2026/12/hospital-administration-course-in.html">Diploma in Hospital Administration at Ezdan</a>.</p>
 {DISCLOSE}'''),
+ dict(slug="nvq-level-6-exam-portfolio-gulf", topic="Careers & certifications", date="2026-12-15",
+  q="Is there an exam in the NVQ Level 6 in health and safety, and can I do it while working in the Gulf?",
+  detail="I'm a safety officer in Qatar with four years' experience. People say the NVQ Level 6 has no exam. How is it assessed, and can I complete it from the Gulf?",
+  a=f'''
+<p>Correct, there is no written exam. The NVQ Level 6 in Occupational Health and Safety Practice is competence-based: you show that you already do the job, using evidence from your own workplace.</p>
+<p><strong>How it is assessed</strong></p>
+<ul>
+<li>A portfolio of work products you produced or led: risk assessments, inspection and audit reports, investigation reports, training records, emergency plans, policy reviews.</li>
+<li>Short reflective statements explaining what you did, why, and which law or standard applied.</li>
+<li>Witness testimony from your manager or client, assessor questioning and a professional discussion, usually online.</li>
+</ul>
+<p>The ProQual version has 10 mandatory units (532 guided learning hours); other awarding bodies such as NOCN use 8 mandatory plus optional units. Ask which awarding body your certificate comes from and read its specification.</p>
+<p><strong>From the Gulf?</strong> Yes, if your current role gives you the evidence. The work is done where you are and assessment is usually remote. The real risk is a role that doesn't cover every unit, for example if you never handle emergency planning or policy, so map your job against the units before you enrol.</p>
+<p>Plan it well: one serious incident investigation can provide evidence for several units at once. Evidence must be your own and current; templates copied from the internet get rejected.</p>
+<p>A step-by-step guide to the units and the evidence for each one: <a href="https://ezdaninstituteoftechnology.blogspot.com/2026/12/nvq-level-6-portfolio-guide-10-units.html">NVQ Level 6 portfolio guide</a>.</p>
+{DISCLOSE}'''),
 ]
