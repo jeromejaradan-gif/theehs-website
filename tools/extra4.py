@@ -115,4 +115,34 @@ ARTICLES4 = [
 <h2>Growing further</h2>
 <p>Administrators who enjoy this side of the job often move into quality, facility or safety roles. Short courses such as IOSH Managing Safely, and later a Level 3 or Level 6 health and safety qualification, can support that move.</p>
 ''' + _partner(f'Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, runs a Diploma in Hospital Administration with modules on hospital functions, management and quality, hospital and law. Read the <a href="https://ezdaninstituteoftechnology.blogspot.com/2026/12/hospital-administration-course-in.html">hospital administration course guide</a>.')),
+ dict(slug="route-to-cmiosh-for-indian-and-gulf-professionals", title="From safety officer to Chartered: a realistic route to CMIOSH for Indian and Gulf professionals",
+  topic="Careers & certifications", mins=6,
+  desc="What IOSH asks for before you can call yourself CMIOSH: the membership steps, the two Chartered routes (PDA and the experiential route), what each involves, and what to plan for if you work in India or the Gulf.",
+  body=f'''
+<p>CMIOSH (Chartered Member of IOSH) is one of the most recognised titles in health and safety, and many safety officers in India and the Gulf set it as a long-term goal. It is not a course you can buy. It is a membership grade you earn by showing IOSH that you work at a senior, strategic level. This guide explains the route as IOSH describes it, and how to plan it from where you are now.</p>
+<h2>Step 1: join IOSH and build up</h2>
+<p>To apply for Chartered, IOSH says you need to be a current member at Affiliate, Technical (TechIOSH) or Certified (CertIOSH) level. Most people move up in stages: a Level 3 qualification and some experience for TechIOSH, then a Level 6 qualification (or a relevant degree) and professional experience for CertIOSH.</p>
+<h2>Step 2: get the experience IOSH is looking for</h2>
+<p>IOSH describes Chartered membership as for experienced professionals with at least three years in senior roles. That means real strategic responsibility: advising leadership, owning the safety management system, leading organisation-wide improvements. Running a site's daily permits is valuable experience, but it is not yet the level IOSH means. Start keeping records of the bigger pieces of work you lead, because you will need evidence later.</p>
+<h2>Step 3: choose your Chartered route</h2>
+<h3>The Professional Development Assessment (PDA)</h3>
+<p>For Certified members. IOSH lists three parts: a knowledge assessment, an evidence portfolio and a professional discussion interview. IOSH says it can take up to 18 months. The PDA fee shown on IOSH's site in December 2026 was £550, for members with approved qualifications.</p>
+<h3>The experiential route</h3>
+<p>For professionals with five years of senior-level experience but no degree-level health and safety qualification. It has the same three parts and, according to IOSH, takes three to six months. The fee shown in December 2026 was £1,080.</p>
+<p>Once Chartered, the annual membership fee shown by IOSH was £207 a year. Check iosh.com for current fees before you apply; IOSH also mentions financial support for eligible members.</p>
+<h2>Planning tips for India and the Gulf</h2>
+<ul>
+<li><strong>Applications from outside the UK are welcome</strong> with the same requirements, so you don't need UK experience.</li>
+<li><strong>Pick an IOSH-accredited Level 6 qualification</strong> if you are still choosing one; it makes CertIOSH simpler.</li>
+<li><strong>Log CPD from day one.</strong> Professional development is part of the competence IOSH assesses.</li>
+<li><strong>Write evidence as you go.</strong> Short notes on projects you led, decisions you made and results you achieved will save months when you build the portfolio.</li>
+<li><strong>Find a mentor</strong> who already holds CMIOSH to review your evidence before you submit.</li>
+</ul>
+<h2>Common mistakes</h2>
+<ul>
+<li>Believing a short course or a Level 7 diploma alone makes you Chartered. Qualifications help with the academic part; Chartered still needs the assessment and senior experience.</li>
+<li>Waiting until the deadline to collect evidence.</li>
+<li>Describing team achievements without showing your own role in them.</li>
+</ul>
+''' + _partner('Ezdan Institute of Technology in Kollam has a step-by-step guide to the PDA in English, Malayalam and Hindi: <a href="https://ezdaninstituteoftechnology.blogspot.com/2026/12/how-to-become-cmiosh-iosh-professional.html">How to become CMIOSH</a>. Ezdan also offers Level 3 and Level 6 qualifications that lead towards TechIOSH and CertIOSH.')),
 ]
