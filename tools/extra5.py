@@ -6,6 +6,8 @@ AUTHOR = "Jerome Jacob Aradan"
 CREDS = "CSP · CMIOSH · NEBOSH IDip · 15+ years in HSE across India and the Gulf"
 DISCLOSE = '<p class="note" style="font-size:.92em;opacity:.8"><em>Disclosure: I work with Ezdan Institute of Technology, Kollam, on course guidance.</em></p>'
 
+from extra4 import _partner
+
 QUESTIONS = [
  dict(slug="best-fire-and-safety-course-kerala", topic="Careers & certifications", date="2026-12-11",
   q="Which is the best fire and safety course in Kollam or Kerala?",
@@ -95,4 +97,27 @@ QUESTIONS = [
 <p>Plan it well: one serious incident investigation can provide evidence for several units at once. Evidence must be your own and current; templates copied from the internet get rejected.</p>
 <p>A step-by-step guide to the units and the evidence for each one: <a href="https://ezdaninstituteoftechnology.blogspot.com/2026/12/nvq-level-6-portfolio-guide-10-units.html">NVQ Level 6 portfolio guide</a>.</p>
 {DISCLOSE}'''),
+ dict(slug="civil-engineer-qa-qc-quantity-surveying-or-safety", topic="Careers & certifications", date="2026-12-18",
+  q="Civil engineering fresher: should I choose QA/QC, quantity surveying or safety?",
+  detail="I finished civil engineering this year and I'm looking at site jobs in Kerala first and the Gulf later. I keep seeing QA/QC, quantity surveying and safety courses. How are the jobs different?",
+  a=f'''
+<p>All three put you on the same project, but your working day looks very different. Choose by the work, not by the course name.</p>
+<table>
+<thead><tr><th>Path</th><th>What fills the day</th><th>Suits you if</th></tr></thead>
+<tbody>
+<tr><td><strong>Civil QA/QC</strong></td><td>Checking formwork and rebar before a pour, watching slump and cube tests, inspecting finished work, writing inspection and non-conformance reports</td><td>You are careful, like standards and can say "not yet" to a busy site team</td></tr>
+<tr><td><strong>Quantity surveying</strong></td><td>Take-offs from drawings, bills of quantities, rates, variations and payment claims</td><td>You like numbers, contracts and mostly office-based work</td></tr>
+<tr><td><strong>Safety (HSE)</strong></td><td>Site walks, permits to work, toolbox talks, risk assessments, incident reports</td><td>You like talking to people and changing how work is done</td></tr>
+</tbody>
+</table>
+<p><strong>What employers ask for.</strong> Read real adverts before you decide. One civil QA/QC engineer advert we checked asks for a civil degree plus at least five years in construction quality, and a senior road and tunnel post asks for ten. So a fresher should aim first for trainee, lab technician or junior inspector work, and build a record there.</p>
+<p><strong>The overlap is useful.</strong> A QA/QC inspector who checks falsework before a concrete pour is also preventing a collapse. If you start in quality and later move to safety, that knowledge comes with you. The same inspection habits apply: a clear acceptance standard, a check, a signed record and follow-up until the problem is closed.</p>
+<p><strong>A quick test to run this week</strong></p>
+<ol>
+<li>Ask to shadow a QC inspector, a quantity surveyor and a safety officer for half a day each. Even one visit helps.</li>
+<li>Save 15 job adverts for the city or country you want and count which skills repeat.</li>
+<li>Ask any training centre what you will physically practise, who awards the certificate and what placement assistance includes. Walk away from a guaranteed job or salary.</li>
+</ol>
+<p>Mechanical engineers face a different choice: see <a href="/community/q/mep-or-qa-qc-mechanical-engineer-gulf/">MEP or QA/QC for a mechanical engineer</a>.</p>
+{_partner('Ezdan Institute of Technology runs a <a href="https://ezdaninstituteoftechnology.co.in/courses/diploma-in-civil-ndt-qa-qc/">Diploma in Civil NDT / QA / QC</a> for civil graduates and diploma holders, covering civil NDT methods, material and concrete testing, site inspection and quality documentation. Fees and batch dates are confirmed at free counselling.')}'''),
 ]
