@@ -120,4 +120,27 @@ QUESTIONS = [
 </ol>
 <p>Mechanical engineers face a different choice: see <a href="/community/q/mep-or-qa-qc-mechanical-engineer-gulf/">MEP or QA/QC for a mechanical engineer</a>.</p>
 {_partner('Ezdan Institute of Technology runs a <a href="https://ezdaninstituteoftechnology.co.in/courses/diploma-in-civil-ndt-qa-qc/">Diploma in Civil NDT / QA / QC</a> for civil graduates and diploma holders, covering civil NDT methods, material and concrete testing, site inspection and quality documentation. Fees and batch dates are confirmed at free counselling.')}'''),
+ dict(slug="electrical-engineer-design-or-site-first-job", topic="Careers & certifications", date="2026-12-20",
+  q="Electrical engineering fresher: should I start in design or on site?",
+  detail="I have a diploma in electrical engineering from Kerala. Some friends joined design offices as draftsmen, others went to sites in testing and commissioning. Which is the better first job if I want to work in the Gulf later?",
+  a=f'''
+<p>Both are good starts. The better one is the one that matches how you like to work, because you will learn fastest where you are interested.</p>
+<table>
+<thead><tr><th>Path</th><th>What fills the day</th><th>Suits you if</th></tr></thead>
+<tbody>
+<tr><td><strong>Electrical design</strong></td><td>Load calculations, cable sizing, lighting and power layouts, single-line diagrams, revising drawings after comments</td><td>You like drawings and numbers and can sit with a problem until the calculation is right</td></tr>
+<tr><td><strong>Site: QA/QC, testing and commissioning</strong></td><td>Inspecting installed work against drawings, witnessing tests such as continuity and insulation resistance, recording results, energising systems step by step</td><td>You like being on site, working with installation teams and following procedures exactly</td></tr>
+</tbody>
+</table>
+<p><strong>Each path makes you better at the other.</strong> A designer who has seen cables pulled and panels tested draws things that can actually be built. A site engineer who understands the load schedule spots mistakes before they are switched on. Many senior electrical engineers have done both.</p>
+<p><strong>Safety is part of both jobs.</strong> On site, nothing is tested or energised without isolation, lock-out and a permit, and the person testing must prove the circuit is dead before touching it. In design, protective devices and earthing are chosen so that a fault clears quickly. Learn these habits early; they matter more than any software.</p>
+<p><strong>For the Gulf later</strong></p>
+<ol>
+<li>Keep a record of what you actually did: drawings you produced, or systems you tested and commissioned, with dates.</li>
+<li>Read 15 adverts for the roles you want and note what repeats: years of experience, software, authority approvals.</li>
+<li>Expect employers to ask for experience as well as a diploma. Your first one or two years in India count.</li>
+</ol>
+<p>Before you pay for any course, ask what you will practise with your own hands, who awards the certificate and what placement assistance includes. Walk away from anyone who promises a guaranteed job or salary.</p>
+<p>See also: <a href="/articles/electrical-testing-before-energising/">Before you energise: electrical testing and isolation checks for site teams</a>.</p>
+{_partner('Ezdan Institute of Technology in Kollam runs a <a href="https://ezdaninstituteoftechnology.co.in/courses/diploma-in-electrical-system-designing/">Diploma in Electrical System Designing</a> (load calculations, cable sizing, lighting and power layouts, drawings) and a Diploma in Electrical QA / QC, for electrical graduates and diploma holders. Fees and batch dates are confirmed at free counselling.')}'''),
 ]
