@@ -145,4 +145,56 @@ ARTICLES4 = [
 <li>Describing team achievements without showing your own role in them.</li>
 </ul>
 ''' + _partner('Ezdan Institute of Technology in Kollam has a step-by-step guide to the PDA in English, Malayalam and Hindi: <a href="https://ezdaninstituteoftechnology.blogspot.com/2026/12/how-to-become-cmiosh-iosh-professional.html">How to become CMIOSH</a>. Ezdan also offers Level 3 and Level 6 qualifications that lead towards TechIOSH and CertIOSH.')),
+ dict(slug="electrical-testing-before-energising", title="Before you energise: electrical testing and isolation checks for site teams",
+  topic="Safety", mins=6,
+  desc="What should be checked before an electrical installation is switched on: inspection, the dead tests in order, proving dead, locking off, and the questions safety and QC staff should ask.",
+  body=f'''
+<p>The day a new electrical system goes live is one of the riskiest days on a project. Yesterday the cables were harmless. Today they are not, and the painter in the next room may not know. This guide explains the checks that should come first, in plain language, for safety officers, QC inspectors and supervisors. It is not a work procedure: testing and isolation are for competent electrical people following your local rules and the project documents.</p>
+<h2>1. Inspect first, test second</h2>
+<p>The international standard for checking low-voltage installations, IEC 60364-6, puts inspection before testing, and normally before the installation is energised. Many faults need no instrument: damaged cable, a missing cover, a loose gland, the wrong breaker size, no label. Finding them by eye is cheaper and safer than finding them with the power on.</p>
+<h2>2. Test in a sensible order</h2>
+<p>The 2006 edition of IEC 60364-6 gives a preferred sequence for tests. A shortened version looks like this:</p>
+<table>
+<thead><tr><th>Test</th><th>The question it answers</th></tr></thead>
+<tbody>
+<tr><td>Continuity of conductors</td><td>Is the protective earth path complete?</td></tr>
+<tr><td>Insulation resistance</td><td>Is current able to leak where it should not?</td></tr>
+<tr><td>Automatic disconnection</td><td>Will the supply cut off quickly enough in a fault?</td></tr>
+<tr><td>Polarity and phase sequence</td><td>Are the conductors connected the right way round?</td></tr>
+<tr><td>Functional tests</td><td>Do switches, interlocks and controls work as intended?</td></tr>
+</tbody>
+</table>
+<p>The order matters. Continuity comes first because later protection depends on a sound earth. For circuits up to 500 V, the same edition asks for insulation resistance of at least 1 megohm, measured with a 500 V d.c. test voltage. Your project specification or national rules may ask for more, so use the current edition and the approved inspection and test plan (ITP).</p>
+<p>If a test fails, fix the fault and repeat that test. Also repeat any earlier test the fault could have affected. A new reading written over an old one is not a repeat test.</p>
+<h2>3. Isolate, lock off and prove dead</h2>
+<p>If anyone has to go back into the system, treat it as live until it is proved otherwise. UK guidance from Electrical Safety First on safe isolation includes these points:</p>
+<ol>
+<li>Identify the correct point of isolation. Do not rely on an old label.</li>
+<li>Switch off and lock it off with a proper safety lock. The person doing the work keeps the key. Tape over a breaker is not a lock.</li>
+<li>Put up a warning notice at the point of isolation.</li>
+<li>Check the voltage detector on a proving unit or known live source, test every conductor, then check the detector again.</li>
+</ol>
+<p>That last check catches the detector that failed halfway through. The same guidance advises against multimeters and non-contact &quot;voltage pens&quot; for proving a circuit dead; a proper two-pole voltage detector or test lamp is the right tool.</p>
+<h2>4. Control the moment of switching on</h2>
+<ul>
+<li>Agree one person who can authorise energising, and write the name down.</li>
+<li>Tell every trade working near the system, not only the electricians.</li>
+<li>Walk the circuit. Are all covers on and all ends terminated?</li>
+<li>Change the signs from &quot;not in use&quot; to &quot;live&quot; at the same time as the status changes.</li>
+<li>Record what was energised, when and by whom.</li>
+</ul>
+<h2>Five questions a safety officer can ask</h2>
+<ol>
+<li>Can I see the signed test sheets for this board, not the one next to it?</li>
+<li>Is the test instrument in date for calibration?</li>
+<li>Who holds the keys to the locks on this system?</li>
+<li>Which other teams are working on this circuit&#x27;s route today?</li>
+<li>What happens if a test fails at five o&#x27;clock on handover day?</li>
+</ol>
+<p>The answer to the last one tells you most about the site.</p>
+<h2>Quality and safety are checking the same thing</h2>
+<p>An electrical QC inspector looks for compliance with the drawings and the specification. A safety officer looks for people who could get hurt. Before energising, both need the same evidence: a finished inspection, passed tests, control of the locks and a clear record. Doing that walk together saves time and closes gaps.</p>
+<p>Related reading: <a href="/articles/permit-to-work-that-works/">permit to work that works</a> and <a href="/articles/year-end-rush-fitout-sites/">the year-end rush on fit-out sites</a>.</p>
+<p style="font-size:.9em">Sources: IEC 60364-6:2006 (Low-voltage electrical installations, Part 6: Verification; a newer edition exists); <a href="https://electricalsafetyfirst.org.uk/media/1vrd5ee1/best_practice-guide-2_issue-4-1.pdf">Electrical Safety First, Best Practice Guide 2</a>; <a href="https://www.hse.gov.uk/electricity/information/general.htm">HSE electrical safety guidance</a>. Checked December 2026.</p>
+''' + _partner('Ezdan Institute of Technology in Kollam runs a <a href="https://ezdaninstituteoftechnology.co.in/courses/diploma-in-electrical-qa-qc/">Diploma in Electrical QA / QC</a> for electrical graduates and diploma holders, covering electrical testing, commissioning, inspection and test plans, and compliance documentation.')),
 ]
