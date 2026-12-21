@@ -197,4 +197,55 @@ ARTICLES4 = [
 <p>Related reading: <a href="/articles/permit-to-work-that-works/">permit to work that works</a> and <a href="/articles/year-end-rush-fitout-sites/">the year-end rush on fit-out sites</a>.</p>
 <p style="font-size:.9em">Sources: IEC 60364-6:2006 (Low-voltage electrical installations, Part 6: Verification; a newer edition exists); <a href="https://electricalsafetyfirst.org.uk/media/1vrd5ee1/best_practice-guide-2_issue-4-1.pdf">Electrical Safety First, Best Practice Guide 2</a>; <a href="https://www.hse.gov.uk/electricity/information/general.htm">HSE electrical safety guidance</a>. Checked December 2026.</p>
 ''' + _partner('Ezdan Institute of Technology in Kollam runs a <a href="https://ezdaninstituteoftechnology.co.in/courses/diploma-in-electrical-qa-qc/">Diploma in Electrical QA / QC</a> for electrical graduates and diploma holders, covering electrical testing, commissioning, inspection and test plans, and compliance documentation.')),
+ dict(slug="warehouse-loading-bay-forklift-safety", title="Loading bays and forklifts: keeping people and vehicles apart in a warehouse",
+  topic="Safety", mins=5,
+  desc="A practical guide to loading bay and forklift safety for warehouse supervisors: separate routes, stopping lorries driving off early, visiting drivers, blind corners and a ten-minute check.",
+  body=f'''
+<p>A warehouse can look calm next to a construction site. Then a lorry backs in, two forklifts start moving, and a clerk walks across the bay with a delivery note in his hand. That moment is one of the most serious risks in the building. This guide is for supervisors, storekeepers and safety officers who want to control it.</p>
+<h2>1. Separate the routes first</h2>
+<p>Britain&#x27;s Health and Safety Executive (HSE) says the most effective protection is to keep pedestrians away from vehicle activity, preferably on entirely separate routes. Where routes have to run close together, it recommends physical barriers where reasonably practicable. In the United States, OSHA gives similar advice and treats painted walkways as the option for places where barriers cannot be used.</p>
+<p>So paint is where you end up, not where you start. Ask in this order:</p>
+<ol>
+<li>Can people use a different door from the forklifts?</li>
+<li>If not, can a rail or barrier stand between them?</li>
+<li>If not, is there a marked walkway, a mirror at the blind corner and a speed limit that people obey?</li>
+</ol>
+<h2>2. Stop the lorry leaving too early</h2>
+<p>One of the worst loading bay events is simple: the driver thinks loading has finished and pulls away while a forklift is still going in or out. HSE says there must be safeguards against this. Its examples include:</p>
+<ul>
+<li>traffic lights at the bay;</li>
+<li>vehicle or trailer restraints;</li>
+<li>the person in charge of loading keeps the keys or the paperwork until it is safe to move.</li>
+</ul>
+<p>The last one costs nothing. Choose one method, write it down and use it for every vehicle, including the regular driver everyone knows. Parking brakes on both the truck and the trailer should always be on.</p>
+<h2>3. Keep the loading area nearly empty</h2>
+<p>HSE&#x27;s rule is short: nobody should be in the loading area if they are not needed there. That includes visiting drivers. Give them a safe place to wait, with easy access to a toilet and refreshments, and avoid leaving them in the cab during loading. If a driver has to watch the load, mark a safe spot for that.</p>
+<p>In hot months in Kerala or the Gulf, a shaded waiting area is also a heat measure. A driver with nowhere to sit will stand in the only shade available, and that is often inside your bay.</p>
+<h2>4. Forklift habits worth checking</h2>
+<table>
+<thead><tr><th>What to look for</th><th>What OSHA&#x27;s guidance says</th></tr></thead>
+<tbody>
+<tr><td>Load blocks the view</td><td>Do not move without a clear view; use a spotter for blind spots</td></tr>
+<tr><td>Corners, doorways, aisles</td><td>Slow down and sound the horn</td></tr>
+<tr><td>Someone crosses the route</td><td>Stop, and wait until they have passed</td></tr>
+<tr><td>Raised forks or load</td><td>Nobody stands or walks underneath</td></tr>
+</tbody>
+</table>
+<p>Watch for ten minutes without announcing it. What you see then is the real standard, not the one in the procedure.</p>
+<h2>5. Shift change is a risk of its own</h2>
+<p>At shift change, more people are on foot and fewer are paying attention. HSE suggests your risk assessment should cover it, for example by stopping lorry movements during that time. Fifteen quiet minutes at the gate is a small price.</p>
+<h2>A ten-minute loading bay check</h2>
+<ol>
+<li>Stand at the bay. How many people are there who are not needed?</li>
+<li>Ask the forklift operator: how do you know this lorry will not move?</li>
+<li>Follow the clerk&#x27;s walking route from the office to the bay. Where does it cross the forklift route?</li>
+<li>Look at the barriers and door frames. Fresh scrapes are near misses nobody reported.</li>
+<li>Ask a visiting driver where he was told to wait.</li>
+</ol>
+<p>Write down three things to fix, with a name and a date for each. Then repeat the check next month at a different hour.</p>
+<h2>Why logistics staff should know this</h2>
+<p>Safety officers visit the warehouse. Logistics coordinators and warehouse supervisors run it. They decide when vehicles arrive, how many come at once and where goods are stacked, and those decisions set the level of risk long before a forklift moves. Spreading delivery slots across the day can do more for safety than another poster.</p>
+<p>Follow the law that applies where you work: these sources are British and American, and India and each Gulf state have their own rules on lifting equipment and operator training. Related reading: <a href="/toolbox-talks/manual-handling/">manual handling toolbox talk</a> and <a href="/articles/hierarchy-of-controls-in-practice/">the hierarchy of controls in practice</a>.</p>
+<p style="font-size:.9em">Sources: HSE on <a href="https://www.hse.gov.uk/workplacetransport/information/loading.htm">loading and unloading</a>, the <a href="https://www.hse.gov.uk/workplacetransport/checklist/section6.htm">workplace transport checklist</a>, <a href="https://www.hse.gov.uk/logistics/warehousing.htm">warehousing</a> and <a href="https://www.hse.gov.uk/logistics/lorries.htm">lorries</a>; OSHA on <a href="https://www.osha.gov/etools/powered-industrial-trucks/workplace/pedestrian-traffic">forklifts and pedestrian traffic</a>. Checked December 2026.</p>
+''' + _partner('Ezdan Institute of Technology in Kollam runs a <a href="https://ezdaninstituteoftechnology.co.in/courses/diploma-in-logistics-and-supply-chain-management/">Diploma in Logistics Operations &amp; Supply Chain Management</a> for Plus Two students, graduates and career changers, covering warehousing, inventory control, transport management, procurement and supply chain planning.')),
 ]
