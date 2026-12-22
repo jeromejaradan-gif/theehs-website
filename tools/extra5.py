@@ -143,4 +143,30 @@ QUESTIONS = [
 <p>Before you pay for any course, ask what you will practise with your own hands, who awards the certificate and what placement assistance includes. Walk away from anyone who promises a guaranteed job or salary.</p>
 <p>See also: <a href="/articles/electrical-testing-before-energising/">Before you energise: electrical testing and isolation checks for site teams</a>.</p>
 {_partner('Ezdan Institute of Technology in Kollam runs a <a href="https://ezdaninstituteoftechnology.co.in/courses/diploma-in-electrical-system-designing/">Diploma in Electrical System Designing</a> (load calculations, cable sizing, lighting and power layouts, drawings) and a Diploma in Electrical QA / QC, for electrical graduates and diploma holders. Fees and batch dates are confirmed at free counselling.')}'''),
+ dict(slug="smp-or-csp-without-a-degree", topic="Careers & certifications", date="2026-12-22",
+  q="No degree, but 12 years as a safety supervisor: is the BCSP SMP or the CSP the right goal?",
+  detail="I have a diploma, not a degree. I have worked as a safety supervisor and now run the safety programme on a large site in the Gulf. People keep telling me to get the CSP. Can I, and what about the SMP?",
+  a=f'''
+<p>Start with the rules, because they decide this more than anything else. BCSP sets them and changes them, so confirm everything on <a href="https://www.bcsp.org/" rel="nofollow">bcsp.org</a> before you apply. This is how they read on 22 December 2026.</p>
+<table>
+<thead><tr><th></th><th>CSP</th><th>SMP</th></tr></thead>
+<tbody>
+<tr><td><strong>Education</strong></td><td>At least a bachelor's degree in any field</td><td>No minimum education</td></tr>
+<tr><td><strong>Experience</strong></td><td>Four years of professional-level safety work (at least half of it preventive)</td><td>Ten years, with at least 35% of your tasks spent managing safety programmes, processes, procedures or people</td></tr>
+<tr><td><strong>Other entry rule</strong></td><td>A qualifying credential first, such as the ASP</td><td>None listed</td></tr>
+<tr><td><strong>Exam</strong></td><td>5.5 hours, computer-based, Pearson centres</td><td>4.5 hours, computer-based, Pearson centres</td></tr>
+</tbody>
+</table>
+<p><strong>So, in your case:</strong> without a bachelor's degree, the CSP is not open to you today. The SMP may be, if you can show ten years in which a real share of your work was managing safety: running the programme, writing and reviewing procedures, leading a safety team, reporting performance to management. Twelve years as a supervisor does not count automatically; it depends on what you actually did, and BCSP decides.</p>
+<p><strong>Is the SMP a lesser credential?</strong> It is different, not a junior CSP. It is aimed at people who manage safety systems and teams. It was called the Safety Management Specialist (SMS) until BCSP renamed it in March 2025, so you will still see the old name in some job adverts.</p>
+<p><strong>Things to do before you pay anyone</strong></p>
+<ol>
+<li>Write down your last ten years job by job, with dates and the management tasks in each. Ask your employers for letters that describe those tasks.</li>
+<li>Read the SMP exam blueprint on bcsp.org. BCSP has said the SMP exam will be updated for all candidates on 1 February 2027, so make sure your study material matches the current version.</li>
+<li>Check whether the adverts you want name the CSP, the SMP or either. If the CSP is essential for your target jobs, a degree (for example by distance learning) may be the longer-term step.</li>
+</ol>
+<p>Be wary of any course that promises a pass, a job or a salary. A good provider will check your eligibility honestly before taking your money.</p>
+{_partner('Ezdan Institute of Technology in Kollam prepares candidates for the <a href="https://ezdaninstituteoftechnology.co.in/courses/smp-safety-management-professional/">BCSP Safety Management Professional (SMP)</a>, with an eligibility check, a study plan built on the exam blueprint and practice questions. The certification is awarded by BCSP.')}
+{DISCLOSE}
+'''),
 ]
