@@ -5,6 +5,7 @@ from extra import TALKS, GLOSSARY, MORE_ARTICLES
 from extra3 import ARTICLES3
 from extra4 import ARTICLES4
 from extra6 import ARTICLES6
+from extra7 import ARTICLES7
 from extra5 import QUESTIONS, AUTHOR, CREDS
 from extra2 import HUBS, REGULATORS, TEMPLATES, INSPECTION, INCIDENT, HOTWORK, CALENDAR
 OUT = sys.argv[1]
@@ -172,7 +173,7 @@ ARTICLES = [
 <p>ESG reporting brings EHS data in front of boards and investors. Professionals who understand both worlds can show that safety and environmental performance are business issues, not just compliance costs. Try the <a href="/calculators/#carbon">carbon footprint calculator</a> for a first estimate of Scope 1 and 2 emissions.</p>
 <p>Working on BRSR, GRI or CSRD reporting? <a href="{DISC}">Ask the community how others handle it.</a></p>'''),
 ]
-ARTICLES += MORE_ARTICLES + ARTICLES3 + ARTICLES4 + ARTICLES6
+ARTICLES += MORE_ARTICLES + ARTICLES3 + ARTICLES4 + ARTICLES6 + ARTICLES7
 
 RESOURCES = [
  ("Standards & law","ILO: Occupational safety and health","International Labour Organization","Conventions, codes of practice and global statistics.","https://www.ilo.org/topics-and-sectors/safety-and-health-work"),
@@ -336,7 +337,9 @@ def articles():
 <aside class="aside"><div class="card"><h3>Discuss this article</h3><p>Questions or a different view? Start a thread in the community.</p><a class="btn p sm" style="margin-top:14px" href="{NEWQ}">Ask a question</a></div>
 <div class="card" style="margin-top:18px"><h3>More articles</h3><ul style="padding-left:1.1em;margin:0">{others}</ul></div></aside>
 </div></section>'''
-        page(f'/articles/{a["slug"]}/', f'{a["title"]} | The EHS community', a["desc"], body, "/articles/", ld={"@context":"https://schema.org","@type":"Article","headline":a["title"],"description":a["desc"],"author":{"@type":"Organization","name":"The EHS community"},"publisher":{"@type":"Organization","name":"The EHS community"},"mainEntityOfPage":SITE+f'/articles/{a["slug"]}/'})
+        page(f'/articles/{a["slug"]}/', f'{a["title"]} | The EHS community', a["desc"], body, "/articles/", ld={"@context":"https://schema.org","@type":"Article","headline":a["title"],"description":a["desc"],"author":{"@type":"Organization","name":"The EHS community"},"publisher":{"@type":"Organization","name":"The EHS community"},"mainEntityOfPage":SITE+f'/articles/{a["slug"]}/'} if not a.get("faq") else [
+            {"@context":"https://schema.org","@type":"Article","headline":a["title"],"description":a["desc"],"author":{"@type":"Organization","name":"The EHS community"},"publisher":{"@type":"Organization","name":"The EHS community"},"mainEntityOfPage":SITE+f'/articles/{a["slug"]}/'},
+            {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":t}} for q, t in a["faq"]]}])
 
 def resources():
     cats = []

@@ -13,7 +13,7 @@ HUBS = [
  ("noise","Noise and hearing","Noise-induced hearing loss is permanent but preventable. Measure dose, reduce at source and protect hearing.",
   ["ppe"],[],["dB(A)","Exchange rate (noise)","TWA"],[("noise","Noise dose & TWA")]),
  ("heat-stress","Heat stress","In hot climates heat illness is a leading seasonal risk for outdoor workers. Measure heat, schedule around it and acclimatise people.",
-  ["heat-stress"],["heat-stress-gcc-india"],["WBGT"],[("heat","Heat index")]),
+  ["heat-stress"],["heat-stress-gcc-india","osha-heat-rule-status"],["WBGT"],[("heat","Heat index")]),
  ("electrical-safety","Electrical safety","Electric shock, arc flash and fire. Isolate, prove dead and keep equipment maintained.",
   ["electrical-safety"],["permit-to-work-that-works"],["LOTO","PTW"],[]),
  ("construction","Construction safety","Construction carries some of the highest injury rates worldwide: falls, struck-by, excavations, lifting and electrical work.",
@@ -25,7 +25,7 @@ HUBS = [
  ("sustainability-esg","Sustainability and ESG","Environmental performance, emissions and ESG reporting, where EHS data meets the boardroom.",
   [],["ehs-data-in-esg-reporting"],["ESG","BRSR","CSRD","GHG Protocol","GRI 403","Scope 1, 2, 3","Carbon footprint","ISO 14001"],[("carbon","Carbon footprint")]),
  ("careers","Careers and qualifications","Plan your next credential, prepare for exams and grow as an EHS professional.",
-  [],["how-to-prepare-for-the-csp-exam","leading-and-lagging-indicators"],[],[]),
+  [],["how-to-prepare-for-the-csp-exam","csp-certification-requirements-cost","nebosh-igc-guide-2026-changes","safety-manager-salary","leading-and-lagging-indicators"],[],[]),
 ]
 
 # Regulators: region, country, body, url, note
