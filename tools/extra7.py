@@ -1018,7 +1018,7 @@ ARTICLES7 = [
   "California, Colorado, Maryland, Minnesota, Nevada, Oregon and Washington have rules in place. Their coverage differs, and Colorado's applies only "
   'to agriculture.')],
   body='''
-<p><em>Status checked 23 December 2026. We'll update this page when the rule moves.</em></p>
+<p><em>Status checked 24 December 2026. We'll update this page when the rule moves.</em></p>
 <p><strong>There is no final federal OSHA heat rule.</strong> OSHA proposed one in August 2024, and its latest regulatory agenda schedules a supplemental proposal for December 2026 and final action for October 2027. We found no sign that the supplemental proposal had been published when we checked. Those dates are targets, and OSHA can miss them.</p>
 <p><strong>You can still be inspected and cited for heat today.</strong> OSHA uses the General Duty Clause and a heat enforcement programme that it renewed in April 2026 for up to five years. Several states have their own rules as well.</p>
 <h2>Timeline</h2>

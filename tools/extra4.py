@@ -248,4 +248,77 @@ ARTICLES4 = [
 <p>Follow the law that applies where you work: these sources are British and American, and India and each Gulf state have their own rules on lifting equipment and operator training. Related reading: <a href="/toolbox-talks/manual-handling/">manual handling toolbox talk</a> and <a href="/articles/hierarchy-of-controls-in-practice/">the hierarchy of controls in practice</a>.</p>
 <p style="font-size:.9em">Sources: HSE on <a href="https://www.hse.gov.uk/workplacetransport/information/loading.htm">loading and unloading</a>, the <a href="https://www.hse.gov.uk/workplacetransport/checklist/section6.htm">workplace transport checklist</a>, <a href="https://www.hse.gov.uk/logistics/warehousing.htm">warehousing</a> and <a href="https://www.hse.gov.uk/logistics/lorries.htm">lorries</a>; OSHA on <a href="https://www.osha.gov/etools/powered-industrial-trucks/workplace/pedestrian-traffic">forklifts and pedestrian traffic</a>. Checked December 2026.</p>
 ''' + _partner('Ezdan Institute of Technology in Kollam runs a <a href="https://ezdaninstituteoftechnology.co.in/courses/diploma-in-logistics-and-supply-chain-management/">Diploma in Logistics Operations &amp; Supply Chain Management</a> for Plus Two students, graduates and career changers, covering warehousing, inventory control, transport management, procurement and supply chain planning.')),
+ dict(slug="toolbox-talks-that-change-behaviour", title="Toolbox talks and inductions that change what people do on site",
+  topic="Safety", mins=5,
+  desc="Most toolbox talks end with a signed sheet and no change on site. A practical guide for safety officers and supervisors: plan, deliver in the workers' language, and check what changed.",
+  body=f'''
+<p>On most sites the toolbox talk is a daily ritual. Workers stand in a half circle, someone reads from a sheet, everyone signs the attendance list and work starts. The sheet proves the talk happened. It does not prove anyone learned anything. This guide is for safety officers, supervisors and site engineers who give talks and inductions as part of the job and want them to work.</p>
+<h2>1. Start from a problem you have seen</h2>
+<p>The best topic is the one you saw yesterday: a ladder footed on loose blocks, a grinder without its guard, a permit signed before the gas test. A real example from this site beats a generic talk every time, because people recognise the place and the task.</p>
+<p>Before you speak, write one sentence: <em>after this talk, people will ...</em> If you cannot finish that sentence with an action you could watch someone do, the topic is too broad.</p>
+<h2>2. Speak the language of the crew</h2>
+<p>On sites in Kerala and the Gulf a crew can include Malayalam, Hindi, Tamil, Bengali, Nepali and Urdu speakers. A talk given only in English reaches the supervisors and passes over the people doing the work. Use a trusted bilingual worker to repeat the key points, keep sentences short, and show rather than tell: hold up the harness, point at the anchor.</p>
+<h2>3. Keep it short and make people talk</h2>
+<ul>
+<li>Five to ten minutes is enough for one point. Two points become none.</li>
+<li>Ask open questions: \u201cWhere on this job could this happen?\u201d works better than \u201cDo you understand?\u201d, which always gets a yes.</li>
+<li>Ask one worker to show the correct method. If he gets it wrong, you have found the real training need.</li>
+<li>End with the single action, repeated once.</li>
+</ul>
+<h2>4. Inductions: less slideshow, more walking</h2>
+<p>A new starter remembers little of a long induction video. What sticks is the walk: where the muster point is, where the fire extinguishers and first aid box are, which areas need a permit, who the supervisor is. Keep the classroom part short and finish with a guided walk and three questions the new person must answer before starting work.</p>
+<h2>5. Check what changed</h2>
+<p>This is the step most sites skip. Training has worked when the behaviour on site changes, not when the sheet is signed. Simple ways to check:</p>
+<table>
+<thead><tr><th>Check</th><th>When</th></tr></thead>
+<tbody>
+<tr><td>Ask two workers to explain the point in their own words</td><td>Straight after the talk</td></tr>
+<tr><td>Watch the task the talk was about, without announcing it</td><td>Within a week</td></tr>
+<tr><td>Look for the same issue in inspections and near-miss reports</td><td>Over the next month</td></tr>
+</tbody>
+</table>
+<p>If nothing changed, do not repeat the same talk louder. Ask why: missing equipment, time pressure or an unclear instruction are often the real causes, and no talk will fix them.</p>
+<h2>6. Keep records that mean something</h2>
+<p>Keep the attendance sheet, but add the topic, the one action, who delivered it and what you saw when you checked. Over a year this becomes evidence of a working training system. It is also a useful record for anyone building a career as a trainer: some trainer certifications ask you to show the hours of teaching or training you have delivered.</p>
+<h2>Trainers are made, not born</h2>
+<p>Many good safety officers are poor trainers at first, and that is normal. Planning a session, matching it to the audience and checking the result are skills that can be learned. If training is a large part of your job, a structured course in instructional design and delivery is worth considering. One example is the Certified Instructional Trainer (CIT) from the US Board of Certified Safety Professionals, which asks for at least 135 hours of teaching, training or development in safety, health or environment and a pass in its exam (<a href="https://www.bcsp.org/certified-instructional-trainer-cit">BCSP CIT page</a>).</p>
+<p>Follow the law and client rules that apply where you work: India and each Gulf state set their own training and induction requirements.</p>
+''' + _partner('Ezdan Institute of Technology in Kollam prepares safety trainers for the BCSP CIT exam, with an eligibility check and a study plan: <a href="https://ezdaninstituteoftechnology.co.in/courses/cit-certified-instructional-trainer/">CIT course details</a>.')),
+ dict(slug="first-90-days-as-a-safety-steward-or-fire-watch", title="Your first 90 days as a safety steward or fire watch",
+  topic="Careers & certifications", mins=6,
+  desc="What a new safety steward or fire watch actually does in the first three months on site, the mistakes freshers make, and the habits that lead to the next role.",
+  body=f'''
+<p>Most safety careers in Kerala and the Gulf start with a junior role: safety steward, safety assistant or fire watch. Freshers often arrive expecting to inspect, advise and write reports. The first weeks are usually simpler and more physical than that, and how you handle them decides how quickly you move up. This is a practical guide to the first 90 days.</p>
+<h2>Weeks 1 to 2: learn the site before you correct anyone</h2>
+<p>You will be given an induction, a helmet and a supervisor. Use the first two weeks to learn the ground:</p>
+<ul>
+<li>Walk the whole site twice a day. Learn where the muster points, fire extinguishers, first aid boxes, eyewash stations and emergency exits are without looking at the plan.</li>
+<li>Learn who issues permits, who signs them and which jobs need one on this site.</li>
+<li>Learn the names of the foremen. Workers listen to their foreman first.</li>
+<li>Read the site's emergency plan and ask what the last real emergency was.</li>
+</ul>
+<p>Resist the urge to stop work over every small thing in week one. Note what you see, ask your supervisor how this site handles it, and act when the risk is serious.</p>
+<h2>What a fire watch actually does</h2>
+<p>A fire watch is posted during and after hot work such as welding, cutting and grinding. The job is to stay with the task, not to wander:</p>
+<table>
+<thead><tr><th>Before the work</th><th>During the work</th><th>After the work</th></tr></thead>
+<tbody>
+<tr><td>Check the permit covers this job and this place. Move or cover combustibles. Check the extinguisher is the right type, charged and within reach.</td><td>Watch for sparks travelling through gaps, down shafts and onto lower floors. Keep the area clear of people who do not need to be there. Stop the work if conditions change.</td><td>Stay for the period the permit or site rules set, and check hidden spaces, the far side of walls and the floor below for smouldering material before you sign off.</td></tr>
+</tbody>
+</table>
+<p>The most common failure is leaving early because the welder has finished. Fires from hot work often start after the work has stopped.</p>
+<h2>What a safety steward actually does</h2>
+<p>A steward is the safety officer's eyes on the ground. Expect to do daily checks of scaffold tags, ladders, barricades, housekeeping and PPE; help with toolbox talks; check that permits are displayed at the work area; and report near misses. Much of the value is in reporting clearly: what you saw, where, when and what you did about it.</p>
+<h2>Mistakes freshers make</h2>
+<ol>
+<li><b>Shouting instead of explaining.</b> A worker who is embarrassed in front of his crew will do the right thing while you watch and the old thing when you leave.</li>
+<li><b>Writing vague reports.</b> \u201cHousekeeping poor\u201d helps nobody. \u201cCable across walkway at level 3 stair, tripped one worker, cable rerouted 10:20\u201d is a record.</li>
+<li><b>Hiding mistakes.</b> If you missed something, say so early. Safety teams trust people who report their own errors.</li>
+<li><b>Collecting certificates instead of experience.</b> In the first year, a notebook of real observations is worth more than another short course.</li>
+</ol>
+<h2>Days 60 to 90: build the evidence for your next step</h2>
+<p>By the third month, start keeping a simple log: inspections you did, near misses you reported, toolbox talks you helped with, and anything you fixed. Keep it factual and do not copy confidential client documents. When you later apply for a safety officer role, or for a portfolio-based qualification, this record shows what you can do.</p>
+<p>Ask your supervisor what the next role on the site requires, and what he would want to see from you before recommending you for it. That conversation is often the start of a promotion.</p>
+<p>Site rules and the law differ between India and each Gulf state, and between clients. Always follow the permit system and the instructions that apply where you work. Related reading: <a href="/articles/become-a-safety-officer-in-kerala/">how to become a safety officer in Kerala</a> and <a href="/articles/toolbox-talks-that-change-behaviour/">toolbox talks that change behaviour</a>.</p>
+''' + _partner('Ezdan Institute of Technology in Kollam runs practical safety, engineering and management diplomas. Its guide to <a href="https://ezdaninstituteoftechnology.co.in/blog/job-oriented-courses-in-kollam/">job oriented courses in Kollam</a> explains which course leads to which entry role.')),
 ]
