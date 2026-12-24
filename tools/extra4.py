@@ -284,4 +284,41 @@ ARTICLES4 = [
 <p>Many good safety officers are poor trainers at first, and that is normal. Planning a session, matching it to the audience and checking the result are skills that can be learned. If training is a large part of your job, a structured course in instructional design and delivery is worth considering. One example is the Certified Instructional Trainer (CIT) from the US Board of Certified Safety Professionals, which asks for at least 135 hours of teaching, training or development in safety, health or environment and a pass in its exam (<a href="https://www.bcsp.org/certified-instructional-trainer-cit">BCSP CIT page</a>).</p>
 <p>Follow the law and client rules that apply where you work: India and each Gulf state set their own training and induction requirements.</p>
 ''' + _partner('Ezdan Institute of Technology in Kollam prepares safety trainers for the BCSP CIT exam, with an eligibility check and a study plan: <a href="https://ezdaninstituteoftechnology.co.in/courses/cit-certified-instructional-trainer/">CIT course details</a>.')),
+ dict(slug="first-90-days-as-a-safety-steward-or-fire-watch", title="Your first 90 days as a safety steward or fire watch",
+  topic="Careers & certifications", mins=6,
+  desc="What a new safety steward or fire watch actually does in the first three months on site, the mistakes freshers make, and the habits that lead to the next role.",
+  body=f'''
+<p>Most safety careers in Kerala and the Gulf start with a junior role: safety steward, safety assistant or fire watch. Freshers often arrive expecting to inspect, advise and write reports. The first weeks are usually simpler and more physical than that, and how you handle them decides how quickly you move up. This is a practical guide to the first 90 days.</p>
+<h2>Weeks 1 to 2: learn the site before you correct anyone</h2>
+<p>You will be given an induction, a helmet and a supervisor. Use the first two weeks to learn the ground:</p>
+<ul>
+<li>Walk the whole site twice a day. Learn where the muster points, fire extinguishers, first aid boxes, eyewash stations and emergency exits are without looking at the plan.</li>
+<li>Learn who issues permits, who signs them and which jobs need one on this site.</li>
+<li>Learn the names of the foremen. Workers listen to their foreman first.</li>
+<li>Read the site's emergency plan and ask what the last real emergency was.</li>
+</ul>
+<p>Resist the urge to stop work over every small thing in week one. Note what you see, ask your supervisor how this site handles it, and act when the risk is serious.</p>
+<h2>What a fire watch actually does</h2>
+<p>A fire watch is posted during and after hot work such as welding, cutting and grinding. The job is to stay with the task, not to wander:</p>
+<table>
+<thead><tr><th>Before the work</th><th>During the work</th><th>After the work</th></tr></thead>
+<tbody>
+<tr><td>Check the permit covers this job and this place. Move or cover combustibles. Check the extinguisher is the right type, charged and within reach.</td><td>Watch for sparks travelling through gaps, down shafts and onto lower floors. Keep the area clear of people who do not need to be there. Stop the work if conditions change.</td><td>Stay for the period the permit or site rules set, and check hidden spaces, the far side of walls and the floor below for smouldering material before you sign off.</td></tr>
+</tbody>
+</table>
+<p>The most common failure is leaving early because the welder has finished. Fires from hot work often start after the work has stopped.</p>
+<h2>What a safety steward actually does</h2>
+<p>A steward is the safety officer's eyes on the ground. Expect to do daily checks of scaffold tags, ladders, barricades, housekeeping and PPE; help with toolbox talks; check that permits are displayed at the work area; and report near misses. Much of the value is in reporting clearly: what you saw, where, when and what you did about it.</p>
+<h2>Mistakes freshers make</h2>
+<ol>
+<li><b>Shouting instead of explaining.</b> A worker who is embarrassed in front of his crew will do the right thing while you watch and the old thing when you leave.</li>
+<li><b>Writing vague reports.</b> \u201cHousekeeping poor\u201d helps nobody. \u201cCable across walkway at level 3 stair, tripped one worker, cable rerouted 10:20\u201d is a record.</li>
+<li><b>Hiding mistakes.</b> If you missed something, say so early. Safety teams trust people who report their own errors.</li>
+<li><b>Collecting certificates instead of experience.</b> In the first year, a notebook of real observations is worth more than another short course.</li>
+</ol>
+<h2>Days 60 to 90: build the evidence for your next step</h2>
+<p>By the third month, start keeping a simple log: inspections you did, near misses you reported, toolbox talks you helped with, and anything you fixed. Keep it factual and do not copy confidential client documents. When you later apply for a safety officer role, or for a portfolio-based qualification, this record shows what you can do.</p>
+<p>Ask your supervisor what the next role on the site requires, and what he would want to see from you before recommending you for it. That conversation is often the start of a promotion.</p>
+<p>Site rules and the law differ between India and each Gulf state, and between clients. Always follow the permit system and the instructions that apply where you work. Related reading: <a href="/articles/become-a-safety-officer-in-kerala/">how to become a safety officer in Kerala</a> and <a href="/articles/toolbox-talks-that-change-behaviour/">toolbox talks that change behaviour</a>.</p>
+''' + _partner('Ezdan Institute of Technology in Kollam runs practical safety, engineering and management diplomas. Its guide to <a href="https://ezdaninstituteoftechnology.co.in/blog/job-oriented-courses-in-kollam/">job oriented courses in Kollam</a> explains which course leads to which entry role.')),
 ]
