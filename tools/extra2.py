@@ -9,7 +9,7 @@ HUBS = [
  ("confined-spaces","Confined spaces","Oxygen deficiency, toxic gases and engulfment kill entrants and would-be rescuers. Avoid entry, isolate, test, ventilate and plan the rescue.",
   ["confined-space"],["permit-to-work-that-works"],["IDLH","LEL","LOTO","PTW"],[("twa","8-hour TWA")]),
  ("chemicals-and-hygiene","Chemicals and occupational hygiene","Exposure to dusts, fumes, vapours and noise causes long-term disease. Identify, measure and control exposure at source.",
-  ["ppe"],[],["COSHH","OEL","PEL","REL","STEL","TWA","SDS","IDLH"],[("twa","8-hour TWA"),("noise","Noise dose")]),
+  ["ppe"],["chemical-compatibility-chart","process-safety-management-14-elements"],["COSHH","OEL","PEL","REL","STEL","TWA","SDS","IDLH"],[("twa","8-hour TWA"),("noise","Noise dose")]),
  ("noise","Noise and hearing","Noise-induced hearing loss is permanent but preventable. Measure dose, reduce at source and protect hearing.",
   ["ppe"],[],["dB(A)","Exchange rate (noise)","TWA"],[("noise","Noise dose & TWA")]),
  ("heat-stress","Heat stress","In hot climates heat illness is a leading seasonal risk for outdoor workers. Measure heat, schedule around it and acclimatise people.",
@@ -21,11 +21,11 @@ HUBS = [
  ("ergonomics","Ergonomics and manual handling","Musculoskeletal disorders are among the most common work-related illnesses. Design the task to fit the person.",
   ["manual-handling"],["psychosocial-risk-iso-45003"],["Hierarchy of controls","ISO 45003"],[("niosh","NIOSH lifting equation")]),
  ("management-systems","Management systems and leadership","ISO 45001, risk assessment, incident investigation, indicators and culture: the systems that make safety reliable.",
-  [],["leading-and-lagging-indicators","incident-investigation-root-causes","iso-45001-internal-audit-tips","contractor-safety-management"],["ISO 45001","ISO 45003","HIRA","Root cause","CAPA","MOC","Just culture","HOP","Safety culture","Leading indicator","Lagging indicator"],[("rates","Incident rates"),("risk","Risk matrix")]),
+  [],["leading-and-lagging-indicators","incident-investigation-root-causes","iso-45001-internal-audit-tips","contractor-safety-management","near-miss-reporting","process-safety-management-14-elements","india-osh-code-guide"],["ISO 45001","ISO 45003","HIRA","Root cause","CAPA","MOC","Just culture","HOP","Safety culture","Leading indicator","Lagging indicator"],[("rates","Incident rates"),("risk","Risk matrix")]),
  ("sustainability-esg","Sustainability and ESG","Environmental performance, emissions and ESG reporting, where EHS data meets the boardroom.",
   [],["ehs-data-in-esg-reporting"],["ESG","BRSR","CSRD","GHG Protocol","GRI 403","Scope 1, 2, 3","Carbon footprint","ISO 14001"],[("carbon","Carbon footprint")]),
  ("careers","Careers and qualifications","Plan your next credential, prepare for exams and grow as an EHS professional.",
-  [],["how-to-prepare-for-the-csp-exam","csp-certification-requirements-cost","nebosh-igc-guide-2026-changes","safety-manager-salary","leading-and-lagging-indicators"],[],[]),
+  [],["how-to-prepare-for-the-csp-exam","csp-certification-requirements-cost","nebosh-igc-guide-2026-changes","safety-manager-salary","how-to-become-an-ehs-manager","leading-and-lagging-indicators"],[],[]),
 ]
 
 # Regulators: region, country, body, url, note

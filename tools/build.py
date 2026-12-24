@@ -6,6 +6,7 @@ from extra3 import ARTICLES3
 from extra4 import ARTICLES4
 from extra6 import ARTICLES6
 from extra7 import ARTICLES7
+from extra8 import ARTICLES8
 from extra5 import QUESTIONS, AUTHOR, CREDS
 from extra2 import HUBS, REGULATORS, TEMPLATES, INSPECTION, INCIDENT, HOTWORK, CALENDAR
 OUT = sys.argv[1]
@@ -173,7 +174,7 @@ ARTICLES = [
 <p>ESG reporting brings EHS data in front of boards and investors. Professionals who understand both worlds can show that safety and environmental performance are business issues, not just compliance costs. Try the <a href="/calculators/#carbon">carbon footprint calculator</a> for a first estimate of Scope 1 and 2 emissions.</p>
 <p>Working on BRSR, GRI or CSRD reporting? <a href="{DISC}">Ask the community how others handle it.</a></p>'''),
 ]
-ARTICLES += MORE_ARTICLES + ARTICLES3 + ARTICLES4 + ARTICLES6 + ARTICLES7
+ARTICLES += MORE_ARTICLES + ARTICLES3 + ARTICLES4 + ARTICLES6 + ARTICLES7 + ARTICLES8
 
 RESOURCES = [
  ("Standards & law","ILO: Occupational safety and health","International Labour Organization","Conventions, codes of practice and global statistics.","https://www.ilo.org/topics-and-sectors/safety-and-health-work"),
