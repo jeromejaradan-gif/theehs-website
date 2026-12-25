@@ -169,4 +169,32 @@ QUESTIONS = [
 {_partner('Ezdan Institute of Technology in Kollam prepares candidates for the <a href="https://ezdaninstituteoftechnology.co.in/courses/smp-safety-management-professional/">BCSP Safety Management Professional (SMP)</a>, with an eligibility check, a study plan built on the exam blueprint and practice questions. The certification is awarded by BCSP.')}
 {DISCLOSE}
 '''),
+ dict(slug="level-7-safety-diploma-or-masters-degree", topic="Careers & certifications", date="2026-12-25",
+  q="HSE manager with a Level 6: should my next step be a Level 7 safety diploma or a master's degree?",
+  detail="I have a Level 6 diploma in occupational health and safety and eight years in safety, the last three as an HSE manager on projects. I want to move into a regional or corporate role. Is a UK Level 7 diploma enough, or should I do an MSc?",
+  a=f'''
+<p>Both sit at the same level on the UK framework (Level 7 is master's level), but they are not the same thing, and the difference matters more than the number.</p>
+<table>
+<thead><tr><th></th><th>Level 7 diploma (e.g. Qualifi, OTHM)</th><th>Master's degree (MSc)</th></tr></thead>
+<tbody>
+<tr><td><strong>What you get</strong></td><td>A regulated qualification from an awarding organisation</td><td>A degree from a university</td></tr>
+<tr><td><strong>How it is assessed</strong></td><td>Usually written assignments, unit by unit, often pass/fail</td><td>Modules plus a research dissertation, with grades</td></tr>
+<tr><td><strong>Fits around work?</strong></td><td>Yes, most people study while employed</td><td>Often yes (distance or part-time), but heavier</td></tr>
+<tr><td><strong>Best for</strong></td><td>Proving strategic safety-management knowledge</td><td>Roles or countries that ask for a degree by name; teaching or research later</td></tr>
+</tbody>
+</table>
+<p><strong>The question to answer first:</strong> do the jobs you want ask for a <em>degree</em>, or for safety knowledge and experience? Read 20 adverts for regional HSE manager and corporate HSE roles in the countries you are aiming at. If many say "bachelor's or master's degree required", a diploma will not tick that box, whatever its level. If they mostly ask for a Level 6 qualification, chartered membership and years of experience, a Level 7 diploma or chartered status may be the better use of your time and money.</p>
+<p><strong>Things people often miss</strong></p>
+<ol>
+<li><strong>Entry rules differ.</strong> Most master's programmes ask for a bachelor's degree. Level 7 diplomas usually accept a Level 6 qualification, and some also accept managerial experience after an interview. Check the specification of the exact qualification.</li>
+<li><strong>Versions differ.</strong> One awarding body can have two Level 7 safety diplomas with different units and entry rules. Write down the qualification number and look it up on the Ofqual register.</li>
+<li><strong>Professional membership is separate.</strong> If CMIOSH is your goal, ask IOSH how your exact qualification is treated before you pay. Chartered status also needs IOSH's own assessment, not just a certificate.</li>
+<li><strong>Paperwork for the Gulf.</strong> Some employers and authorities ask for certificates to be attested. Ask the employer what they need before you choose.</li>
+<li><strong>Some universities give credit</strong> for a Level 7 diploma towards a top-up master's. If you may want a degree later, ask the university in writing which qualifications they accept.</li>
+</ol>
+<p>In your position, with a Level 6 and three years in management, I would first check what your target employers ask for, then decide. Either way, the research skills from a Level 7 assignment or a dissertation make you better at writing the strategy papers and investigation reports that senior roles demand.</p>
+<p>Be careful with anyone who calls a diploma "equal to a master's degree" for every purpose, or who promises a job or salary at the end.</p>
+{_partner('Ezdan Institute of Technology in Kollam supports learners on the <a href="https://ezdaninstituteoftechnology.co.in/courses/qualifi-level-7-diploma-occupational-health-safety/">Qualifi Level 7 Diploma in Occupational Health and Safety Management</a>, with an entry check, help to confirm which version you register for, a unit-by-unit study plan and assignment guidance. The diploma is awarded by Qualifi.')}
+{DISCLOSE}
+'''),
 ]
