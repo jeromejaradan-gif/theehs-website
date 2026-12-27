@@ -197,4 +197,39 @@ QUESTIONS = [
 {_partner('Ezdan Institute of Technology in Kollam supports learners on the <a href="https://ezdaninstituteoftechnology.co.in/courses/qualifi-level-7-diploma-occupational-health-safety/">Qualifi Level 7 Diploma in Occupational Health and Safety Management</a>, with an entry check, help to confirm which version you register for, a unit-by-unit study plan and assignment guidance. The diploma is awarded by Qualifi.')}
 {DISCLOSE}
 '''),
+ dict(slug="strategic-evidence-for-a-level-7-safety-portfolio", topic="Careers & certifications", date="2026-12-27",
+  q="I run safety on one project. What counts as \"strategic\" evidence for a Level 7 health and safety portfolio?",
+  detail="I am a site HSE manager in the Gulf with about ten years in safety. I am thinking about a portfolio-based Level 7 diploma, but most of my work is inspections, permits and toolbox talks. What would an assessor accept as strategic, and how do I know if I am ready?",
+  a=f'''
+<p>Good question to ask before you pay, because this is where most Level 7 portfolios get stuck. A Level 7 portfolio is not a bigger pile of the same Level 6 evidence. The assessor wants to see that you <em>decide</em> how safety is managed, not only that you carry the system out.</p>
+<p><strong>A quick way to tell the difference</strong></p>
+<table>
+<thead><tr><th>Operational (usually not enough at Level 7)</th><th>Strategic (what Level 7 looks for)</th></tr></thead>
+<tbody>
+<tr><td>Doing daily inspections and issuing permits</td><td>Reviewing inspection and permit data, spotting a trend and changing the system</td></tr>
+<tr><td>Investigating a near miss on your site</td><td>Leading a major investigation, finding organisational causes and getting directors to fund the fix</td></tr>
+<tr><td>Running toolbox talks</td><td>Designing a behaviour or culture programme, setting measures and reporting whether it worked</td></tr>
+<tr><td>Filling in the risk register</td><td>Owning the business risk register: priorities, budget, links to contracts and business continuity</td></tr>
+<tr><td>Following the HSE plan</td><td>Writing or revising the policy, objectives and targets, and presenting them to senior management</td></tr>
+</tbody>
+</table>
+<p><strong>Evidence that usually carries weight</strong></p>
+<ol>
+<li><strong>Papers you wrote for senior people</strong>: a board or client report, a business case for a safety investment, a monthly performance review with your recommendations. Keep the version with your name and the decision that followed.</li>
+<li><strong>Change you led</strong>: a new procedure, a contractor-management system or a digital reporting tool, with the problem, the options, your choice and the result.</li>
+<li><strong>A major investigation</strong> where you went beyond the immediate cause to management and culture factors.</li>
+<li><strong>Your own development as a manager</strong>: how you coach your team, handle conflict, and what training you planned for others.</li>
+<li><strong>A professional discussion</strong> with the assessor where you explain the reasoning behind your decisions. Prepare by writing down why you chose what you chose.</li>
+</ol>
+<p><strong>Are you ready?</strong> Try this: list five decisions from the last two years where you changed how safety is managed, not just applied it, and for each one name the document that proves it. If you can fill the list, a Level 7 portfolio is realistic. If most lines are inspections and permits, a Level 6 first, or a year in a role with more management scope, will save you money and frustration.</p>
+<p><strong>Practical points</strong></p>
+<ul>
+<li>Get written permission from your employer before you use company documents, and remove client names or personal data.</li>
+<li>Check the exact qualification title and number in the awarding body's specification, and which units it contains. Unit levels can be mixed within one diploma.</li>
+<li>If you want IOSH membership from it, ask IOSH about that exact qualification first. Don't rely on a provider's brochure.</li>
+<li>Be wary of anyone who offers to "write the portfolio for you". The evidence must be your own work, and assessors test it in discussion.</li>
+</ul>
+{_partner('Ezdan Institute of Technology in Kollam supports learners on the <a href="https://ezdaninstituteoftechnology.co.in/courses/nvq-level-7-strategic-health-safety/">Level 7 Diploma in Strategic Health and Safety Leadership and Management (NVQ Level 7)</a>, with a role check, a unit-by-unit portfolio plan and evidence guidance. The diploma is awarded by ProQual.')}
+{DISCLOSE}
+'''),
 ]
