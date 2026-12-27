@@ -797,10 +797,10 @@ ARTICLES8 = [
  ('How many workers do you need before a safety officer is required?',
   "Under the Code it's 500 in a factory, 250 in a hazardous-process factory or on a construction site, and 100 in a mine."),
  ('Has Kerala notified its OSH Code rules?',
-  "A tracker updated on 23 December 2026 lists Kerala's rules as a draft. Check with the state labour department or the Department of Factories and "
+  "A tracker updated on 26 December 2026 lists Kerala's rules as a draft. Check with the state labour department or the Department of Factories and "
   'Boilers for the latest position.')],
   body='''
-<p><em>Last checked: 24 December 2026. State rules are changing month by month, so confirm the position in your state.</em></p>
+<p><em>Last checked: 27 December 2026. State rules are changing month by month, so confirm the position in your state.</em></p>
 <p><strong>India's Occupational Safety, Health and Working Conditions Code, 2020 (the OSH Code) has been in force since 21 November 2025.</strong> It replaces 13 older laws, including the Factories Act 1948, the Mines Act 1952 and the construction workers' Act of 1996. The central rules followed on 8 May 2026, and states are still publishing theirs.</p>
 <p>If you run safety on an Indian site, the Code changes your thresholds, your committee and your paperwork. Here's what matters in practice.</p>
 <h2>The OSH Code in one minute</h2>
@@ -848,7 +848,7 @@ ARTICLES8 = [
 <li><strong>Central rules</strong> cover workplaces under the central government, such as mines, railways, major ports and central public sector undertakings.</li>
 <li><strong>State rules</strong> cover most private factories and construction sites.</li>
 </ul>
-<p>One compliance tracker, last updated on 23 December 2026, lists the position like this:</p>
+<p>One compliance tracker, last updated on 26 December 2026, lists the position like this:</p>
 <table>
 <thead>
 <tr>
@@ -965,7 +965,7 @@ ARTICLES8 = [
 <h3>How many workers do you need before a safety officer is required?</h3>
 <p>Under the Code it's 500 in a factory, 250 in a hazardous-process factory or on a construction site, and 100 in a mine.</p>
 <h3>Has Kerala notified its OSH Code rules?</h3>
-<p>A tracker updated on 23 December 2026 lists Kerala's rules as a draft. Check with the state labour department or the Department of Factories and Boilers for the latest position.</p>
+<p>A tracker updated on 26 December 2026 lists Kerala's rules as a draft. Check with the state labour department or the Department of Factories and Boilers for the latest position.</p>
 <h2>Next steps</h2>
 <p>Planning a safety career in India? Read <a href="/articles/become-a-safety-officer-in-kerala/">how to become a safety officer in Kerala</a> and <a href="/articles/how-to-become-an-ehs-manager/">how to become an EHS manager</a>. Managing contractors under the new Code? See <a href="/articles/contractor-safety-management/">contractor safety management</a>. Has your state changed something we've missed? <a href="{DISC}">Tell the community</a>.</p>
 <p><em>This article is general information, not legal advice.</em></p>
