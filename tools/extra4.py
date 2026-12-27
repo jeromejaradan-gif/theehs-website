@@ -321,4 +321,49 @@ ARTICLES4 = [
 <p>Ask your supervisor what the next role on the site requires, and what he would want to see from you before recommending you for it. That conversation is often the start of a promotion.</p>
 <p>Site rules and the law differ between India and each Gulf state, and between clients. Always follow the permit system and the instructions that apply where you work. Related reading: <a href="/articles/become-a-safety-officer-in-kerala/">how to become a safety officer in Kerala</a> and <a href="/articles/toolbox-talks-that-change-behaviour/">toolbox talks that change behaviour</a>.</p>
 ''' + _partner('Ezdan Institute of Technology in Kollam runs practical safety, engineering and management diplomas. Its guide to <a href="https://ezdaninstituteoftechnology.co.in/blog/job-oriented-courses-in-kollam/">job oriented courses in Kollam</a> explains which course leads to which entry role.')),
+ dict(slug="writing-a-health-and-safety-assignment-from-your-workplace", title="Writing a health and safety assignment from your own workplace: a practical guide",
+  topic="Careers & certifications", mins=7,
+  desc="Many Level 6 safety diplomas are assessed by written assignments, not exams. How to read the brief, use real workplace evidence safely, answer command verbs and avoid the mistakes that get work referred.",
+  body=f'''
+<p>More and more safety qualifications are assessed through written coursework instead of a closed-book exam. For working safety officers in India and the Gulf this is good news: you can study around shifts, and your daily work becomes your study material. But many learners who are excellent on site struggle on paper. The problem is rarely knowledge. It is usually how the answer is planned and written.</p>
+<h2>1. Read the brief twice, then map it</h2>
+<p>Before you write a word, copy every task and assessment criterion from the brief into a simple table: one row per criterion, with a column for \u201cwhere I answer this\u201d and one for \u201cevidence I will use\u201d. Assessors mark against the criteria, not against how much you write. A short answer that hits every criterion passes; a long one that misses one usually comes back.</p>
+<h2>2. Respect the command verbs</h2>
+<ul>
+<li><b>Describe:</b> say what it is or what happens. Facts, in a logical order.</li>
+<li><b>Explain:</b> say why or how. Give reasons and link cause to effect.</li>
+<li><b>Analyse:</b> break the issue into parts and show how they relate, for example why near misses are under-reported on your site.</li>
+<li><b>Evaluate or assess:</b> weigh strengths and weaknesses and reach a judgement you can defend.</li>
+<li><b>Recommend:</b> propose actions that are specific, realistic and prioritised, with who does what and by when.</li>
+</ul>
+<p>Most referrals at higher levels happen because the learner described when the brief asked them to evaluate.</p>
+<h2>3. Use real evidence, safely</h2>
+<p>Your own workplace is your best source: a risk assessment you reviewed, an incident you investigated, an audit finding, a toolbox talk that changed something. Use it, but protect it:</p>
+<ul>
+<li>Remove names of people, clients and projects unless you have written permission.</li>
+<li>Never attach confidential documents or photos you are not allowed to share. Summarise them instead.</li>
+<li>Keep figures honest. If you change numbers to protect the client, say so.</li>
+</ul>
+<h2>4. Bring in the law and standards that apply where you work</h2>
+<p>Assessors want to see that you know the framework behind your decisions. In India that may mean the Occupational Safety, Health and Working Conditions Code and the rules made under it, or the factory rules of your state; in the Gulf, the national labour law and the regulator or client standards for your sector. Name the source, explain what it requires in your own words, and show how your workplace meets it or falls short. Check that the version you quote is current.</p>
+<h2>5. A structure that works for most tasks</h2>
+<ol>
+<li>One short paragraph setting the scene: the organisation (anonymised), the activity and why it matters.</li>
+<li>The answer to the task, in the order of the criteria, with headings that mirror the brief.</li>
+<li>Evidence and examples woven into each point, not dumped at the end.</li>
+<li>A clear conclusion or prioritised recommendations.</li>
+<li>References and appendices, if the brief allows them.</li>
+</ol>
+<h2>6. Word counts, referencing and your own words</h2>
+<p>Stay close to the recommended length; it tells you how deep the assessor expects you to go. Reference every source you use, including regulator guidance and textbooks, in the style your centre asks for. Write in your own words. Copying text from the internet, a colleague or an AI tool and presenting it as yours is malpractice, and awarding bodies can withhold a certificate for it. A tutor may comment on your plan and drafts, but the thinking and writing must be yours.</p>
+<h2>7. Before you submit: a five-minute check</h2>
+<ul>
+<li>Every criterion in your table has a tick and a page reference.</li>
+<li>Every \u201cevaluate\u201d task ends with a judgement.</li>
+<li>Recommendations say who, what and by when.</li>
+<li>No names, client logos or confidential data.</li>
+<li>References match the sources you actually used.</li>
+</ul>
+<p>Related reading: <a href="/articles/toolbox-talks-that-change-behaviour/">toolbox talks that change behaviour</a> and <a href="/articles/route-to-cmiosh-for-indian-and-gulf-professionals/">a realistic route to CMIOSH</a>.</p>
+''' + _partner('Ezdan Institute of Technology in Kollam gives entry checks, study plans and assignment guidance for coursework-based Level 6 safety diplomas. Its page on the <a href="https://ezdaninstituteoftechnology.co.in/courses/othm-level-6-diploma-occupational-health-safety/">OTHM Level 6 Diploma in Occupational Health and Safety</a> sets out the units, entry rules and assessment.')),
 ]

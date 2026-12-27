@@ -169,4 +169,67 @@ QUESTIONS = [
 {_partner('Ezdan Institute of Technology in Kollam prepares candidates for the <a href="https://ezdaninstituteoftechnology.co.in/courses/smp-safety-management-professional/">BCSP Safety Management Professional (SMP)</a>, with an eligibility check, a study plan built on the exam blueprint and practice questions. The certification is awarded by BCSP.')}
 {DISCLOSE}
 '''),
+ dict(slug="level-7-safety-diploma-or-masters-degree", topic="Careers & certifications", date="2026-12-25",
+  q="HSE manager with a Level 6: should my next step be a Level 7 safety diploma or a master's degree?",
+  detail="I have a Level 6 diploma in occupational health and safety and eight years in safety, the last three as an HSE manager on projects. I want to move into a regional or corporate role. Is a UK Level 7 diploma enough, or should I do an MSc?",
+  a=f'''
+<p>Both sit at the same level on the UK framework (Level 7 is master's level), but they are not the same thing, and the difference matters more than the number.</p>
+<table>
+<thead><tr><th></th><th>Level 7 diploma (e.g. Qualifi, OTHM)</th><th>Master's degree (MSc)</th></tr></thead>
+<tbody>
+<tr><td><strong>What you get</strong></td><td>A regulated qualification from an awarding organisation</td><td>A degree from a university</td></tr>
+<tr><td><strong>How it is assessed</strong></td><td>Usually written assignments, unit by unit, often pass/fail</td><td>Modules plus a research dissertation, with grades</td></tr>
+<tr><td><strong>Fits around work?</strong></td><td>Yes, most people study while employed</td><td>Often yes (distance or part-time), but heavier</td></tr>
+<tr><td><strong>Best for</strong></td><td>Proving strategic safety-management knowledge</td><td>Roles or countries that ask for a degree by name; teaching or research later</td></tr>
+</tbody>
+</table>
+<p><strong>The question to answer first:</strong> do the jobs you want ask for a <em>degree</em>, or for safety knowledge and experience? Read 20 adverts for regional HSE manager and corporate HSE roles in the countries you are aiming at. If many say "bachelor's or master's degree required", a diploma will not tick that box, whatever its level. If they mostly ask for a Level 6 qualification, chartered membership and years of experience, a Level 7 diploma or chartered status may be the better use of your time and money.</p>
+<p><strong>Things people often miss</strong></p>
+<ol>
+<li><strong>Entry rules differ.</strong> Most master's programmes ask for a bachelor's degree. Level 7 diplomas usually accept a Level 6 qualification, and some also accept managerial experience after an interview. Check the specification of the exact qualification.</li>
+<li><strong>Versions differ.</strong> One awarding body can have two Level 7 safety diplomas with different units and entry rules. Write down the qualification number and look it up on the Ofqual register.</li>
+<li><strong>Professional membership is separate.</strong> If CMIOSH is your goal, ask IOSH how your exact qualification is treated before you pay. Chartered status also needs IOSH's own assessment, not just a certificate.</li>
+<li><strong>Paperwork for the Gulf.</strong> Some employers and authorities ask for certificates to be attested. Ask the employer what they need before you choose.</li>
+<li><strong>Some universities give credit</strong> for a Level 7 diploma towards a top-up master's. If you may want a degree later, ask the university in writing which qualifications they accept.</li>
+</ol>
+<p>In your position, with a Level 6 and three years in management, I would first check what your target employers ask for, then decide. Either way, the research skills from a Level 7 assignment or a dissertation make you better at writing the strategy papers and investigation reports that senior roles demand.</p>
+<p>Be careful with anyone who calls a diploma "equal to a master's degree" for every purpose, or who promises a job or salary at the end.</p>
+{_partner('Ezdan Institute of Technology in Kollam supports learners on the <a href="https://ezdaninstituteoftechnology.co.in/courses/qualifi-level-7-diploma-occupational-health-safety/">Qualifi Level 7 Diploma in Occupational Health and Safety Management</a>, with an entry check, help to confirm which version you register for, a unit-by-unit study plan and assignment guidance. The diploma is awarded by Qualifi.')}
+{DISCLOSE}
+'''),
+ dict(slug="strategic-evidence-for-a-level-7-safety-portfolio", topic="Careers & certifications", date="2026-12-27",
+  q="I run safety on one project. What counts as \"strategic\" evidence for a Level 7 health and safety portfolio?",
+  detail="I am a site HSE manager in the Gulf with about ten years in safety. I am thinking about a portfolio-based Level 7 diploma, but most of my work is inspections, permits and toolbox talks. What would an assessor accept as strategic, and how do I know if I am ready?",
+  a=f'''
+<p>Good question to ask before you pay, because this is where most Level 7 portfolios get stuck. A Level 7 portfolio is not a bigger pile of the same Level 6 evidence. The assessor wants to see that you <em>decide</em> how safety is managed, not only that you carry the system out.</p>
+<p><strong>A quick way to tell the difference</strong></p>
+<table>
+<thead><tr><th>Operational (usually not enough at Level 7)</th><th>Strategic (what Level 7 looks for)</th></tr></thead>
+<tbody>
+<tr><td>Doing daily inspections and issuing permits</td><td>Reviewing inspection and permit data, spotting a trend and changing the system</td></tr>
+<tr><td>Investigating a near miss on your site</td><td>Leading a major investigation, finding organisational causes and getting directors to fund the fix</td></tr>
+<tr><td>Running toolbox talks</td><td>Designing a behaviour or culture programme, setting measures and reporting whether it worked</td></tr>
+<tr><td>Filling in the risk register</td><td>Owning the business risk register: priorities, budget, links to contracts and business continuity</td></tr>
+<tr><td>Following the HSE plan</td><td>Writing or revising the policy, objectives and targets, and presenting them to senior management</td></tr>
+</tbody>
+</table>
+<p><strong>Evidence that usually carries weight</strong></p>
+<ol>
+<li><strong>Papers you wrote for senior people</strong>: a board or client report, a business case for a safety investment, a monthly performance review with your recommendations. Keep the version with your name and the decision that followed.</li>
+<li><strong>Change you led</strong>: a new procedure, a contractor-management system or a digital reporting tool, with the problem, the options, your choice and the result.</li>
+<li><strong>A major investigation</strong> where you went beyond the immediate cause to management and culture factors.</li>
+<li><strong>Your own development as a manager</strong>: how you coach your team, handle conflict, and what training you planned for others.</li>
+<li><strong>A professional discussion</strong> with the assessor where you explain the reasoning behind your decisions. Prepare by writing down why you chose what you chose.</li>
+</ol>
+<p><strong>Are you ready?</strong> Try this: list five decisions from the last two years where you changed how safety is managed, not just applied it, and for each one name the document that proves it. If you can fill the list, a Level 7 portfolio is realistic. If most lines are inspections and permits, a Level 6 first, or a year in a role with more management scope, will save you money and frustration.</p>
+<p><strong>Practical points</strong></p>
+<ul>
+<li>Get written permission from your employer before you use company documents, and remove client names or personal data.</li>
+<li>Check the exact qualification title and number in the awarding body's specification, and which units it contains. Unit levels can be mixed within one diploma.</li>
+<li>If you want IOSH membership from it, ask IOSH about that exact qualification first. Don't rely on a provider's brochure.</li>
+<li>Be wary of anyone who offers to "write the portfolio for you". The evidence must be your own work, and assessors test it in discussion.</li>
+</ul>
+{_partner('Ezdan Institute of Technology in Kollam supports learners on the <a href="https://ezdaninstituteoftechnology.co.in/courses/nvq-level-7-strategic-health-safety/">Level 7 Diploma in Strategic Health and Safety Leadership and Management (NVQ Level 7)</a>, with a role check, a unit-by-unit portfolio plan and evidence guidance. The diploma is awarded by ProQual.')}
+{DISCLOSE}
+'''),
 ]
