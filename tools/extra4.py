@@ -366,4 +366,36 @@ ARTICLES4 = [
 </ul>
 <p>Related reading: <a href="/articles/toolbox-talks-that-change-behaviour/">toolbox talks that change behaviour</a> and <a href="/articles/route-to-cmiosh-for-indian-and-gulf-professionals/">a realistic route to CMIOSH</a>.</p>
 ''' + _partner('Ezdan Institute of Technology in Kollam gives entry checks, study plans and assignment guidance for coursework-based Level 6 safety diplomas. Its page on the <a href="https://ezdaninstituteoftechnology.co.in/courses/othm-level-6-diploma-occupational-health-safety/">OTHM Level 6 Diploma in Occupational Health and Safety</a> sets out the units, entry rules and assessment.')),
+ dict(slug="regulated-endorsed-or-in-house-safety-certificates", title="Regulated, endorsed or in-house? How to check a safety training certificate before you pay",
+  topic="Careers & certifications", mins=7,
+  desc="Safety course brochures in India and the Gulf mix regulated qualifications, endorsed courses and a centre's own diplomas. How to tell them apart, what each is good for and the five checks to make before you pay.",
+  body=f'''
+<p>Open any safety course brochure in Kerala, Chennai or Dubai and you will see the same words: \u201cinternational\u201d, \u201cUK certified\u201d, \u201caccredited\u201d, \u201cLevel 3\u201d. Some of these courses are excellent. Some are not what they claim. Most confusion comes from one fact: there are three quite different kinds of certificate, and brochures rarely say which one you are buying.</p>
+<h2>1. Regulated qualifications</h2>
+<p>A regulated qualification has been developed and is awarded by an awarding organisation that a government regulator recognises. In England the regulator is Ofqual, and every regulated qualification has a qualification number (for example 603/xxxx/x) and a level on the Regulated Qualifications Framework. You can search the number on the Ofqual Register of Regulated Qualifications, which is public and free.</p>
+<p><b>Good for:</b> roles and memberships that ask for a qualification at a stated level, and progression to the next level.<br><b>Check:</b> the exact title and number on the register, the awarding body, and that the qualification is still open for registrations.</p>
+<h2>2. Endorsed courses</h2>
+<p>Several UK awarding bodies also \u201cendorse\u201d courses that other organisations design. Qualifi, for example, explains that an endorsed course is one it has evaluated and endorsed, and whose delivery and assessment it monitors, but that endorsed courses do not go through the development and accreditation process of regulated qualifications and are not on the Regulated Qualifications Framework. Their certificates refer to \u201ccourses\u201d or \u201cawards\u201d, not \u201cqualifications\u201d.</p>
+<p>That does not make an endorsed course worthless. Some are well designed, and a few are recognised for specific purposes. BCSP in the USA, for instance, keeps a list of Qualified Equivalent Programs: certificate and diploma programmes whose curriculum it has reviewed against its ASP exam blueprint. Graduates of a listed programme can apply for BCSP\u2019s Transitional Safety Practitioner designation, which BCSP says meets the qualified-credential requirement for the CSP. That is a real benefit, but a narrow one: the CSP still asks for a bachelor\u2019s degree, four years of suitable experience and an exam pass.</p>
+<p><b>Good for:</b> skills, and any specific recognition the endorsing body or a third party has published.<br><b>Check:</b> what the certificate will actually say, and never accept an endorsed course described as a \u201cLevel 3 qualification\u201d or \u201cOfqual-regulated\u201d.</p>
+<h2>3. A training centre\u2019s own diploma</h2>
+<p>Many Indian institutes award their own diplomas in fire and safety, HSE, QA/QC or MEP. These are the centre\u2019s own awards. Their value depends on the syllabus, the trainers, the practical work and how employers see that centre. They are often the most practical option for a fresher, but they are not international qualifications, and a statutory post such as a factory Safety Officer has its own legal requirements set by the state.</p>
+<p><b>Good for:</b> job skills and entry-level roles.<br><b>Check:</b> the syllabus, practical hours, who teaches, and what former students are doing now.</p>
+<h2>Five checks before you pay</h2>
+<ol>
+<li><b>Ask: who issues the certificate?</b> Get the awarding body\u2019s name in writing, not just a logo on a flyer.</li>
+<li><b>Ask: is it regulated, endorsed or the centre\u2019s own award?</b> A good provider will answer plainly.</li>
+<li><b>Verify on the awarding body\u2019s own website.</b> Look for the course or qualification page and, for regulated qualifications, the Ofqual register entry. Check that the centre is approved, if the awarding body lists approved centres.</li>
+<li><b>Check any membership or credential claim at the source.</b> If a brochure says the course leads to IOSH membership or a BCSP credential, confirm the exact title on iosh.com or bcsp.org. Acceptance often depends on the version and the date you finish.</li>
+<li><b>Read the job adverts you are aiming for.</b> Count which certificates they name. That tells you more than any brochure.</li>
+</ol>
+<h2>Red flags</h2>
+<ul>
+<li>\u201cGuaranteed job\u201d, \u201cguaranteed visa\u201d or a promised salary.</li>
+<li>A level stated for a course whose awarding body publishes no level.</li>
+<li>\u201cAccredited\u201d with no name of who accredits it.</li>
+<li>Pressure to pay today for a \u201clast seat\u201d.</li>
+</ul>
+<p>Related reading: <a href="/articles/csp-certification-requirements-cost/">CSP requirements and cost</a> and <a href="/articles/choosing-a-fire-and-safety-course-kerala/">choosing a fire and safety course in Kerala</a>.</p>
+''' + _partner('Ezdan Institute of Technology in Kollam delivers the Qualifi-endorsed <a href="https://ezdaninstituteoftechnology.co.in/courses/esc-international-general-certificate-ohs/">ESC International General Certificate in Occupational Health and Safety</a>; its course page explains what the certificate is, what it is not, and the BCSP conditions for the TSP and CSP route.')),
 ]
