@@ -232,4 +232,38 @@ QUESTIONS = [
 {_partner('Ezdan Institute of Technology in Kollam supports learners on the <a href="https://ezdaninstituteoftechnology.co.in/courses/nvq-level-7-strategic-health-safety/">Level 7 Diploma in Strategic Health and Safety Leadership and Management (NVQ Level 7)</a>, with a role check, a unit-by-unit portfolio plan and evidence guidance. The diploma is awarded by ProQual.')}
 {DISCLOSE}
 '''),
+ dict(slug="counting-safety-experience-for-a-bcsp-application", topic="Careers & certifications", date="2026-12-29",
+  q="How do I count my safety experience for a BCSP application? My job titles don't say \"safety\" for every year.",
+  detail="I have about eleven years of work: three as a mechanical site engineer who also handled permits and toolbox talks, then eight in safety roles, the last four as HSE supervisor of a team. I want to apply for a BCSP credential (CSP or SMP) but I am not sure which years will count. How do I work it out before I apply?",
+  a=f'''
+<p>Working this out before you pay the application fee is the right order. BCSP judges your experience from the duties you describe, not from your job titles, and the two credentials you mention count experience in different ways.</p>
+<p><strong>The two rules, as BCSP states them (checked on bcsp.org, 29 December 2026)</strong></p>
+<table>
+<thead><tr><th></th><th>CSP</th><th>SMP</th></tr></thead>
+<tbody>
+<tr><td>Years needed</td><td>4 years of safety, health and environment experience</td><td>10 years of experience</td></tr>
+<tr><td>What makes a year count</td><td>At least 50% of the work is preventive and at professional level</td><td>At least 35% of tasks involve managing safety programmes, processes, procedures and/or personnel</td></tr>
+<tr><td>Other conditions</td><td>Bachelor's degree in any field, plus the ASP or another approved credential</td><td>No degree or qualifying credential required</td></tr>
+</tbody>
+</table>
+<p><strong>A simple worksheet</strong></p>
+<ol>
+<li><strong>List every role</strong> with dates, employer and title.</li>
+<li><strong>Under each role, write your real weekly duties</strong> and estimate the share of time each took. Be honest: for your site-engineer years, permits and toolbox talks may have been 15 to 25% of the week, not half.</li>
+<li><strong>Mark each duty</strong> as preventive professional work (risk assessment, inspections against standards, investigations, training design, safety programme planning), management of safety (running the permit system, leading a team, setting procedures, auditing, reporting to management), or other work.</li>
+<li><strong>Add up the qualifying years for each rule separately.</strong> A role can count for one rule and not the other.</li>
+<li><strong>Find the proof</strong> for each counted role: appointment letters, job descriptions, reference letters from managers who can describe your duties.</li>
+</ol>
+<p><strong>Applying it to your history</strong> (only as an illustration; BCSP makes the decision): your three site-engineer years probably fall short of the 50% CSP rule and may also fall short of the SMP's 35% management rule. Your eight safety years are the core. If your degree and a qualifying credential are in place, four of those years could support a CSP application. For the SMP you would be counting towards ten years, and the four supervisory years are the strongest part.</p>
+<p><strong>Common mistakes</strong></p>
+<ul>
+<li>Counting the whole year because "safety" appears somewhere in the job description.</li>
+<li>Describing duties in vague words ("responsible for HSE") instead of what you actually did and how often.</li>
+<li>Leaving gaps or overlapping dates that the reviewer then has to query.</li>
+<li>Applying, then discovering the one-year window to pass the exam has started before you are ready to study.</li>
+</ul>
+<p>Before you apply, read the current requirements on bcsp.org and, if a role is borderline, ask BCSP directly rather than guessing.</p>
+{_partner('Ezdan Institute of Technology in Kollam offers an eligibility review and exam preparation for BCSP credentials. Their guide <a href="https://ezdaninstituteoftechnology.co.in/blog/smp-vs-csp-which-bcsp-credential/">SMP vs CSP: which BCSP credential fits you?</a> compares the two side by side. Both credentials are awarded by BCSP.')}
+{DISCLOSE}
+'''),
 ]
