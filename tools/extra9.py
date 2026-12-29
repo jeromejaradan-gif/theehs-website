@@ -185,7 +185,7 @@ ARTICLES9 = [
 <h3>How often must LOTO procedures be inspected?</h3>
 <p>In US general industry, OSHA requires an inspection of each energy control procedure at least once a year.</p>
 <h2>Next steps</h2>
-<p>Working on electrical systems? Read <a href="/articles/electrical-testing-before-energising/">before you energise</a>. Isolation works best with a good permit, so see <a href="/articles/permit-to-work-that-works/">permit-to-work systems that work</a>, and brief your crew with the <a href="/toolbox-talks/electrical-safety/">electrical safety toolbox talk</a>. Got a machine that's hard to isolate? <a href="{DISC}">Ask the community</a>.</p>
+<p>Working on electrical systems? Read <a href="/articles/electrical-testing-before-energising/">before you energise</a>. Isolation works best with a good permit, so see <a href="/articles/permit-to-work-that-works/">permit-to-work systems that work</a>, and brief your crew with the <a href="/toolbox-talks/electrical-safety/">electrical safety toolbox talk</a>. Got a machine that's hard to isolate? <a href="{DISC}">Ask us by email</a>.</p>
 <h2>Sources</h2>
 <ul>
 <li>OSHA, <a href="https://www.law.cornell.edu/cfr/text/29/1910.147">29 CFR 1910.147</a></li>
@@ -395,7 +395,7 @@ ARTICLES9 = [
 <h3>Is H2S heavier than air?</h3>
 <p>Yes, slightly. It can collect in low places such as pits, trenches and tank bottoms.</p>
 <h2>Next steps</h2>
-<p>Entering a tank or pit? Use the <a href="/toolbox-talks/confined-space/">confined space toolbox talk</a>. Mixing or disposing of chemicals? Check the <a href="/articles/chemical-compatibility-chart/">chemical compatibility chart</a>. Work out an average exposure with the <a href="/calculators/#twa">8-hour TWA calculator</a>. What alarm settings does your site use? <a href="{DISC}">Tell the community</a>.</p>
+<p>Entering a tank or pit? Use the <a href="/toolbox-talks/confined-space/">confined space toolbox talk</a>. Mixing or disposing of chemicals? Check the <a href="/articles/chemical-compatibility-chart/">chemical compatibility chart</a>. Work out an average exposure with the <a href="/calculators/#twa">8-hour TWA calculator</a>. What alarm settings does your site use? <a href="{DISC}">Tell us by email</a>.</p>
 <p><em>This article is general guidance. It doesn't replace H2S training, your site's procedures or the law where you work.</em></p>
 <h2>Sources</h2>
 <ul>
@@ -611,7 +611,7 @@ ARTICLES9 = [
 <h3>Is a first aid case included in TRIR?</h3>
 <p>No. Cases that need only first aid aren't recordable under OSHA rules, so they don't count towards TRIR.</p>
 <h2>Next steps</h2>
-<p>Work out your own figures with the <a href="/calculators/#rates">incident rate calculator</a>, and catch problems before they become injuries with <a href="/articles/near-miss-reporting/">near miss reporting</a>. Not sure whether a case is recordable? <a href="{DISC}">Ask the community</a>, without naming the person or the company.</p>
+<p>Work out your own figures with the <a href="/calculators/#rates">incident rate calculator</a>, and catch problems before they become injuries with <a href="/articles/near-miss-reporting/">near miss reporting</a>. Not sure whether a case is recordable? <a href="{DISC}">Ask us by email</a>, without naming the person or the company.</p>
 <h2>Sources</h2>
 <ul>
 <li>OSHA, <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.7/">29 CFR 1904.7, general recording criteria</a></li>
@@ -786,7 +786,7 @@ ARTICLES9 = [
 <h3>Who should sign a JHA?</h3>
 <p>The person who prepared it, the supervisor responsible for the work and the workers who'll do the job. Signing shows they've reviewed it, not just received it.</p>
 <h2>Next steps</h2>
-<p>Choosing controls? Read <a href="/articles/hierarchy-of-controls-in-practice/">the hierarchy of controls in practice</a>. Isolating equipment? Follow the <a href="/articles/lockout-tagout-procedure/">lockout/tagout procedure</a>. Have a task you're not sure how to break down? <a href="{DISC}">Ask the community</a>.</p>
+<p>Choosing controls? Read <a href="/articles/hierarchy-of-controls-in-practice/">the hierarchy of controls in practice</a>. Isolating equipment? Follow the <a href="/articles/lockout-tagout-procedure/">lockout/tagout procedure</a>. Have a task you're not sure how to break down? <a href="{DISC}">Ask us by email</a>.</p>
 <h2>Sources</h2>
 <ul>
 <li>OSHA, <a href="https://www.osha.gov/sites/default/files/publications/osha3071.pdf">Job Hazard Analysis (OSHA 3071)</a></li>
@@ -964,7 +964,7 @@ ARTICLES9 = [
 <h3>Is EHS a good career?</h3>
 <p>EHS roles exist in almost every industry and region, from construction and manufacturing to energy, healthcare and technology. In the US, the Bureau of Labor Statistics projects 19% growth in health and safety specialist and technician jobs from 2025 to 2035, against 3% for all jobs.</p>
 <h2>Next steps</h2>
-<p>Planning your career? Read <a href="/articles/how-to-become-an-ehs-manager/">how to become an EHS manager</a>, check the <a href="/articles/safety-manager-salary/">safety manager salary guide</a> and compare credentials on the <a href="/exams/">exams and qualifications page</a>. Have a question about getting started? <a href="{DISC}">Ask the community</a>. It's free.</p>
+<p>Planning your career? Read <a href="/articles/how-to-become-an-ehs-manager/">how to become an EHS manager</a>, check the <a href="/articles/safety-manager-salary/">safety manager salary guide</a> and compare credentials on the <a href="/exams/">exams and qualifications page</a>. Have a question about getting started? <a href="{DISC}">Ask us by email</a>. It's free.</p>
 <h2>Sources</h2>
 <ul>
 <li>US Bureau of Labor Statistics, <a href="https://www.bls.gov/ooh/healthcare/occupational-health-and-safety-specialists-and-technicians.htm">Occupational health and safety specialists and technicians</a></li>

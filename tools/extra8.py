@@ -176,7 +176,7 @@ ARTICLES8 = [
 <h3>Which certification is best for an EHS manager?</h3>
 <p>It depends on the region. The CSP is best known in the US and with many global employers, and the NEBOSH Diploma with IOSH membership is best known in the UK. Both are recognised in the Gulf.</p>
 <h2>Next steps</h2>
-<p>See what the role pays in our <a href="/articles/safety-manager-salary/">safety manager salary guide</a>, and compare routes in the <a href="/articles/csp-certification-requirements-cost/">CSP</a> and <a href="/articles/nebosh-igc-guide-2026-changes/">NEBOSH</a> guides. Just starting? Read <a href="/articles/first-90-days-as-a-safety-steward-or-fire-watch/">your first 90 days as a safety steward or fire watch</a>. For advice on your own situation, <a href="{DISC}">ask the community</a>.</p>
+<p>See what the role pays in our <a href="/articles/safety-manager-salary/">safety manager salary guide</a>, and compare routes in the <a href="/articles/csp-certification-requirements-cost/">CSP</a> and <a href="/articles/nebosh-igc-guide-2026-changes/">NEBOSH</a> guides. Just starting? Read <a href="/articles/first-90-days-as-a-safety-steward-or-fire-watch/">your first 90 days as a safety steward or fire watch</a>. For advice on your own situation, <a href="{DISC}">ask us by email</a>.</p>
 <h2>Sources</h2>
 <ul>
 <li>Tulane University, <a href="https://online.tulane.edu/public-health/blog/environmental-health-and-safety-manager">Environmental health and safety manager</a></li>
@@ -419,7 +419,7 @@ ARTICLES8 = [
 <h3>Does PSM apply outside the United States?</h3>
 <p>The OSHA standard is US law, but many companies use its elements worldwide. Other countries have their own major hazard rules, such as Seveso III in the EU and COMAH in Great Britain.</p>
 <h2>Next steps</h2>
-<p>Strengthen two of the elements today with our guides to <a href="/articles/permit-to-work-that-works/">permit-to-work systems</a> and <a href="/articles/incident-investigation-root-causes/">incident investigation</a>. Handling several chemicals? Read the <a href="/articles/chemical-compatibility-chart/">chemical compatibility guide</a>. Which element is hardest on your site? <a href="{DISC}">Tell the community</a>.</p>
+<p>Strengthen two of the elements today with our guides to <a href="/articles/permit-to-work-that-works/">permit-to-work systems</a> and <a href="/articles/incident-investigation-root-causes/">incident investigation</a>. Handling several chemicals? Read the <a href="/articles/chemical-compatibility-chart/">chemical compatibility guide</a>. Which element is hardest on your site? <a href="{DISC}">Tell us by email</a>.</p>
 <h2>Sources</h2>
 <ul>
 <li>OSHA, <a href="https://www.law.cornell.edu/cfr/text/29/1910.119">29 CFR 1910.119</a></li>
@@ -615,7 +615,7 @@ ARTICLES8 = [
 <h3>Is there a free chemical compatibility tool?</h3>
 <p>Yes. CAMEO Chemicals, from the US agency NOAA, is free and predicts the hazards that could arise if the chemicals you select are mixed.</p>
 <h2>Next steps</h2>
-<p>Look up unfamiliar terms in the <a href="/glossary/">glossary</a>, assess the task with our <a href="/templates/risk-assessment/">risk assessment template</a>, and see how compatibility fits into <a href="/articles/process-safety-management-14-elements/">process safety management</a>. Unsure about a pair? <a href="{DISC}">Ask the community</a>, and don't mix or move anything while you wait.</p>
+<p>Look up unfamiliar terms in the <a href="/glossary/">glossary</a>, assess the task with our <a href="/templates/risk-assessment/">risk assessment template</a>, and see how compatibility fits into <a href="/articles/process-safety-management-14-elements/">process safety management</a>. Unsure about a pair? <a href="{DISC}">Ask us by email</a>, and don't mix or move anything while you wait.</p>
 <p><em>This article is general guidance. It doesn't replace the safety data sheets, your local rules or advice from a competent person.</em></p>
 <h2>Sources</h2>
 <ul>
@@ -776,7 +776,7 @@ ARTICLES8 = [
 <h3>Is a high number of near miss reports bad?</h3>
 <p>Not on its own. A rise often shows that people trust the system. Look at how serious the reports are and how quickly they're fixed.</p>
 <h2>Next steps</h2>
-<p>Learn how to find the real cause in <a href="/articles/incident-investigation-root-causes/">incident investigation: getting past "worker error"</a>, and use near misses among your <a href="/articles/leading-and-lagging-indicators/">leading indicators</a>. What got your crew reporting? <a href="{DISC}">Share it with the community</a>.</p>
+<p>Learn how to find the real cause in <a href="/articles/incident-investigation-root-causes/">incident investigation: getting past "worker error"</a>, and use near misses among your <a href="/articles/leading-and-lagging-indicators/">leading indicators</a>. What got your crew reporting? <a href="{DISC}">Tell us by email</a>.</p>
 <h2>Sources</h2>
 <ul>
 <li>OSHA, <a href="https://osha.gov/incident-investigation">Incident investigation</a> and <a href="https://www.osha.gov/sites/default/files/2021-07/Template%20for%20Near%20Miss%20Report%20Form.pdf">near miss report form template</a></li>
@@ -967,7 +967,7 @@ ARTICLES8 = [
 <h3>Has Kerala notified its OSH Code rules?</h3>
 <p>A tracker updated on 26 December 2026 lists Kerala's rules as a draft. Check with the state labour department or the Department of Factories and Boilers for the latest position.</p>
 <h2>Next steps</h2>
-<p>Planning a safety career in India? Read <a href="/articles/become-a-safety-officer-in-kerala/">how to become a safety officer in Kerala</a> and <a href="/articles/how-to-become-an-ehs-manager/">how to become an EHS manager</a>. Managing contractors under the new Code? See <a href="/articles/contractor-safety-management/">contractor safety management</a>. Has your state changed something we've missed? <a href="{DISC}">Tell the community</a>.</p>
+<p>Planning a safety career in India? Read <a href="/articles/become-a-safety-officer-in-kerala/">how to become a safety officer in Kerala</a> and <a href="/articles/how-to-become-an-ehs-manager/">how to become an EHS manager</a>. Managing contractors under the new Code? See <a href="/articles/contractor-safety-management/">contractor safety management</a>. Has your state changed something we've missed? <a href="{DISC}">Tell us by email</a>.</p>
 <p><em>This article is general information, not legal advice.</em></p>
 <h2>Sources</h2>
 <ul>

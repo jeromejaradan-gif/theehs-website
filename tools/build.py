@@ -12,10 +12,11 @@ from extra5 import QUESTIONS, AUTHOR, CREDS
 from extra2 import HUBS, REGULATORS, TEMPLATES, INSPECTION, INCIDENT, HOTWORK, CALENDAR
 OUT = sys.argv[1]
 SITE = "https://theehs.com"
-DISC = "https://github.com/jeromejaradan-gif/theehs-website/discussions"
-QA = DISC + "/categories/q-a"
-NEWQ = DISC + "/new?category=q-a"
 EMAIL = "jerome@theehs.com"
+NEWQ = f"mailto:{EMAIL}?subject=Question%20for%20The%20EHS%20community"
+IDEA = f"mailto:{EMAIL}?subject=Suggestion%20for%20The%20EHS%20community"
+DISC = NEWQ
+QA = "/community/#answered"
 TODAY = datetime.date.today().isoformat()
 
 LOGO = '''<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0f3d2e"/><path d="M8 27c0-8 5-13 12-13s12 5 12 13z" fill="#f5b700"/><rect x="18" y="13" width="4" height="14" rx="1.5" fill="#d99a00"/><rect x="6" y="26" width="28" height="4" rx="2" fill="#c98f00"/><path d="M24 30c0-9 5-15 13-16 0 9-5 15-13 16z" fill="#2fa36e"/></svg>'''
@@ -69,7 +70,7 @@ def page(path, title, desc, body, active=None, ld=None):
 <footer class="foot"><div class="wrap">
 <div class="cols">
 <div><a class="logo" href="/" style="color:#fff">{LOGO}<span>The EHS community</span></a><p style="margin-top:14px;max-width:34ch">A peer community for health, safety, environment and sustainability professionals.</p><p><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
-<div><h4>Community</h4><ul><li><a href="{QA}">Questions &amp; answers</a></li><li><a href="{NEWQ}">Ask a question</a></li><li><a href="{DISC}">All discussions</a></li></ul></div>
+<div><h4>Community</h4><ul><li><a href="{QA}">Questions &amp; answers</a></li><li><a href="{NEWQ}">Ask a question</a></li></ul></div>
 <div><h4>Learn</h4><ul><li><a href="/articles/">Articles</a></li><li><a href="/resources/">Resources</a></li><li><a href="/toolbox-talks/">Toolbox talks</a></li><li><a href="/calculators/">Calculators</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="/templates/">Templates</a></li><li><a href="/exams/">Exams &amp; qualifications</a></li></ul></div>
 <div><h4>About</h4><ul><li><a href="/about/">About us</a></li><li><a href="/about/#guidelines">Community guidelines</a></li><li><a href="/about/#contact">Contact</a></li><li><a href="/regulators/">Regulators worldwide</a></li><li><a href="/calendar/">Safety calendar</a></li></ul></div>
 </div>
@@ -122,7 +123,7 @@ ARTICLES = [
 <blockquote>Lagging indicators tell you whether you were lucky. Leading indicators tell you whether you are in control.</blockquote>
 <h2>Watch out for serious-injury potential</h2>
 <p>Minor injuries and fatalities often have different causes. A falling TRIR can sit alongside rising exposure to serious-injury-and-fatality (SIF) hazards. Classify near misses and incidents by their <em>potential</em> outcome, and track how many high-potential events had a failed critical control.</p>
-<p>How does your organisation balance leading and lagging measures? <a href="{DISC}">Share your experience in the community.</a></p>'''),
+<p>How does your organisation balance leading and lagging measures? <a href="{DISC}">Email us your experience.</a></p>'''),
  dict(slug="hierarchy-of-controls-in-practice", title="The hierarchy of controls in practice: moving beyond PPE",
   topic="Safety", mins=6, desc="How to apply elimination, substitution, engineering and administrative controls on real sites, with examples from construction and industry.",
   body='''
@@ -151,7 +152,7 @@ ARTICLES = [
 <li>If the highest level is administrative or PPE, write down why elimination, substitution or engineering is not reasonably practicable.</li>
 <li>Review that reasoning with someone who will do the work.</li>
 </ol>
-<p>Have a good example of designing a hazard out? <a href="{DISC}">Post it in the community.</a></p>'''),
+<p>Have a good example of designing a hazard out? <a href="{DISC}">Email it to us.</a></p>'''),
  dict(slug="ehs-data-in-esg-reporting", title="Where safety meets sustainability: EHS data in ESG reporting",
   topic="Sustainability & ESG", mins=6, desc="Why EHS teams produce much of the data behind ESG reports, which frameworks use it, and how to make that data audit-ready.",
   body='''
@@ -173,7 +174,7 @@ ARTICLES = [
 </ul>
 <h2>The opportunity for EHS professionals</h2>
 <p>ESG reporting brings EHS data in front of boards and investors. Professionals who understand both worlds can show that safety and environmental performance are business issues, not just compliance costs. Try the <a href="/calculators/#carbon">carbon footprint calculator</a> for a first estimate of Scope 1 and 2 emissions.</p>
-<p>Working on BRSR, GRI or CSRD reporting? <a href="{DISC}">Ask the community how others handle it.</a></p>'''),
+<p>Working on BRSR, GRI or CSRD reporting? <a href="{DISC}">Email us your question.</a></p>'''),
 ]
 ARTICLES += MORE_ARTICLES + ARTICLES3 + ARTICLES4 + ARTICLES6 + ARTICLES7 + ARTICLES8 + ARTICLES9
 
@@ -231,13 +232,14 @@ def disc(s): return s.replace("{DISC}", DISC)
 
 # ---------------- pages ----------------
 def home():
+    qs = "".join(f'<li style="margin-bottom:10px"><a href="/community/q/{q["slug"]}/">{e(q["q"])}</a></li>' for q in QUESTIONS[:5])
     arts = "".join(f'''<a class="card" href="/articles/{a["slug"]}/"><span class="tag">{e(a["topic"])}</span><h3>{e(a["title"])}</h3><p>{e(a["desc"])}</p><span class="more">Read · {a["mins"]} min</span></a>''' for a in ARTICLES[-3:][::-1])
     body = f'''
 <section class="hero"><div class="wrap">
 <div>
 <div class="eyebrow" style="color:#ffb98c">Health · Safety · Environment · Sustainability</div>
 <h1>The professional community for EHS and sustainability practitioners</h1>
-<p class="lead">Ask questions and get answers from people who have done the work. Read practical articles, download trusted resources, run quick calculations and plan your next qualification.</p>
+<p class="lead">Send in your question and read answers from people who have done the work. Read practical articles, download trusted resources, run quick calculations and plan your next qualification.</p>
 <div class="row"><a class="btn p" href="{NEWQ}">Ask a question</a><a class="btn ghost" href="/community/">Explore the community</a></div>
 <div class="trust"><div><b>{len(RESOURCES)}+</b><span>trusted resources</span></div><div><b>{len(TALKS)}</b><span>toolbox talks</span></div><div><b>9</b><span>free calculators</span></div><div><b>{len(REGULATORS)}</b><span>regulators listed</span></div></div>
 </div>
@@ -247,7 +249,7 @@ def home():
 <section class="band"><div class="wrap">
 <div class="sechead"><div><div class="eyebrow">Everything in one place</div><h2>Built for people who keep workplaces safe</h2></div></div>
 <div class="grid">
-<a class="card" href="/community/">{ico("qa")}<h3>Community Q&amp;A</h3><p>Ask anything from permit systems to ISO audits. The best answers are upvoted to the top.</p><span class="more">Join the conversation →</span></a>
+<a class="card" href="/community/">{ico("qa")}<h3>Community Q&amp;A</h3><p>Ask anything from permit systems to ISO audits, and read the questions already answered.</p><span class="more">See the answers →</span></a>
 <a class="card" href="/articles/">{ico("pen")}<h3>Articles &amp; blog</h3><p>Lessons learned, how-to guides and opinion written by practitioners.</p><span class="more">Read articles →</span></a>
 <a class="card" href="/resources/">{ico("doc")}<h3>Resources</h3><p>Standards, guidance, templates and reporting frameworks from trusted sources.</p><span class="more">Browse resources →</span></a>
 <a class="card" href="/calculators/">{ico("calc")}<h3>Calculators</h3><p>Incident rates, noise dose, exposure TWA, carbon footprint and ladder setup.</p><span class="more">Open calculators →</span></a>
@@ -259,15 +261,10 @@ def home():
 
 <section class="band soft"><div class="wrap feature">
 <div><div class="eyebrow">Community Q&amp;A</div><h2>Real questions, answered by practitioners</h2>
-<p class="lead">Like Quora or Stack Overflow, but for EHS. Ask a question, answer others, upvote what helps, and mark the answer that solved your problem.</p>
-<ul class="ticks"><li>Upvotes push the most useful answers to the top</li><li>Mark the best answer so others find it fast</li><li>Search years of shared experience</li><li>Free to join with a GitHub account (email sign-up)</li></ul>
+<p class="lead">Email us your question about safety, health, environment or sustainability. We may publish useful answers here so others can learn from them.</p>
+<ul class="ticks"><li>No account or sign-up needed</li><li>Answers written by a working EHS professional</li><li>Published questions are open for everyone to read</li></ul>
 <div class="row"><a class="btn g" href="{NEWQ}">Ask a question</a><a class="btn" href="{QA}">Browse questions</a></div></div>
-<div class="mock" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div>
-<div class="mq"><div class="v">24</div><div><b>How often should lifting gear be thoroughly examined?</b><span>Safety · 6 answers · answered</span></div></div>
-<div class="mq"><div class="v">17</div><div><b>Best way to start BRSR safety reporting from site data?</b><span>Sustainability &amp; ESG · 4 answers</span></div></div>
-<div class="mq"><div class="v">12</div><div><b>CSP or NEBOSH Diploma first for a GCC career?</b><span>Careers · 9 answers · answered</span></div></div>
-<div class="mq"><div class="v">9</div><div><b>Noise survey: which dose criteria for a 12-hour shift?</b><span>Health &amp; hygiene · 3 answers</span></div></div>
-<p class="mut" style="padding:0 18px 14px;margin:0">Illustration of the Q&amp;A layout</p></div>
+<div class="card"><h3>Recently answered</h3><ul style="padding-left:1.1em;margin:12px 0 0">{qs}</ul></div>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -281,27 +278,19 @@ def home():
     page("/", "The EHS community: health, safety, environment and sustainability professionals", "A professional community for EHS and sustainability practitioners: Q&A, articles, free resources, calculators and a guide to safety qualifications.", body, "/", ld={"@context":"https://schema.org","@type":"Organization","name":"The EHS community","url":SITE,"logo":SITE+"/assets/apple-touch-icon.png","email":EMAIL,"founder":{"@type":"Person","name":"Jerome Jacob Aradan"}})
 
 def community():
-    cats = [("q-a","Questions &amp; answers","Ask a specific question and mark the answer that solves it. Upvotes rank the answers.","qa"),
-            ("general","General discussion","Open conversation about safety, health, environment and sustainability.","users"),
-            ("ideas","Ideas","Suggest topics, resources or features for the community.","leaf"),
-            ("show-and-tell","Share your work","Show a toolkit, campaign, dashboard or improvement you're proud of.","shield")]
-    cards = "".join(f'<a class="card" href="{DISC}/categories/{s}">{ico(i)}<h3>{t}</h3><p>{d}</p><span class="more">Open →</span></a>' for s,t,d,i in cats)
     qcards = "".join(f'<a class="card" href="/community/q/{q["slug"]}/"><span class="tag">{e(q["topic"])}</span><h3>{e(q["q"])}</h3><p>{e(q["detail"])}</p><span class="more">Read answer →</span></a>' for q in QUESTIONS)
     body = f'''
 <section class="phead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Community</div>
-<h1>Community Q&amp;A</h1><p class="lead">Ask, answer and upvote. Our forum runs on GitHub Discussions, which gives you threaded answers, upvotes and accepted answers, and keeps every conversation searchable.</p>
+<h1>Community Q&amp;A</h1><p class="lead">Email us your question, and read the ones we have already answered. No account needed.</p>
 <div class="row" style="margin-top:20px"><a class="btn p" href="{NEWQ}">Ask a question</a><a class="btn ghost" href="{QA}">Browse questions</a></div></div></section>
-<section class="band"><div class="wrap">
-<div class="sechead"><h2>Discussion spaces</h2></div>
-<div class="grid">{cards}</div></div></section>
-<section class="band"><div class="wrap">
+<section class="band" id="answered"><div class="wrap">
 <div class="sechead"><h2>Answered questions</h2></div>
 <div class="grid">{qcards}</div></div></section>
 <section class="band soft"><div class="wrap g2">
-<div><h2>How to join in three steps</h2><ol class="prose" style="font-size:17px"><li><strong>Create a free GitHub account</strong> with your email at <a href="https://github.com/signup">github.com/signup</a>. It takes about a minute.</li><li><strong>Open a discussion space</strong> above, or click <em>Ask a question</em>.</li><li><strong>Write a clear title,</strong> add your country, industry and what you've tried, and post.</li></ol></div>
-<div class="card"><h3>Tips for questions that get great answers</h3><ul class="ticks" style="margin:12px 0 0"><li>Name the country or regulator: rules differ</li><li>Describe the task, site and people involved</li><li>Say what you've already checked</li><li>Remove company names and personal data</li><li>Mark the answer that helped, and say thanks</li></ul></div>
+<div><h2>How to ask in three steps</h2><ol class="prose" style="font-size:17px"><li><strong>Click <a href="{NEWQ}">Ask a question</a></strong> to open an email to {EMAIL}.</li><li><strong>Write your question,</strong> with your country, industry and what you've tried.</li><li><strong>Tell us if we may publish it.</strong> Leave out names and employers.</li></ol></div>
+<div class="card"><h3>Tips for questions that get great answers</h3><ul class="ticks" style="margin:12px 0 0"><li>Name the country or regulator: rules differ</li><li>Describe the task, site and people involved</li><li>Say what you've already checked</li><li>Remove company names and personal data</li></ul></div>
 </div></section>'''
-    page("/community/", "Community Q&A | The EHS community", "Ask and answer health, safety, environment and sustainability questions with upvotes and accepted answers.", body, "/community/")
+    page("/community/", "Community Q&A | The EHS community", "Ask and answer health, safety, environment and sustainability questions by email, and read answers from EHS professionals.", body, "/community/")
     for q in QUESTIONS:
         others = "".join(f'<li><a href="/community/q/{o["slug"]}/">{e(o["q"])}</a></li>' for o in QUESTIONS if o is not q)
         body = f'''
@@ -311,7 +300,7 @@ def community():
 <article class="prose"><h2>Answer</h2>
 <div class="byline"><div class="av">JA</div><div><strong>{e(AUTHOR)}</strong><br><span style="font-size:.9em">{e(CREDS)}</span></div></div>
 {q["a"]}</article>
-<aside class="aside"><div class="card"><h3>Have a different view?</h3><p>Add your answer or ask a follow-up in the community forum.</p><a class="btn p sm" style="margin-top:14px" href="{NEWQ}">Ask a question</a></div>
+<aside class="aside"><div class="card"><h3>Have a different view?</h3><p>Email us your answer or a follow-up question.</p><a class="btn p sm" style="margin-top:14px" href="{NEWQ}">Ask a question</a></div>
 <div class="card" style="margin-top:18px"><h3>More questions</h3><ul style="padding-left:1.1em;margin:0">{others}</ul></div></aside>
 </div></section>'''
         page(f'/community/q/{q["slug"]}/', f'{q["q"]} | The EHS community', q["detail"], body, "/community/", ld={"@context":"https://schema.org","@type":"QAPage","mainEntity":{"@type":"Question","name":q["q"],"text":q["detail"],"answerCount":1,"datePublished":q["date"],"acceptedAnswer":{"@type":"Answer","text":re.sub("<[^>]+>"," ",q["a"]).strip()[:1500],"datePublished":q["date"],"author":{"@type":"Person","name":AUTHOR},"url":SITE+f'/community/q/{q["slug"]}/'}}})
@@ -336,7 +325,7 @@ def articles():
 <div class="byline"><div class="av">EHS</div><div>The EHS community editorial team · {a["mins"]} min read</div></div></div></section>
 <section class="band"><div class="wrap artgrid">
 <article class="prose">{disc(a["body"])}</article>
-<aside class="aside"><div class="card"><h3>Discuss this article</h3><p>Questions or a different view? Start a thread in the community.</p><a class="btn p sm" style="margin-top:14px" href="{NEWQ}">Ask a question</a></div>
+<aside class="aside"><div class="card"><h3>Discuss this article</h3><p>Questions or a different view? Email us.</p><a class="btn p sm" style="margin-top:14px" href="{NEWQ}">Ask a question</a></div>
 <div class="card" style="margin-top:18px"><h3>More articles</h3><ul style="padding-left:1.1em;margin:0">{others}</ul></div></aside>
 </div></section>'''
         page(f'/articles/{a["slug"]}/', f'{a["title"]} | The EHS community', a["desc"], body, "/articles/", ld={"@context":"https://schema.org","@type":"Article","headline":a["title"],"description":a["desc"],"author":{"@type":"Organization","name":"The EHS community"},"publisher":{"@type":"Organization","name":"The EHS community"},"mainEntityOfPage":SITE+f'/articles/{a["slug"]}/'} if not a.get("faq") else [
@@ -356,7 +345,7 @@ def resources():
 <div class="chips">{chips}</div>
 <div class="grid">{cards}</div><p class="none card" hidden>No resources match your search.</p>
 <div class="g2" style="margin-top:28px"><a class="card" href="/regulators/"><h3>Regulators worldwide →</h3><p>Official OSH and environment regulators in India, the GCC, UK, EU, US, Australia and more.</p></a><a class="card" href="/calendar/"><h3>Safety calendar →</h3><p>Key awareness days and seasonal rules for planning campaigns.</p></a></div>
-<div class="card" style="margin-top:18px;border-left:5px solid var(--acc)"><h3>Suggest a resource</h3><p>Know a free, high-quality template, guide or tool? <a href="{DISC}/categories/ideas">Suggest it in the community</a> or email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p></div>
+<div class="card" style="margin-top:18px;border-left:5px solid var(--acc)"><h3>Suggest a resource</h3><p>Know a free, high-quality template, guide or tool? Email it to <a href="{IDEA}">{EMAIL}</a>.</p></div>
 </div></section>'''
     page("/resources/", "Resources | The EHS community", "Free EHS and sustainability resources: standards, guidance, templates and reporting frameworks.", body, "/resources/")
 
@@ -420,7 +409,7 @@ def exams():
 <div class="chips">{chips}</div>
 <div class="grid">{cards}</div></div></section>
 <section class="band soft"><div class="wrap g2">
-<div><h2>Choosing your next step</h2><p>Most careers follow a pattern: a foundation certificate (such as the NEBOSH IGC), then a professional credential (ASP or CSP, the NEBOSH Diploma, chartered IOSH membership), then specialist credentials in hygiene, auditing or sustainability.</p><p>Ask the community which route fits your country and industry: requirements in the GCC, India, the UK and the US differ.</p><a class="btn g" href="{NEWQ}">Ask about your career path</a></div>
+<div><h2>Choosing your next step</h2><p>Most careers follow a pattern: a foundation certificate (such as the NEBOSH IGC), then a professional credential (ASP or CSP, the NEBOSH Diploma, chartered IOSH membership), then specialist credentials in hygiene, auditing or sustainability.</p><p>Ask us which route fits your country and industry: requirements in the GCC, India, the UK and the US differ.</p><a class="btn g" href="{NEWQ}">Ask about your career path</a></div>
 <div class="card" style="border-left:5px solid var(--acc)"><span class="tag o">Exam preparation</span><h3>Preparing for ASP, CSP or SMP?</h3><p>HSE Master runs live online exam-prep batches for BCSP credentials, plus CIT, CRSP and NVQ Level 6 and 7 support.</p><a class="btn p sm" style="margin-top:14px" href="https://hsemaster.in" target="_blank" rel="noopener">Visit hsemaster.in ↗</a></div>
 </div></section>'''
     page("/exams/", "Safety and sustainability exams and qualifications | The EHS community", "Guide to BCSP, NEBOSH, IOSH, BOHS, CIH, ISO lead auditor, GRI and IEMA credentials.", body, "/exams/")
@@ -438,7 +427,7 @@ def about():
     page("/about/", "About | The EHS community", "About the EHS community, its founder and community guidelines.", body, "/about/")
 
 def notfound():
-    body = f'''<section class="phead"><div class="wrap"><h1>Page not found</h1><p class="lead">The page you were looking for has moved or doesn't exist.</p><div class="row" style="margin-top:20px"><a class="btn p" href="/">Go to the home page</a><a class="btn ghost" href="{QA}">Ask the community</a></div></div></section>'''
+    body = f'''<section class="phead"><div class="wrap"><h1>Page not found</h1><p class="lead">The page you were looking for has moved or doesn't exist.</p><div class="row" style="margin-top:20px"><a class="btn p" href="/">Go to the home page</a><a class="btn ghost" href="{QA}">Read answered questions</a></div></div></section>'''
     page("/404.html", "Page not found | The EHS community", "Page not found.", body)
 
 def toolbox():
@@ -452,7 +441,7 @@ def toolbox():
 <section class="band"><div class="wrap" data-filter=".tb-item">
 <div class="row" style="margin-bottom:16px"><input class="search" type="search" placeholder="Search talks" aria-label="Search toolbox talks"></div>
 <div class="chips">{chips}</div><div class="grid">{cards}</div><p class="none card" hidden>No talks match your search.</p>
-<div class="card" style="margin-top:28px;border-left:5px solid var(--acc)"><h3>Request a talk</h3><p>Need a topic we don't have yet? <a href="{DISC}/categories/ideas">Suggest it in the community</a>.</p></div></div></section>'''
+<div class="card" style="margin-top:28px;border-left:5px solid var(--acc)"><h3>Request a talk</h3><p>Need a topic we don't have yet? <a href="{IDEA}">Suggest it by email</a>.</p></div></div></section>'''
     page("/toolbox-talks/", "Free toolbox talks for site safety briefings | The EHS community", "Free toolbox talks on work at height, hot work, confined spaces, heat stress, electrical safety, excavation, lifting and more.", body, "/toolbox-talks/")
     for sl,t,c,w,k,q in TALKS:
         pts = "".join(f"<li>{e(x)}</li>" for x in k)
@@ -478,7 +467,7 @@ def glossary():
 <section class="phead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Glossary</div><h1>EHS &amp; ESG glossary</h1><p class="lead">{len(items)} key terms in health, safety, environment and sustainability, explained in plain language.</p></div></section>
 <section class="band"><div class="wrap" data-filter=".gl-item">
 <div class="row" style="margin-bottom:16px"><input class="search" type="search" placeholder="Search terms, e.g. LOTO" aria-label="Search glossary"></div>
-<div class="chips">{chips}</div><div class="grid">{rows}</div><p class="none card" hidden>No terms match your search. <a href="{NEWQ}">Ask the community</a>.</p></div></section>'''
+<div class="chips">{chips}</div><div class="grid">{rows}</div><p class="none card" hidden>No terms match your search. <a href="{NEWQ}">Ask us by email</a>.</p></div></section>'''
     page("/glossary/", "EHS and ESG glossary: safety and sustainability terms explained | The EHS community", "Plain-language definitions of key health, safety, environment and ESG terms, from ALARP to WBGT.", body, "/glossary/")
 
 def hubs():
@@ -511,7 +500,7 @@ def regulators():
 <section class="phead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Regulators</div><h1>Safety and environment regulators worldwide</h1><p class="lead">Official sources for law and guidance in {len(set(r[1] for r in REGULATORS))} countries and international bodies. Always work from the regulator's current text.</p></div></section>
 <section class="band"><div class="wrap" data-filter=".rg-item"><div class="row" style="margin-bottom:16px"><input class="search" type="search" placeholder="Search by country or body" aria-label="Search regulators"></div>
 <div class="chips">{chips}</div><div class="grid">{rows}</div><p class="none card" hidden>No match.</p>
-<div class="card" style="margin-top:28px;border-left:5px solid var(--acc)"><h3>Missing your country?</h3><p><a href="{DISC}/categories/ideas">Suggest a regulator</a> and we'll add it.</p></div></div></section>"""
+<div class="card" style="margin-top:28px;border-left:5px solid var(--acc)"><h3>Missing your country?</h3><p><a href="{IDEA}">Suggest a regulator</a> and we'll add it.</p></div></div></section>"""
     page("/regulators/","OSH and environmental regulators worldwide | The EHS community","Directory of official health, safety and environment regulators in India, the GCC, the UK, EU, US, Canada, Australia and more.",body)
 
 def templates():
@@ -560,7 +549,7 @@ def search_page():
     body=f"""
 <section class="phead"><div class="wrap"><h1>Search</h1><form action="/search/" class="row" style="margin-top:16px"><input class="search" id="sq" type="search" name="q" placeholder="Search the site" aria-label="Search the site" style="background:#fff;color:#16201b"><button class="btn p" type="submit">Search</button></form></div></section>
 <section class="band"><div class="wrap"><p class="mut" id="scount"></p><div class="list" id="sres" style="display:grid;gap:12px"></div>
-<div class="card" id="sask" hidden style="margin-top:20px;border-left:5px solid var(--acc)"><h3>Didn't find it?</h3><p><a href="{NEWQ}">Ask the community</a>.</p></div></div></section>"""
+<div class="card" id="sask" hidden style="margin-top:20px;border-left:5px solid var(--acc)"><h3>Didn't find it?</h3><p><a href="{NEWQ}">Ask us by email</a>.</p></div></div></section>"""
     page("/search/","Search | The EHS community","Search articles, toolbox talks, templates, calculators, glossary and resources.",body)
 
 home(); community(); articles(); resources(); calculators(); exams(); about(); notfound(); toolbox(); glossary(); hubs(); regulators(); templates(); calendar(); search_page()

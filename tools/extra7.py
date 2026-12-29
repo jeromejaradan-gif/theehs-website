@@ -244,7 +244,7 @@ ARTICLES7 = [
 <h3>Does the NEBOSH General Certificate count towards the CSP?</h3>
 <p>It isn't on BCSP's list of qualifying credentials. The NEBOSH National and International Diplomas are.</p>
 <h2>Next steps</h2>
-<p>Ready to study? Read <a href="/articles/how-to-prepare-for-the-csp-exam/">how to prepare for the CSP exam</a>. Not sure whether your credential counts? <a href="{DISC}">Ask the community</a>. See also the <a href="/articles/nebosh-igc-guide-2026-changes/">NEBOSH IGC guide</a>.</p>
+<p>Ready to study? Read <a href="/articles/how-to-prepare-for-the-csp-exam/">how to prepare for the CSP exam</a>. Not sure whether your credential counts? <a href="{DISC}">Ask us by email</a>. See also the <a href="/articles/nebosh-igc-guide-2026-changes/">NEBOSH IGC guide</a>.</p>
 <h2>Sources</h2>
 <ul>
 <li>BCSP, <a href="https://bcsp.org/certified-safety-professional-csp">Certified Safety Professional</a></li>
@@ -407,7 +407,7 @@ ARTICLES7 = [
 <h3>Do I need experience to take NEBOSH?</h3>
 <p>No. There are no formal entry requirements, but you need a good enough standard of the language you'll be assessed in.</p>
 <h2>Next steps</h2>
-<p>Practise for GIC2 with our <a href="/templates/risk-assessment/">risk assessment template</a>. Planning further ahead? Read the <a href="/articles/route-to-cmiosh-for-indian-and-gulf-professionals/">route to CMIOSH for Indian and Gulf professionals</a>. Have a question about how employers near you view NEBOSH? <a href="{DISC}">Ask the community</a>.</p>
+<p>Practise for GIC2 with our <a href="/templates/risk-assessment/">risk assessment template</a>. Planning further ahead? Read the <a href="/articles/route-to-cmiosh-for-indian-and-gulf-professionals/">route to CMIOSH for Indian and Gulf professionals</a>. Have a question about how employers near you view NEBOSH? <a href="{DISC}">Ask us by email</a>.</p>
 <h2>Sources</h2>
 <ul>
 <li>NEBOSH, <a href="https://www.nebosh.org.uk/our-news-and-events/our-news/updates-to-the-nebosh-general-certificate/">Updates to the NEBOSH General Certificate</a></li>
@@ -558,7 +558,7 @@ ARTICLES7 = [
 <p>The authors call the data indicative rather than comprehensive. Some counties had only a handful of adverts, so we've left out the extreme highs, which rest on very small samples.</p>
 <h2>What about the Gulf, India and Australia?</h2>
 <p>We looked for official or well-documented figures for these regions and didn't find any we'd be happy to publish. Many of the numbers online give no source. When you compare offers in the Gulf in particular, compare the <strong>whole package</strong>: housing, transport, flights, schooling, medical cover, end-of-service pay and rotation pattern can matter as much as basic salary.</p>
-<p>You can help fix this gap. Tell us your role, country, industry and salary band in the <a href="{DISC}">community</a>. Leave out your employer's name.</p>
+<p>You can help fix this gap. Tell us your role, country, industry and salary band <a href="{DISC}">by email</a>. Leave out your employer's name.</p>
 <h2>Is demand growing?</h2>
 <p>Yes, strongly in the US. BLS projects:</p>
 <ul>
@@ -995,7 +995,7 @@ ARTICLES7 = [
 <h3>What is a good safety moment for a meeting?</h3>
 <p>Pick something recent and real, such as a near miss from the past week, and ask what the group would have done.</p>
 <h2>Share your best one</h2>
-<p>Which question gets your crew talking? <a href="{DISC}">Post it in the community</a> and borrow someone else's. To plan talks around awareness days, use the <a href="/calendar/">safety calendar</a>.</p>
+<p>Which question gets your crew talking? <a href="{DISC}">Email it to us</a> so other crews can borrow it. To plan talks around awareness days, use the <a href="/calendar/">safety calendar</a>.</p>
 <h2>Sources</h2>
 <ul>
 <li>OSHA, <a href="https://www.osha.gov/top10citedstandards">Top 10 most frequently cited standards</a></li>
@@ -1186,7 +1186,7 @@ ARTICLES7 = [
 <h3>Which states have heat rules?</h3>
 <p>California, Colorado, Maryland, Minnesota, Nevada, Oregon and Washington have rules in place. Their coverage differs, and Colorado's applies only to agriculture.</p>
 <h2>What does your site do?</h2>
-<p>How do you handle new starters in hot weather? <a href="{DISC}">Share your build-up schedule in the community</a>. To brief your crew, use the <a href="/toolbox-talks/heat-stress/">heat stress toolbox talk</a>, and check the day's risk with the <a href="/calculators/#heat">heat index calculator</a>.</p>
+<p>How do you handle new starters in hot weather? <a href="{DISC}">Email us your build-up schedule</a>. To brief your crew, use the <a href="/toolbox-talks/heat-stress/">heat stress toolbox talk</a>, and check the day's risk with the <a href="/calculators/#heat">heat index calculator</a>.</p>
 <p><em>This article is general information, not legal advice.</em></p>
 <h2>Sources</h2>
 <ul>
