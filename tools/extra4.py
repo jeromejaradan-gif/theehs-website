@@ -398,4 +398,38 @@ ARTICLES4 = [
 </ul>
 <p>Related reading: <a href="/articles/csp-certification-requirements-cost/">CSP requirements and cost</a> and <a href="/articles/choosing-a-fire-and-safety-course-kerala/">choosing a fire and safety course in Kerala</a>.</p>
 ''' + _partner('Ezdan Institute of Technology in Kollam delivers the Qualifi-endorsed <a href="https://ezdaninstituteoftechnology.co.in/courses/esc-international-general-certificate-ohs/">ESC International General Certificate in Occupational Health and Safety</a>; its course page explains what the certificate is, what it is not, and the BCSP conditions for the TSP and CSP route.')),
+ dict(slug="designing-out-electrical-hazards", title="Designing out electrical hazards: what a good electrical design does for the people who build and maintain it",
+  topic="Electrical safety", mins=7,
+  desc="Many electrical accidents on site start on the drawing board: no safe isolation point, cramped panel rooms, missing labels, outdated drawings. Eight design habits that make installation and maintenance safer, with a checklist for design reviews.",
+  body=f'''
+<p>When an electrician gets a shock during maintenance, the investigation usually looks at what happened that day: the permit, the isolation, the test before touch. Those matter. But often the root cause was set months earlier, on a drawing. There was no way to isolate one circuit without shutting down a whole floor, so someone worked live. The panel room was too tight to stand safely in front of an open board. The drawings on site no longer matched the installation. Good electrical design removes many of these traps before anyone picks up a tool.</p>
+<h2>Why safety belongs in the design office</h2>
+<p>Safety professionals use the <a href="/articles/hierarchy-of-controls-in-practice/">hierarchy of controls</a>: eliminate the hazard first, then substitute, then engineer controls, and only then rely on procedures and PPE. A designer works at the top of that list. Once cables are pulled and boards are installed, the only controls left are usually procedures and PPE, which depend on people getting it right every single time.</p>
+<p>In India, electrical work must also follow the rules in force: the Central Electricity Authority\u2019s safety regulations (the current set was notified in 2023) and the Bureau of Indian Standards\u2019 National Electrical Code of India, whose 2023 edition is the latest. In Kerala, larger installations also need the Electrical Inspectorate\u2019s approval of the electrical scheme. Gulf projects follow their own authority and client rules. The habits below sit on top of whatever code applies; they do not replace it.</p>
+<h2>Eight design habits that protect people later</h2>
+<ol>
+<li><b>Plan isolation for maintenance, not only for faults.</b> Ask: \u201cHow will someone safely work on this item?\u201d Every motor, pump, AHU or machine should have a local means of isolation that can be locked off, close enough that the person working can see it. That makes a proper <a href="/articles/lockout-tagout-procedure/">lockout/tagout</a> practical instead of a nuisance.</li>
+<li><b>Make selectivity part of the design.</b> If a small fault trips the main incomer, people learn to avoid switching off and start working live. Coordinating protective devices so the nearest one trips first keeps outages small and makes isolation less painful.</li>
+<li><b>Give panels room.</b> Leave enough clear space in front of switchboards to open doors fully and stand back, plus a clear escape route from the panel room. Cramped rooms make every task more dangerous.</li>
+<li><b>Earthing and RCD protection by design.</b> Show earthing arrangements and residual current protection clearly on drawings and schedules, especially for socket outlets, wet areas and temporary site supplies.</li>
+<li><b>Label everything, the same way everywhere.</b> Board names, circuit numbers and cable tags on site should match the single-line diagram and board schedules exactly. Most wrong isolations start with an unclear label.</li>
+<li><b>Design for testing.</b> Provide test points, accessible terminations and spare ways, so commissioning and periodic testing can be done without dismantling things or working in awkward positions.</li>
+<li><b>Think about work at height and confined spaces.</b> A light fitting over a stairwell or a junction box in a ceiling void above a plant room is a maintenance task someone will do on a ladder. Can it be placed where access is easier?</li>
+<li><b>Hand over drawings that match reality.</b> As-built drawings, updated single-line diagrams and board schedules are safety documents. Out-of-date drawings send people to the wrong breaker.</li>
+</ol>
+<h2>A short checklist for design reviews</h2>
+<table>
+<tr><th>Question</th><th>What a good answer looks like</th></tr>
+<tr><td>Can each item be isolated and locked off on its own?</td><td>Local lockable isolator, shown on the drawing</td></tr>
+<tr><td>Does a small fault stay small?</td><td>Protective devices coordinated; selectivity checked and recorded</td></tr>
+<tr><td>Is there room to work safely at every board?</td><td>Clear working space and a second way out of larger panel rooms</td></tr>
+<tr><td>Will the labels on site match the drawings?</td><td>One naming system used in the SLD, schedules and site labels</td></tr>
+<tr><td>Can testing be done without live work?</td><td>Test points and access planned at design stage</td></tr>
+<tr><td>Who keeps the drawings up to date?</td><td>Named responsibility for as-built and later changes</td></tr>
+</table>
+<h2>What site safety teams can do</h2>
+<p>Safety officers do not need to be electrical designers to help. Ask to sit in on one design or shop-drawing review. Bring the questions in the table. Share near-miss reports where poor access or unclear labels played a part; designers rarely hear about them. And during handover, check that the single-line diagrams on the panel room wall match what is installed before the building is occupied.</p>
+<h2>For students and freshers</h2>
+<p>If you are learning electrical design, practise looking at every drawing through the eyes of the person who will maintain it in ten years. Employers notice designers who think this way, and so do site teams. For the testing side of the same story, read <a href="/articles/electrical-testing-before-energising/">electrical testing and isolation checks before energising</a>, and for career choices see <a href="/community/q/electrical-engineer-design-or-site-first-job/">design or site for your first electrical job?</a></p>
+''' + _partner('Ezdan Institute of Technology in Kollam has a plain guide to the <a href="https://ezdaninstituteoftechnology.co.in/blog/electrical-design-course-in-kollam/">electrical design course in Kollam</a>: the skills taught, the rules designers work to in India, and the first jobs freshers usually get, in English, Malayalam and Hindi.')),
 ]
