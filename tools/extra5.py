@@ -266,4 +266,36 @@ QUESTIONS = [
 {_partner('Ezdan Institute of Technology in Kollam offers an eligibility review and exam preparation for BCSP credentials. Their guide <a href="https://ezdaninstituteoftechnology.co.in/blog/smp-vs-csp-which-bcsp-credential/">SMP vs CSP: which BCSP credential fits you?</a> compares the two side by side. Both credentials are awarded by BCSP.')}
 {DISCLOSE}
 '''),
+ dict(slug="level-3-safety-certificate-exam-coursework-or-portfolio", topic="Careers & certifications", date="2026-12-31",
+  q="Level 3 health and safety certificate: should I choose an exam, coursework or an NVQ portfolio?",
+  detail="I finished a diploma last year and now work as a junior safety assistant on a building site in Kerala. I want a UK Level 3 certificate, and later TechIOSH. Some institutes offer an exam-based one, some say \"no exam, only assignments\", and one offered an NVQ. How do I choose?",
+  a=f'''
+<p>All three can be sound choices. "Level 3" is a level in the UK framework, not one course, so the useful question is how each one is assessed and whether it fits your situation. Here is how three regulated examples compare, from their awarding bodies' own pages (checked 31 December 2026).</p>
+<table>
+<thead><tr><th></th><th>IOSH Level 3 Certificate</th><th>OTHM Level 3 Technical Certificate</th><th>ProQual Level 3 NVQ Certificate</th></tr></thead>
+<tbody>
+<tr><td>Qualification number</td><td>610/3188/4</td><td>603/7346/5</td><td>601/4766/0</td></tr>
+<tr><td>Assessment</td><td>Online multiple-choice exam (2 h) plus a scenario assessment (2 h), both remotely invigilated</td><td>Coursework: short-answer questions and assignment tasks, marked by the centre</td><td>Portfolio of evidence from your own job; no exam</td></tr>
+<tr><td>Size</td><td>4 units, 122 h total qualification time</td><td>3 units, 34 credits, 340 h</td><td>9 units (6 mandatory + 1 of 3 optional), 310 h</td></tr>
+<tr><td>Who it suits</td><td>People who revise well and can apply it to a scenario</td><td>People who write clearly and want to study around a job</td><td>People already responsible for safety at work</td></tr>
+<tr><td>TechIOSH link</td><td>IOSH says it meets the academic requirement</td><td>OTHM's spec says IOSH-accredited, subject to experience</td><td>Spec does not mention IOSH</td></tr>
+</tbody>
+</table>
+<p><strong>Working it through for your case</strong></p>
+<ol>
+<li><strong>TechIOSH comes first in your plan,</strong> so start there. IOSH's Technical grade asks for a Level 3–5 safety qualification plus at least one year of practical health and safety experience and CPD. Pick a qualification IOSH clearly accepts, and ask IOSH about the exact title and number if you are unsure.</li>
+<li><strong>Look at how you perform.</strong> If timed exams make you freeze, coursework may show your ability better. If you write slowly in English, an exam with a scenario may suit you more than several written assignments.</li>
+<li><strong>Use your site job either way.</strong> Your inspections, toolbox talks and near-miss reports are good practice for the IOSH scenario tasks and good material for OTHM assignments. An NVQ needs that evidence directly, so check you have enough responsibility in your current role before choosing it.</li>
+<li><strong>Keep your experience records now:</strong> dates, duties and a manager who can confirm them. You will need them for the TechIOSH application.</li>
+</ol>
+<p><strong>Before you pay any institute, ask</strong></p>
+<ul>
+<li>Which awarding body registers me, and what is the exact qualification title and number?</li>
+<li>Is the centre approved by that awarding body for this qualification?</li>
+<li>Who marks the work, and what happens if I am referred?</li>
+</ul>
+<p>Be wary of any course that promises a job, or that calls an in-house certificate a "Level 3" without an awarding body and a qualification number. Our article on <a href="/articles/regulated-endorsed-or-in-house-safety-certificates/">regulated, endorsed and in-house certificates</a> shows how to check.</p>
+{_partner('Ezdan Institute of Technology in Kollam runs a Level 3 occupational health and safety course and explains the main Level 3 options on its <a href="https://ezdaninstituteoftechnology.co.in/courses/level-3-occupational-health-safety/">Level 3 course page</a>; ask their office which UK awarding body you would be registered with. Level 3 certificates are awarded by the awarding body, not the training centre.')}
+{DISCLOSE}
+'''),
 ]
